@@ -1,0 +1,90 @@
+{
+  "version": "2026.06.22",
+  "description": "ADB Scanner Blacklist Database — Niaga Ponsel",
+  "entries": {
+
+    "hb.hyper.boost.hyperboost":        {"name": "HyperBoost", "type": "adware", "risk": 10, "desc": "Fake booster — background data mencurigakan, kirim data ke server iklan"},
+    "com.hb.hyper.boost":               {"name": "HyperBoost (variant)", "type": "adware", "risk": 10, "desc": "Fake booster — adware agresif"},
+    "com.hyper.speed.boost":            {"name": "HyperSpeed Boost", "type": "adware", "risk": 9, "desc": "Fake booster — varian HyperBoost"},
+
+    "com.adware.flashlight":            {"name": "Flashlight Adware", "type": "adware", "risk": 8, "desc": "Senter palsu berisi adware"},
+    "com.lucky.cleaner":                {"name": "Lucky Cleaner", "type": "adware", "risk": 8, "desc": "Fake cleaner — iklan agresif"},
+    "com.speed.booster.antivirus":      {"name": "Speed Booster Antivirus", "type": "fake_av", "risk": 9, "desc": "Fake antivirus — tidak ada fungsi nyata"},
+    "com.phone.cleaner.booster":        {"name": "Phone Cleaner Booster", "type": "adware", "risk": 8, "desc": "Fake cleaner — adware"},
+    "com.superb.cleaner":               {"name": "Superb Cleaner", "type": "adware", "risk": 8, "desc": "Fake cleaner — adware agresif"},
+    "com.jb.battery.saver":             {"name": "JB Battery Saver", "type": "adware", "risk": 7, "desc": "Fake battery saver"},
+    "com.virus.remover.clean":          {"name": "Virus Remover Clean", "type": "fake_av", "risk": 9, "desc": "Fake antivirus — mengklaim hapus virus tapi tidak bisa"},
+    "com.go.launcher.ex":               {"name": "GO Launcher", "type": "adware", "risk": 7, "desc": "Launcher dengan adware tersembunyi"},
+    "com.cleanmaster.mguard":           {"name": "Clean Master", "type": "adware", "risk": 8, "desc": "Adware — pengumpul data agresif"},
+    "com.phonemaster.speed":            {"name": "Phone Master Speed", "type": "adware", "risk": 8, "desc": "Fake cleaner — adware"},
+    "com.camerafilter.beauty":          {"name": "Camera Filter Beauty", "type": "adware", "risk": 7, "desc": "Adware beauty cam"},
+    "com.video.downloader.free":        {"name": "Video Downloader Free", "type": "adware", "risk": 7, "desc": "Adware video downloader"},
+    "com.live.wallpaper.free":          {"name": "Live Wallpaper Free", "type": "adware", "risk": 6, "desc": "Adware wallpaper"},
+    "com.flashlight.led.torch":         {"name": "Flashlight LED Torch", "type": "adware", "risk": 6, "desc": "Adware senter"},
+    "mobi.infolife.battery":            {"name": "Battery Doctor", "type": "adware", "risk": 7, "desc": "Adware battery"},
+    "com.azmobileapps.qrscanner":       {"name": "AZ QR Scanner", "type": "adware", "risk": 6, "desc": "Adware QR scanner"},
+    "com.weather.forecast.daily":       {"name": "Daily Weather Forecast", "type": "adware", "risk": 6, "desc": "Adware cuaca"},
+
+    "com.ilgook.flashvpn":              {"name": "Flash VPN", "type": "spyware", "risk": 9, "desc": "Spyware VPN palsu — intercept traffic"},
+    "com.secure.vpn.free":              {"name": "Secure VPN Free", "type": "spyware", "risk": 8, "desc": "VPN palsu — logging traffic user"},
+    "com.free.vpn.unblock.website.hotspot": {"name": "Hotspot VPN", "type": "spyware", "risk": 8, "desc": "VPN mencurigakan — data collection"},
+    "com.vpn.master.free.unblock":      {"name": "VPN Master", "type": "spyware", "risk": 8, "desc": "VPN dengan tracking agresif"},
+
+    "com.bank.trojan.android":          {"name": "Banking Trojan", "type": "trojan", "risk": 10, "desc": "Banking trojan — curi kredensial bank"},
+    "com.android.overlay.bank":         {"name": "Bank Overlay", "type": "trojan", "risk": 10, "desc": "Overlay attack banking app"},
+    "com.fake.bca.mobile":              {"name": "Fake BCA Mobile", "type": "phishing", "risk": 10, "desc": "Phishing app BCA"},
+    "com.fake.bri.brimo":               {"name": "Fake BRImo", "type": "phishing", "risk": 10, "desc": "Phishing app BRI"},
+    "com.fake.mandiri.online":          {"name": "Fake Mandiri", "type": "phishing", "risk": 10, "desc": "Phishing app Mandiri"},
+    "com.fake.dana.wallet":             {"name": "Fake DANA", "type": "phishing", "risk": 10, "desc": "Phishing app DANA"},
+    "com.fake.shopee.id":               {"name": "Fake Shopee", "type": "phishing", "risk": 10, "desc": "Phishing app Shopee"},
+    "com.fake.gojek.app":               {"name": "Fake Gojek", "type": "phishing", "risk": 10, "desc": "Phishing app Gojek"},
+
+    "com.android.fakeupdate":           {"name": "Fake System Update", "type": "trojan", "risk": 10, "desc": "Malware menyamar sebagai update sistem"},
+    "com.system.update.service":        {"name": "System Update Service", "type": "trojan", "risk": 10, "desc": "Trojan menyamar sebagai update"},
+    "com.android.system.manager":       {"name": "Android System Manager", "type": "trojan", "risk": 9, "desc": "Malware menyamar sebagai manager sistem"},
+    "com.google.service.update":        {"name": "Fake Google Update", "type": "trojan", "risk": 10, "desc": "Trojan menyamar sebagai Google update"},
+    "com.android.phone.service":        {"name": "Fake Phone Service", "type": "spyware", "risk": 9, "desc": "Spyware menyamar sebagai service"},
+
+    "com.cerber.ransomware":            {"name": "Cerber Ransomware", "type": "ransomware", "risk": 10, "desc": "Ransomware — enkripsi file"},
+    "com.android.locker":               {"name": "Android Locker", "type": "ransomware", "risk": 10, "desc": "Screen locker ransomware"},
+    "com.filecoder.android":            {"name": "FileCoder", "type": "ransomware", "risk": 10, "desc": "Ransomware enkripsi file + sebar via SMS"},
+
+    "com.sms.stealer.free":             {"name": "SMS Stealer", "type": "spyware", "risk": 10, "desc": "Pencuri OTP SMS banking"},
+    "com.otp.interceptor":              {"name": "OTP Interceptor", "type": "spyware", "risk": 10, "desc": "Intercept OTP dari SMS"},
+    "com.keylogger.android":            {"name": "Android Keylogger", "type": "spyware", "risk": 10, "desc": "Keylogger — rekam semua input keyboard"},
+
+    "com.outlaw.spyware.android":       {"name": "Outlaw Spyware", "type": "spyware", "risk": 10, "desc": "Spyware komersial"},
+    "com.flexispy.android":             {"name": "FlexiSPY", "type": "spyware", "risk": 10, "desc": "Stalkerware komersial"},
+    "com.mspy.android":                 {"name": "mSpy", "type": "spyware", "risk": 9, "desc": "Stalkerware — monitoring tersembunyi"},
+    "com.hoverwatch.android":           {"name": "Hoverwatch", "type": "spyware", "risk": 9, "desc": "Stalkerware tersembunyi"},
+
+    "com.android.smssend.free":         {"name": "SMS Sender", "type": "malware", "risk": 9, "desc": "Pengirim SMS premium tanpa izin"},
+    "com.premium.sms.sender":           {"name": "Premium SMS Sender", "type": "malware", "risk": 9, "desc": "Langganan SMS premium diam-diam"},
+    "com.wap.billing.trojan":           {"name": "WAP Billing Trojan", "type": "malware", "risk": 10, "desc": "Curi pulsa via WAP billing"},
+
+    "com.fake.instagram.android":       {"name": "Fake Instagram", "type": "phishing", "risk": 9, "desc": "Phishing Instagram — curi akun"},
+    "com.fake.whatsapp.messenger":      {"name": "Fake WhatsApp", "type": "phishing", "risk": 9, "desc": "Phishing WhatsApp"},
+    "com.fake.telegram.messenger":      {"name": "Fake Telegram", "type": "phishing", "risk": 9, "desc": "Phishing Telegram"},
+    "org.telegram.plus":                {"name": "Telegram Plus (unofficial)", "type": "malware", "risk": 8, "desc": "Modifikasi tidak resmi — potensi spyware"},
+    "com.whatsapp.plus":                {"name": "WhatsApp Plus", "type": "malware", "risk": 8, "desc": "Modifikasi tidak resmi — potensi data leak"},
+    "com.gbwhatsapp":                   {"name": "GB WhatsApp", "type": "malware", "risk": 8, "desc": "Modifikasi tidak resmi — potensi spyware"},
+    "com.fouad.whatsapp":               {"name": "Fouad WhatsApp", "type": "malware", "risk": 8, "desc": "Modifikasi tidak resmi"},
+    "com.yowhatsapp":                   {"name": "YoWhatsApp", "type": "malware", "risk": 8, "desc": "Modifikasi tidak resmi"},
+
+    "com.download.manager.free":        {"name": "Download Manager Free", "type": "adware", "risk": 7, "desc": "Adware download manager"},
+    "com.adfree.cleaner":               {"name": "AdFree Cleaner", "type": "adware", "risk": 7, "desc": "Ironically berisi adware"},
+    "com.super.battery.doctor":         {"name": "Super Battery Doctor", "type": "adware", "risk": 7, "desc": "Fake battery optimizer"},
+    "com.power.clean.boost":            {"name": "Power Clean Boost", "type": "adware", "risk": 8, "desc": "Fake cleaner agresif"},
+    "com.one.cleaner.boost":            {"name": "One Cleaner Boost", "type": "adware", "risk": 7, "desc": "Fake cleaner"},
+    "com.ultra.cleaner.booster":        {"name": "Ultra Cleaner Booster", "type": "adware", "risk": 8, "desc": "Fake cleaner — adware"},
+    "com.junk.cleaner.phone":           {"name": "Junk Cleaner Phone", "type": "adware", "risk": 7, "desc": "Fake cleaner"},
+    "com.fast.cleaner.lite":            {"name": "Fast Cleaner Lite", "type": "adware", "risk": 7, "desc": "Fake cleaner"},
+    "com.cpu.cooler.master":            {"name": "CPU Cooler Master", "type": "adware", "risk": 7, "desc": "Fake cooler — tidak ada fungsi nyata di Android"},
+    "com.ram.cleaner.boost":            {"name": "RAM Cleaner Boost", "type": "adware", "risk": 7, "desc": "Fake RAM cleaner"},
+
+    "com.hiddenvirus.apk":              {"name": "Hidden Virus APK", "type": "trojan", "risk": 10, "desc": "Trojan tersembunyi"},
+    "com.apk.installer.free":           {"name": "APK Installer Free", "type": "adware", "risk": 6, "desc": "Installer dengan adware"},
+    "com.unknown.launcher":             {"name": "Unknown Launcher", "type": "adware", "risk": 7, "desc": "Launcher mencurigakan"},
+    "com.system.booster.clean":         {"name": "System Booster Clean", "type": "adware", "risk": 7, "desc": "Fake system booster"}
+  }
+}
