@@ -3,11 +3,19 @@
  "updated": "2026-12-18",
  "entries": {
   "android.auto_generated_rro_product__": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -17,6 +25,15 @@
      "ver": "1",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "product",
+     "n": 1
+    },
+    "13c54d47c06a4ddeb1c2007def4c412a89d311f23d1653645738b3e3b111e1f9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
     }
@@ -39,6 +56,34 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.autoinstalls.config.Xiaomi.model": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e9aaaf9f06342216e29fc2c8998e8ceb26bc211e2e34b44d0e0271b314e6a282": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1001",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -100,6 +145,153 @@
    },
    "reports": 1
   },
+  "android.overlay.bluetoothres": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8ff49180dafa04dfefc0252008d861c8af78eebc0d1852fd3d23ffd08c1dc9d9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.overlay.bluetoothres.qogirl6": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "48a445375c87fc94b52e13e2ed5aeaecd00e5f3adc49fb980abb289ea42fcb15": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.overlay.framework": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "60482609136c7f69e548de34bc8a760a7730259520cd345f366b4711cd4fca40": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.overlay.multiuser": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c39e90d4eb7b8da5178c43dae332cf0ba7484e846566b1e5f1f365579da96d05": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.overlay.systemui": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "596226ed21dc2b66d22f9fec34dd16277c284ea523f525df22344d4b8109ee01": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.overlay.systemui.go": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9d9016d07f5bf1c6f23d548957681e6d84ff4090c90528ed2aa22589888b5643": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "android.overlay.vivoresrro": {
    "signers": {},
    "parts": [
@@ -136,6 +328,258 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.color_display.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "d05e685317121fef4d54861204397f702326e251750e058b0c6de861409a0fc1": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.core.go.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "454742f51dee6661e0763046a1d9f42dc08ff0c4fbf828e0b274580f3ebb106d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.core.max_cached_processed.overlay": {
+   "signers": {},
+   "parts": [
+    "odm"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "46160b29436aecf9c4c2c6db0fc6ff757f6145ee2ff68e1a9cd323ea7b1dbc3c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "odm",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.core.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "60a598eec2a1ed3452b01d8a9eb1d0351c87a8641c2604ad664da2f40585b856": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.core.pinner_service_qogirl6.overlay": {
+   "signers": {},
+   "parts": [
+    "odm"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e01c6eea4adacaca8ce0750aa755e0b43064492b0dd6cf2c5547624beee7f751": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "odm",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.core.wifi_display.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "1cc2b34829b8b4179e901f3ee80f23614aa2e91fabb8165d2ef2c38940612da2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.cpu_T615.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "2f6c9b7b593ca1513ab04919267f1a3c3c2501939ceef5a6149773080b86dbcd": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.display_doze.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7197aabc750c4896aa69a6c9e4eb38423bb07bce67c43d1e47f2b0e2e02bc0cf": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.display_vrr.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "3aece643d462a01d4d1bc0e4207c77611dfcbb945d810e33bb6680b8807055e0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.navbar.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "38f00575bdb995ec9f1430b9a8f7607c34c6fef726dfb35f3002191294421166": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.phone_core.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "33a639da10ebae29db9cec1f2a100fc04d9bca90f73bacec196e1a5cb07d5bad": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "android.unisoc.power_qogirl6.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "662240968deaf4c951ad79610c866f24eff934917bd7d98aa3e54814ebdb3e9d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -275,6 +719,34 @@
    },
    "reports": 1
   },
+  "com.android.DeviceAsWebcam": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "22248eafea17f4459a7829e324af5b056f5e74263c1e862d5e4866c6afede841": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.android.VideoPlayer": {
    "signers": {
     "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
@@ -348,6 +820,34 @@
    },
    "reports": 1
   },
+  "com.android.avatarpicker": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "75a1f4a528918f40b3bc288d6057f7d87e95c90182a16cb50d7b3d8d9aa50346": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.android.backupconfirm": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
@@ -361,12 +861,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -386,6 +893,15 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "183240f14d4a0511596afe02185bc19de37984106ef7a3c1a4211f70475bfac9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -517,6 +1033,12 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -524,6 +1046,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -545,6 +1068,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "73e2e86163650224ce4fa89e5f52c82e661fcda4fc36ea17318de7eb9247ce02": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -562,12 +1094,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "9ce631cbfb2d59a596cbe7597f7260f7ffba6cd11ae7a3b7481a254631dcb63c": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "apex",
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -589,6 +1129,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d4f2e12f8cd349ed2114135671f3d92e7f19c47643ad869a50b01a21fb3176bf": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -606,12 +1155,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -633,6 +1189,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "6c548b9c06252754236dd1ad9f354664a624f393b21c55d24aeea832ee66ee8e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -650,12 +1215,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -675,6 +1247,15 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "a98565a8cb25d648053c43771d990b5cc7773e354d37e54e222c43f655280816": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -722,12 +1303,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -749,6 +1337,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "0a2f31b4efdb2f56f4e76dc58728409a1481e3901ffe81d90b227ea4cd6a5bbe": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -756,9 +1353,11 @@
   "com.android.camera": {
    "signers": {},
    "parts": [
-    "system/app"
+    "system/app",
+    "system/priv-app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -768,6 +1367,71 @@
      "ver": "250710090",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "39a9e8df71aa0b65960a632cc03aae0076afdba49d586262f54a010a3a000e1d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "540011901",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.camera.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e9eb78a0428cec703947ac37619f4e706cfcc9a0fb159fa30171a0c3735a7f40": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.cameraextensions": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "efed077eaf83a0439b5362bbfa4eb8fcc188d8a3a90778de81ce387544d464c5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -815,13 +1479,21 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system",
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -843,6 +1515,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "6b22d588359af6ccef8d487d5ffefed133bcf33c30faf856c5fa6e2aaa656f89": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.carrierconfig.overlay.miui": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9ac9b1eb4a32666ace2391a7aa510777d4587f5db4d36d94c8c9ba619af0c54a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -860,12 +1569,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -885,6 +1601,15 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f7bb294b968e6a5c3644a358a2dedb9217e37cdb048272eac6882ecc87a92492": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -981,6 +1706,12 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -988,6 +1719,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1009,6 +1741,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "49b3db10f8c46bdb59b974f7131940b2368ac8820bcd90b05169ca59d26893bc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1019,6 +1760,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1040,6 +1782,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "318bdf96d8cdc5f3f603ea69a45f8684c727811d96d0053aa37dc3c0ff7e663a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "812710704",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -1057,12 +1808,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1084,6 +1842,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "c40ae20105b7cade93b74acf1fb5fd75f438b2a1faf4d078d98e0cd06a25b20d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.compos.payload": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "db4fb223c67f7c5df960033d81e817d50622eeaad0025719d0cd1ed8f84a4264": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -1095,12 +1890,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -1112,6 +1914,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "36a75486b41b98484353d58a768db84083585b0685481323bc8847e2a275058f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1031",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.credentialmanager": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "60f18bdfbd4032cc8ba41900996e23215192ad7a9760acc7954c79bbf927b1a5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1120,6 +1959,7 @@
    "signers": {
     "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -1127,9 +1967,11 @@
     }
    },
    "parts": [
+    "apex",
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1151,6 +1993,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0dfb579836c251d86d6b94869855d6436e8f45caee5a7171b99cb7955b8769e4": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -1159,15 +2010,18 @@
    "signers": {
     "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc": {
      "brands": [
+      "poco",
       "vivo"
      ],
      "n": 1
     }
    },
    "parts": [
+    "apex",
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1187,6 +2041,99 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c9fcc444c80d5a61d85e8a6289661729c448f0781e2f77ff09795366d38dd21e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.customization.themes": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "f2322c7c8043990d2bf556f5bb7c53afb48817d105159708f7d0b12586211bd0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.deskclock.go": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "d84316785ede06aacde59e571a2cbe46233382f4593c7731a045466336040c0f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "125",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.devicediagnostics": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e0eba673fcca8a332cbeaf1ab92eebedb2fa87522c849307d05a5921ade6ca57": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1228,12 +2175,19 @@
       "samsung"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -1243,6 +2197,15 @@
      "ver": "29",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "66fd8beb0154a4925504cbdf082575165627b7f857355545c0509f002b9eb954": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1290,12 +2253,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1317,6 +2287,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "aa6602916a77c56347b4ef2f698febd5bd329646b9241ea743efd32ca5a7738a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1334,12 +2313,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1359,6 +2345,15 @@
      "ver": "1",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "bab5321b87f555ddbae084c639dce0c78203b4b26b62c9c83f5656fc29abd8fc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "12",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1400,12 +2395,20 @@
       "samsung"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -1416,6 +2419,15 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "c620e1548d9839e0f2428b1892cbb93dac234d6f680493bbe48f6b462b5de818": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
      "n": 1
     }
    },
@@ -1434,12 +2446,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1459,6 +2478,15 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c0c511772fcfd4e85b9cf8019377295ec3cfb994179d6e13121fbf8d33e5b9bc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1488,6 +2516,34 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.fmradio": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8f2efdc34ce6a506947e1cae725f36f31225bf0179c41917e9087df8ded2e8af": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "3",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
      "n": 1
     }
    },
@@ -1562,12 +2618,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1589,6 +2652,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "93e87cdbbbcf71257bab1a080e14184c2de898e869639f9c6aa31304282dfec5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.imsserviceentitlement": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "65ee529a9f065f86ace40ab488fe7f475ea7d5e36f70fdd028f4c799aae7b7d7": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1600,12 +2700,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/app"
+    "system/app",
+    "system/priv-app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -1616,6 +2724,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "62be2bde52dc01fbdfceeca239a5f73db85f9d520650998761c162400bd06e8c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "100",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -1634,12 +2751,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1661,17 +2785,62 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9cb9f52f004f76e5d05679a2525c6cdf0312b721fdf86bb1b3a725b94e4076eb": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.intentresolver": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "b200453ff016e6d060e41f1f93eac8318aee8d7b1658f731403bc6593a8f8869": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "0",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.display.cutout.emulation.corner": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1693,17 +2862,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "bf973d98a748e66a1a16046a16479fcb47bdbba1db75b32ab276412a941b4f0d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.display.cutout.emulation.double": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1725,16 +2911,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "b9c93ca07b4686be8a99786d619e0aafd02e532b6a99c9e2109c2c4abca9a8f5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.display.cutout.emulation.hole": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "product",
     "system"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -1746,17 +2950,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "adf4f24bada8b5f5d60ca79061a89a89d231a54051e9d07309026de8128f04bb": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.display.cutout.emulation.tall": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1778,16 +2999,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "75202390fb0b09880a397c80519ff5db1bdbf4ccc69e0d6b18fa4ee85a4888c4": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.display.cutout.emulation.waterfall": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "product",
     "system"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -1799,17 +3038,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "e67fcd509fb05f187394e756a4701004f12b66da5e0b0eaef3c3aeb705ebc71c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.android.internal.systemui.navbar.gestural": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1830,6 +3086,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "00d4ce4ce541e80bf24d1a9b863f431b1e741696a36a7d101e849935214c4b57": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -1932,12 +3197,20 @@
    "reports": 1
   },
   "com.android.internal.systemui.navbar.threebutton": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -1958,6 +3231,43 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "bc26724f4d2efc9fcff89af8aa6ecd8a2aa97bfa5ba1bbc1bafd9fb38009ef8d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.internal.systemui.navbar.transparent": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "5430a7ecf3e44cb5731c41096ca36821c431814ccf4eb63ae2488861cfadf2d6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -1997,6 +3307,12 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -2004,6 +3320,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2025,6 +3342,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8d6697c290d71181401d8ceb75b848297ad2546fb29aff31aa11503d82e93434": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2042,12 +3368,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2069,6 +3402,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "76410bb21fe8247efaf895bde08549850e29fb93dcfa6266a394e79a778caa1e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2086,12 +3428,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2113,6 +3462,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "1875795806a4303d3a65b9d8839c4f2f4321e10e517c94fa7a929060e9b3ec3d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2130,12 +3488,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2157,6 +3522,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "1a9ba4ccfcb5e998019f80f1ad588af1f1f7c74981d47292256f781e1c7134f9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.microdroid.empty_payload": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "a2d5b74db5a069f261983069c27259668555d9e0e5dc2330b18c5afe70bee4c2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -2168,12 +3570,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -2184,6 +3594,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "2c0f5109847ddedf4a7cee17b9bf0f37c719c0b1e377b564be704b90cff6f597": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "150000010",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -2202,12 +3621,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2229,6 +3655,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "dbbe5108d21eb4c7c5c75c27deacfb15b18a261475b532fbe76110e5e3671d1b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2246,12 +3681,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2271,6 +3713,43 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c3d35417f4fd8575b97fc89c152e91a8caea2f5f624202199d93f38be5931e5f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.musicfx": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9344cf3bdbededeee84029dde668e858b2cff28fd493b4ad5fdd7cb6affd178f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "10400",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -2329,9 +3808,11 @@
   "com.android.networkstack.overlay": {
    "signers": {},
    "parts": [
+    "vendor",
     "vendor/app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -2342,6 +3823,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "vendor/app",
+     "n": 1
+    },
+    "cde68c6ecbb7e2a153a85d33d484f5c7f063b984be3d4d594525dd1d0953b8c2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -2406,9 +3896,11 @@
   "com.android.networkstack.tethering.inprocess.overlay": {
    "signers": {},
    "parts": [
+    "vendor",
     "vendor/app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -2420,6 +3912,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "vendor/app",
      "n": 1
+    },
+    "22daee7b3e090f7a307bca3685fb3674609ffe2d28c15b5afc095e06e15a13b9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
     }
    },
    "reports": 1
@@ -2427,9 +3928,11 @@
   "com.android.networkstack.tethering.overlay": {
    "signers": {},
    "parts": [
+    "vendor",
     "vendor/app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -2440,6 +3943,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "vendor/app",
+     "n": 1
+    },
+    "1c897e7a3923de6f16dfbec14aab054f8174e0713e0af6ecd89600cfb69dc723": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -2458,12 +3970,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "0b43d7feff67692ef8f6557232985c8ef75d0117c86b5bc02f4c2f8e52886c6b": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "apex",
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2484,6 +4004,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "902a1976d12c15c37f9a6051077ee14045f245747a33cb89695f237399ddc3aa": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -2558,12 +4087,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2585,6 +4121,155 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "e146b6bbcb38148be546ac3cdd62d86d15730bcb70d873b3492db47ee7309e56": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.overlay.gmscontactprovider": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "23cb048ce8c124c9bff868a89f57534c5f1e586afe7b11341054e858207d48cc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.overlay.gmssettingprovider": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cc9d8615a3e76d94ba332f8d2a0155754bd61d7da94bfc07e4c154402a8539e4": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.overlay.gmssettings": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "0065625b44223a4b7cc68cef01482036144b983813d36aa691ba01b8cc92be14": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.overlay.systemui": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "890fca2c044d2e960f201b40753259cf57870de395c4826ca9ba25e2f7d72d28": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.overlay.wallpaperconfig": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "4f7e815bdf9db3750d9dc217293e7d2eab2f4b629c852ecb4329ea308bae948c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -2602,12 +4287,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2629,6 +4321,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b6fb204a6b83757e4775ca12de73ee182198942d98f3cc7afb060aa8b17b5180": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2646,12 +4347,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2673,6 +4381,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c6858d5039c3a8756b682105e059476685cfa6cb3c30463e7a051291b6aff2c0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.phone.injection": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c886b8ba49caec3fdfd2682f6dc3487b98b16669f6ad6df0945c645a2accf525": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -2690,12 +4435,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2717,6 +4469,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "038d7e1bf169e47ede5301e10af1d7dd1687b656bf2dd1165190c07f4eeb673e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2734,12 +4495,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2761,6 +4529,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "76cb22de7c56844a503f8cd4a9b727b9452e3dc1d398d33a3e54b87fb8c37404": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2778,12 +4555,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2805,6 +4589,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "82e6a7d9bed42a693c8343762a6eb8fc5cf679cd61514dadd33ea8fdfe060f29": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.providers.contactkeys": {
+   "signers": {
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "75dd594560826da391080879cf864be47fd95bfd172ad438fea903081daaf14b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2816,12 +4637,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -2831,6 +4659,15 @@
      "ver": "100105",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a22416c9a1538d104c3b42102151d7adcb9d3feee7f8472c6824036155c87712": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -2850,12 +4687,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2877,6 +4721,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "daa5bb8b31835916eb8f7aa6392a6462ef62d9a527368f8098ce19e1a858e96a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2894,12 +4747,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2921,6 +4781,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8114881b861b95a9d2f9dae6224ea8d76d40c584160b2ce6996e80527cdd51fc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2938,12 +4807,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -2963,6 +4839,15 @@
      "ver": "1024",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6ef1ebc190a20f39ed299d22ca1a5889310bde7f632ea31fb647809b55d4f998": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1024",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -3010,12 +4895,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/app"
+    "system/app",
+    "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3037,6 +4930,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "f4c7dc3ef9ff294e6514d591c641026f73fdb1e2d0570bda4709d16d73103115": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3054,12 +4956,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3081,6 +4990,64 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "4f841b98d3f70dde5c1a524abcef45f56f6b333eaf39afb412680c0b50ed789c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.providers.settings.auto_generated_rro_product__": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "07eb1957a16c9bf227a6003b8219a5a20684b0fdd1eb1d2ae7759ba9f5f837c8": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.providers.settings.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "f66a0d1ebe2469d446c82a5e50be32993ac568a98999a0515b06cbc19e70e591": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
     }
    },
    "reports": 1
@@ -3098,12 +5065,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3125,6 +5099,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "491891ac700b4bdfc9c0b7e6cc3783ab528681a795d6ecdccabaa180f3754b4a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3142,6 +5125,12 @@
       "vivo"
      ],
      "n": 1
+    },
+    "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -3149,6 +5138,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3170,6 +5160,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "a90c563146b05c5dd3f021daad051f9a9b5ee0793c42c65bd3d2e50d4c7e858c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.provision": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8b3cf8955e8e38fcb71282474fa687b2e2e9d1aa2d9793280f7bc27b12e1fd1d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3187,12 +5214,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3213,6 +5247,71 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "d8a09a62aeb4ab66670d2a609855d6c219b799676b7c8a15ca85651f79472f71": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.rkpdapp": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9d44eb0213f4804b3ad9832c523d37e53dbea2f291ea7c3f7deff15bdae8140c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.role.notes.enabled": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "632908bf8be6fc1fa2c39c1c6f4999dcacf35ee1cffe8ff0d6ab766e3feda429": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -3275,12 +5374,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3302,6 +5408,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "075a0323604a3320d8f52144a08715aace87f84d8efbe0a1e7b48b830b5f707d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3313,12 +5428,20 @@
       "samsung"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3340,6 +5463,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8770f387d721a614f35fbd6b672f8a4ab505bf0755e19188219f20c18523a5b3": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3351,12 +5483,20 @@
       "samsung"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "product/priv-app",
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -3367,6 +5507,43 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "23f8223560075b721849317113758abc35c39f319004d43b417f7f7db0c94a78": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.shareMe.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "f50b90971cf141b36d9473234695ab15a681ed8101f722fff31a844db3b3349e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -3385,12 +5562,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3412,6 +5596,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f4483ec0ba44ee716473348c33bc3a7614482e57579191fc99e636f8dbbad813": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3429,12 +5622,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3456,6 +5656,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "900bce9531bcb37f13d75f801ce849e662f319cd26d5e6e75657cd67cea7c146": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3473,12 +5682,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3500,6 +5716,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "062a2055250fd2d05dfbb46842a818d9b0fd61e7e0c828d51a33dce9fadea207": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3511,12 +5736,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -3526,6 +5758,15 @@
      "ver": "30",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "eb9e4ff7e041600b281b2c4b053507b73438172252df4640e43ff91a1b7144ba": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -3589,13 +5830,21 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app",
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3616,6 +5865,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "1e690ebd121a6f84144e570ce02a103b8609ee3d5e4eaf3b845f0334b9db448a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
      "n": 1
     }
    },
@@ -3662,13 +5920,21 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system",
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3690,6 +5956,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "d59f22aa7deb3c452fac7ca23a42310d84d3dea2d1f573c42853cd7e1940c371": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3701,12 +5976,20 @@
       "samsung"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -3727,6 +6010,43 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "4e5c624d011642f136275e6c30dab28d7d2912f149516e8e80e59951dce5449d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.systemui.accessibility.accessibilitymenu": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "ad9ecfb3d0e5d0f546bdf399aa5c45a270224e7654abbc512569f5e6c22503e9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
      "n": 1
     }
    },
@@ -3985,12 +6305,20 @@
    "reports": 1
   },
   "com.android.theme.font.notoserifsource": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -4011,6 +6339,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "cae8069499b8a9fc573085738c4df7a0bebc46416a8242c1c801f67049551855": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -4672,12 +7009,19 @@
       "samsung"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -4688,6 +7032,113 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "306f193366556ecaf657dcfc46e8e85e35bdac7f2eda2722f960eaab19022755": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.unisoc.phone.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "70c73e71724a3e07529c128fb333bb1fc635499c639a6f40eaa1470a0dde7486": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.unisoc.phone_hac.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "68920a4863c97fb17c82c5565e881cd1976989b443747cf820c33d5606b9e929": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.unisoc.telephony.server": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "2aa4263e9f78ee61188515b4b5af91a8b1fd9291314035672f122fe28a72a8d2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.uwb.resources": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "fbe751045c3877991b448f622db5ff717ed4ab49ba74c81cb2447c0d9340efc6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -4701,12 +7152,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -4726,6 +7184,15 @@
      "ver": "85501920",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "f3d20a35367d09687833add0e78cd7e542e1c7ad7bf88139454111a9eca8cf6d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "85501940",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -4755,6 +7222,34 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.virtualmachine.res": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7b104b19fb92810188c1e833f2768cf5e7220689343cdc159451b8acde8f1c99": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -4801,12 +7296,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -4827,6 +7329,43 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "b66593b75d17c6e6d57a0e77028089a0e89227d3b38d2973be3269efcaa7d269": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.wallpaper": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "a1ee723a0e048170e37a7d1c00257c9a3c0f2f8243bfb3ef1f42b889d26ff89e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
      "n": 1
     }
    },
@@ -4873,12 +7412,19 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -4900,6 +7446,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0364e5906a60cef80979faa8cfd122be7b9f72fd81239c9097e84dfc4b044d8b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4917,13 +7472,21 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
     "system",
-    "system/priv-app"
+    "system/priv-app",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -4944,6 +7507,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "fc89a9bec97c1b23ca7e24cb5ad202f38827b4e27e1fd5ceb0c78cc482dfa85e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
      "n": 1
     }
    },
@@ -4992,6 +7564,69 @@
      "ver": "1",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.wifi.resources.uni_marlin3": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8bc4e3980dd05fb405a705a3ed13187a7e2f89040b4a2174b604bbd82397c172": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.wifi.resources.uni_marlin3.mainline": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "61e6643ea1d753f56ea12db9c6d56144b88a7194e53101378070080979498576": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.wifi.uniresources.marlin3": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "6262b001b3daf29f0a92741e6f8a45e36d62b081a545111b462467db39c74c9a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -5299,6 +7934,34 @@
    },
    "reports": 1
   },
+  "com.bsp.logmanager": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "61490efd110308a9215cc2fccf72b1dfb11c36ddfff574bf4c107ce12300a0ff": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "137",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.debug.loggerui": {
    "signers": {
     "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
@@ -5359,6 +8022,7 @@
    "signers": {
     "b92109b59095955ccaaf5ecbcf0f153ec9640a4658c101667ad96b7e499a4092": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5369,6 +8033,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5379,6 +8044,15 @@
      "ver": "1126650162",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "9134e158b1a3fdaa64a208cd56d2631b1f31288f6a8bce837525bb01f3222149": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "962245724",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -5410,6 +8084,7 @@
    "signers": {
     "b92109b59095955ccaaf5ecbcf0f153ec9640a4658c101667ad96b7e499a4092": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5420,6 +8095,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5432,6 +8108,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "d5955b2e32c9f15a78300e782a6df4510e23983196ee5c1827f9b213edf541a5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "981583899",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -5440,6 +8125,7 @@
    "signers": {
     "b92109b59095955ccaaf5ecbcf0f153ec9640a4658c101667ad96b7e499a4092": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5450,6 +8136,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5460,6 +8147,15 @@
      "ver": "1126650135",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "eab94d2c2e35692ebf13dc7679f86624e2305b294b757be8164ae87b8fe50261": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "962245571",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -5550,10 +8246,150 @@
    },
    "reports": 1
   },
+  "com.go.browser": {
+   "signers": {
+    "b8bf840ebb6207a3da4735334436393c6b0de22a72dc18476efa0814284bf06f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "3502405f22aa07312007b947ec501cb24e034cb712722f4be072d36c2861b5ac": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "20250424",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.gogo.launcher": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "16730a9e01f29192f04a50665de917c9e155476fcb93af95c74e6b83020a84e7": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "40252000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.goodix.gftest": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "73b2866a75b95e8da356d19a16834c5938c0bba3695ff14c78a2b6be72f1f344": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "5",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.ambient.streaming": {
+   "signers": {
+    "a08a4f9cd154f5f00d6505a6ea166384c71e91f4c9d468b982fc1fae2b892e31": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "824acfe8f4ac73b414505548e03c18e32f75664e6cd759b04a69eeb6e4b5bdcb": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "100144660",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.docs": {
+   "signers": {
+    "1d4f2ef662f8d086abe035e9f5c3ad34700baa831f3e7e32edab303effb8f156": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    },
+    "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "b1e72769412f3b1b87faf6dcd609e1a4f125ec034a990f8ec17b5389daaec099": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "214733669",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.apps.maps": {
    "signers": {
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5561,6 +8397,7 @@
     },
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5571,6 +8408,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5592,6 +8430,77 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "5f58dbc13bdc9ba59c33f366266b67bd86885f241c7db3f4104ae5f38e7f8bfa": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1068916962",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.messaging": {
+   "signers": {
+    "3284b53cbc699d6adf924945cc5a26dc5a0066b1d6767ffcd7bca44d0ea9fab8": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    },
+    "cc75526d6c0f80ac3b3a84eb44838440dbbe6b124443a7c7d7bd19182ac022c9": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e5fbd6cb196825c8e689123c2df99cb1a7930c2cceacfffa21b6f684ca2a29c8": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "329290400",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.photosgo": {
+   "signers": {
+    "b62cf0900cf90badcac00c3c9f7a4fb822c805ec9ca2fc31a6b338af5eef5a88": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "bab9206bbd925ae5b25b123a6f0f13c300e118d6bb50aafd123561c2ac1e7d7a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "26154612",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -5600,6 +8509,7 @@
    "signers": {
     "56be132b780656fe2444cd34326eb5d7aac91d2096abf0fe673a99270622ec87": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5607,6 +8517,7 @@
     },
     "e4c43ce273303895c4ebd281cc8f64af74c088b7de703cd327afd984f49d9478": {
      "brands": [
+      "poco",
       "samsung"
      ],
      "n": 1
@@ -5617,6 +8528,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5637,6 +8549,64 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "d15a86d9d7717b09142bbd526338d2d2f6883a66c092f1b915b831d6df7ffdb6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1167148",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.safetyhub": {
+   "signers": {
+    "a0332928e61e86f1e683c29dc6e55f5181127b9f5ed8a7c4e84f9b8718f006e3": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e0756851fab8f31ccec0b954844da373d6b3cc4952a03a617fbef36108b65b60": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "100918613",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.searchlite": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "aa8f7886a7c6ab2d9008ef5589d7a86e2d77acf36d52dc21f821cab6bf2c1ee2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "11886818",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -5670,6 +8640,34 @@
    },
    "reports": 1
   },
+  "com.google.android.apps.subscriptions.red": {
+   "signers": {
+    "e357f022ab8edb771e374e586808e268c914eb34dc6c7a068c0e0a05c8128953": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "d111b63d697007c36df3bab7d2c14dfc6bae6ebe110c0a557b16727e5f7d09ea": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "685214",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.apps.tachyon": {
    "signers": {
     "07dd0cba5a365fb227b16d033bfd605102dfec275ebe910b617e81acad2113fe": {
@@ -5680,7 +8678,14 @@
     },
     "7caab6e6ba700e0ddcf75cca52b8c3b19a3c7d23308f7eb177a64eb2476197bd": {
      "brands": [
+      "poco",
       "samsung"
+     ],
+     "n": 1
+    },
+    "169c54643151c150ebae8f5e7f33b20a384182751861df4f2fe8b7f40a1ef44a": {
+     "brands": [
+      "poco"
      ],
      "n": 1
     }
@@ -5689,6 +8694,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung"
    ],
    "apk": {
@@ -5698,6 +8704,15 @@
      "ver": "7393400",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "7babe05adc3474a73c90492322f5bab270e64f1b3596c24cc7aae4e5fddb8460": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "7820155",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -5736,12 +8751,14 @@
    "signers": {
     "07184f6ee5cd6ae54bbe55745e79368ba91104b3cf49012298c77f07c1f4b2ef": {
      "brands": [
+      "poco",
       "vivo"
      ],
      "n": 1
     },
     "bc8205a11ffefd2de6dd66538e2e329c98e529dfe30ed66171933a6e183248eb": {
      "brands": [
+      "poco",
       "vivo"
      ],
      "n": 1
@@ -5751,6 +8768,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -5761,6 +8779,77 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "b83e8f953589ace377a30cfe69e7ea4b6a75a5e6b0b2afedfd3eee46f9a925da": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "899817",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.apps.youtube.music": {
+   "signers": {
+    "6a2f65ec694a6a632acdcb5080912a565f903d4b8d83f0eb8e44fbdf2660d8e1": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    },
+    "a2a1ad7ba7f41dfca4514e2afeb90691719af6d0fdbed4b09bbf0ed897701ceb": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "064f2d78168f43b2b6bb351d77561fded0229ee6d7c065ee59754888b7e6c31a": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "94953240",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.appsearch.apk": {
+   "signers": {
+    "4df8a79dcf61b91dd576f977439891e0acc704a9c9f334b2e46a1f75ad203247": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "07bd98dc188908988ea57061ed5a7c376cc4d652ced7f52919a2c10bc5d75ae3": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -5788,6 +8877,34 @@
      "ver": "1353029",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.as.oss": {
+   "signers": {
+    "071f09456bf1a8e8ad2e808ffe6a0ebc13582a7e6f9aba13e47280ad9a85d833": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "10059251762a59d458e193236ae81771e70169fa17aca670d1c8c3afbf7721d3": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "123431",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -5822,10 +8939,67 @@
    },
    "reports": 1
   },
+  "com.google.android.cellbroadcastreceiver": {
+   "signers": {
+    "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "5af1de6f1e2218028606e6f5cb56a2acbb4a8d3e89d42a09c1c9d8a6797e6bd2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "300000000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.cellbroadcastservice": {
+   "signers": {
+    "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "1b409439e0a9a8c1e734c594072af24b732ef52863429e96c361bfea9eae8680": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "300000000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.configupdater": {
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5837,6 +9011,7 @@
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5857,6 +9032,71 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "ac0bf4d986e58e12ddb2e535691448a79259b13f85c4bd4350891bc60ce86303": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.connectivity.resources": {
+   "signers": {
+    "cd5e68fde6b74b0b9749b22dd74a623334d0de9339bade5fa0fa239bbab7be56": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "ed27635445a16ff7ca32633aaf9aaced1790de68e9b4527cbdcc47ab6f3b69ac": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.devicelockcontroller": {
+   "signers": {
+    "d6e317de316fb6f005d7befc70077097d0e175f2a95135ee13c371cfd0f50b71": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "88a15c60182991b35ac9b3eab0b266143419032963b9db70a7bec7fa2f5b985d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -5905,6 +9145,7 @@
    "signers": {
     "184605095be6ca22d055f34efaf01344fd3ab3b5638c30627610eeae8a260b29": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5916,6 +9157,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5937,6 +9179,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "cd3f1ea33c7be8fbf53060fefbced0101de1a40f4b8b6248a8bfcaea89f85c5f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "351524040",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -5945,6 +9196,7 @@
    "signers": {
     "d14a5a7cea1e26b88a1ef0731c9bea61d0cf6cf30748af31edd22ec8762702c6": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5955,6 +9207,7 @@
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -5976,6 +9229,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "1ae4846b5c2573e032dd1afa7de8416939d3b1d24d1ffee77ecb48edfd9be51b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.federatedcompute": {
+   "signers": {
+    "a17e89405d633a676008d9b1bd10ccdc0f6ef8520f1581be7fbe1e07162955c8": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c6ccfd0fc963d7cac7cf97c308c801edb9df4d4d141a0f786bc484dac09ea3cd": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "372899999",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -5984,6 +9274,7 @@
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -5992,9 +9283,11 @@
    },
    "parts": [
     "product/priv-app",
-    "system"
+    "system",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6016,6 +9309,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "26050143b0d697978c7b547c545bb6a23317c3a2f14334bb0ea93b39e08599d2": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6026,6 +9328,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6047,6 +9350,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "ed3e0e8f1e680b9441424016b9baa9a0961cb3853d9363dd77f307fde90390ba": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "66160149",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -6057,6 +9369,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6078,6 +9391,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "ec3d0d1196280e743c91fc6946ba366859897c70075161683f2db484d9446db6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "264531067",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -6086,6 +9408,7 @@
    "signers": {
     "8a2978953e4442cd719fc953e40ef899c965d71599a27ba973e884f014d74a2d": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6097,6 +9420,7 @@
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6117,6 +9441,148 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "bca584aeeb3d1be4eacc8812c189bbb9ed0ba354bfa27ccfdae5695d4ccf1259": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "3",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.gms.supervision": {
+   "signers": {
+    "84ce21fa4f621e838cbc8c4d2cd6010fec19afdcb4978926a3f1fd37a3ae1676": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e0839e9d6d92ad034a4ac26c64fbf72a005fa91588c6a03cfbafcc6c1f9af144": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.go.captiveportallogin": {
+   "signers": {
+    "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "912876239d69d3e4b2265aa7da12b0e098bd911f9c05fdc526424d1890cca0de": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "351510000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.go.documentsui": {
+   "signers": {
+    "e9c8360aaf7408f3f1436e10830bf254dfd0270ff1e2debac3a60f769e21a229": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7ce8132d063b4f4d0ff96af34be2a6c9e6591a28aa3fe774040a726535325cac": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "373040040",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.go.networkstack": {
+   "signers": {
+    "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9763f77fdf585a00f822018a99a65bd901428af45b97c1b52cf2016448c8c604": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "351510020",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.go.networkstack.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "bde63997a45186d7fd3a1f02d0bfec912fb3a0aca4a264f520d701e161410ae6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -6163,6 +9629,7 @@
     },
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
+      "poco",
       "vivo"
      ],
      "n": 1
@@ -6170,9 +9637,11 @@
    },
    "parts": [
     "product/priv-app",
-    "system"
+    "system",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6194,6 +9663,133 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "748a7b1eb1edf2ca7928fe9f1e1f69df16f913755da7b657e62f38a55f0bbff7": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.health.connect.backuprestore": {
+   "signers": {
+    "87de6991b9c4bc7937bb9938477b3e54ab32d00e7da1cefabac19273a09befaa": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "261c5a914aaadccb02b6720a93f50aa6f067cee3a800d6753438e942c02fd403": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.healthconnect.controller": {
+   "signers": {
+    "50e7bbad88ac5ab91783612fd681536300f26fa5a5bc209ea0ad81518bec9a65": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "a881f25709413a2e80b427f62bd761b4dd8d9128f02acc052777b6740375b9ad": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.hotspot2.osulogin": {
+   "signers": {
+    "ee7cdddad1e412c4aeb614a2dc74ecce03215c4e48770ef208e7145c78252e4b": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "5bc6b2167750840d3a9185e7abd5bfb51c79bb1c46492173c9ba93f28c2472a4": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.inputmethod.latin": {
+   "signers": {
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    },
+    "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "fbab2ff2b946ebaae2a4ef3270c418dc9c0d311549495c4295cc6f3e1bffe219": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "176071770",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -6202,6 +9798,7 @@
    "signers": {
     "7b5ad55180a48a1f30f35377c0f9e5f911bf942fb4cf83eba255a0ebf580beef": {
      "brands": [
+      "poco",
       "vivo"
      ],
      "n": 1
@@ -6211,6 +9808,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -6220,6 +9818,15 @@
      "ver": "60236122",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "6b40612f00010a3ba89a65101a03ba149764e35c4835cf97204dec902abff98b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "60236122",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -6364,6 +9971,34 @@
    },
    "reports": 1
   },
+  "com.google.android.networkstack.tethering": {
+   "signers": {
+    "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "84b193771d82f769f4e0d0b8e4e6bcf2a3c11076ec2eae71e939e149f6793ed0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.networkstack.tethering.overlay": {
    "signers": {},
    "parts": [
@@ -6385,10 +10020,39 @@
    },
    "reports": 1
   },
+  "com.google.android.ondevicepersonalization.services": {
+   "signers": {
+    "8c84d2c0c59683fb0b9bda31a1590ea14f8e915fbb3331048d2d6968a8f6f182": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c46c38880818c0ea524e068532259f9127b61d7954f392b315deec9fdbad45b8": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "372899999",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.onetimeinitializer": {
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6400,6 +10064,7 @@
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6420,6 +10085,43 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "6b2d95e55fbf2b22dfb17fb8febf94b036e34bd5c2809b2b964875772faeb1d0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.devicelockcontroller": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cd52e536848bff496a9700476a85ea5884d7ac6e82e5747ad5bd654e8e895e77": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -6447,11 +10149,20 @@
    "reports": 1
   },
   "com.google.android.overlay.gmsconfig.common": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "product",
     "system"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -6462,6 +10173,99 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "3bda0302deefbeddee0d6f5e4bbdb16e6980ebbe4949b60aa8a055d705184c99": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.gmsconfig.gallerygo": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "72805407e37416ae097a7e5b1d1821e24bb9da8caae7674b98b8b67fdb045be8": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.gmsconfig.geotz": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "2814f22c1b50bd23a5b8e476208bbdbda502286fb3f91f5dd689f5fdae5f27ec": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.gmsconfig.go": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "fc18c737f3510a20d7c0b4070fea96b610c909b2cd099312e6936615549a038c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -6488,6 +10292,62 @@
    },
    "reports": 1
   },
+  "com.google.android.overlay.gmsconfig.personalsafety": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "647af64b04f40f164ee4ddcf469e020e665c52c1c5f5c288e0db5a07d703055b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.gmsconfig.searchgo": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e4717ce849f2dd4c37923c293aa810b0bc4e30f1cd49cc54acf821b6f781bafd": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.overlay.gmsgsaconfig": {
    "signers": {},
    "parts": [
@@ -6509,13 +10369,49 @@
    },
    "reports": 1
   },
+  "com.google.android.overlay.modules.captiveportallogin.forframework": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cebdbd9d2db6c75d663f83c4aa853d0051f5caf056e49b53f454e46e97062f27": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.overlay.modules.documentsui": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6537,17 +10433,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "73d0e5a7c95fac6053a38549f917aa85b58f980e7c7f8c5ff1605acf64738e01": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.google.android.overlay.modules.ext.services": {
-   "signers": {},
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6569,16 +10482,62 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "41826e847e773bcdcf389e184d6646349c4614500b9d79746c9deb347971cc42": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.overlay.modules.healthfitness.forframework": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "743ec871983eef5b7d3ccf2b050fa4913b0bf8189eb86536da55c186a317d560": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.google.android.overlay.modules.modulemetadata.forframework": {
-   "signers": {},
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "product",
     "system"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -6590,17 +10549,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "fc48907407fc411b351a8b80aee7f60842e20dec858783593686a8fc5a5ded6c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.google.android.overlay.modules.permissioncontroller": {
-   "signers": {},
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6622,17 +10598,34 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "f5a88367cedfbddbb73397eb66f437d2159d0f0b1ae637e277ee083573aa1eed": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.google.android.overlay.modules.permissioncontroller.forframework": {
-   "signers": {},
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6654,6 +10647,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "69e4e988d7a71a119d0b3459ccf2d8065864c1a57f53641078a4efe42f8230f7": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -6662,6 +10664,7 @@
    "signers": {
     "197f667ae126af53a8a891b5d5c81d7c0e48223b3e828e51870a4aeadd9e8d9d": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6672,6 +10675,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6693,6 +10697,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "24ed3cce398404a197eb26e0641a11e24e744008ea07a803de991f0c56f83e1c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6701,6 +10714,7 @@
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6711,6 +10725,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6723,6 +10738,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "fd2f4df5f59a762224e0d996c14d059b6662cbd98e55fd4fc735d53476397070": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "17309",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -6731,6 +10755,7 @@
    "signers": {
     "89dfb5047ee01929c2184d68ef4964f2a90af124c3233828b8f640d9e6c00f83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6742,6 +10767,7 @@
     "system/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6763,6 +10789,43 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "1be87408ec82103df7697276ef67122e1358cbd48688e13142bc9b34e8171228": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "373510380",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.photopicker": {
+   "signers": {
+    "d3b3210bf9da7993e19d9c2ba6ce2ce7ae8a5b0a4cf7441d9370572ae7257f46": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c823c5317ac5795e2b5fdc8f56defe795de02ef0638a4174da7656dad434da10": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -6771,6 +10834,7 @@
    "signers": {
     "7ef3eedb4f48ecf11e3170ce2ff42dfc0de47cdc024576133275adef34afade2": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6781,6 +10845,7 @@
     "system/app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6800,6 +10865,15 @@
      "ver": "4",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "72b91e0228e4c55ded7de765fc02e44a6a50b1bb087fae0e55e04dc1f75469d4": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "4",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -6845,10 +10919,123 @@
    },
    "reports": 1
   },
+  "com.google.android.providers.media.module": {
+   "signers": {
+    "d3b3210bf9da7993e19d9c2ba6ce2ce7ae8a5b0a4cf7441d9370572ae7257f46": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "551860652561eed76374521e32b52e4d502559dd0d2fb75372fddf2f26cc309c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.safetycenter.resources": {
+   "signers": {
+    "5cfc7e009ab3fb580bf7ad797fa298a72c470196d406a0a0d4d53751c635fa48": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cc4fd886324e3e322daffba24ecad5e40991a6601946684f79c51e0904887724": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "339999900",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.sdksandbox": {
+   "signers": {
+    "58738f5aa5e1bd3f72439d415ff25b449e23af053d33ed3ebcd40c3e9f47a7ce": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "0708afc8e63221670db87a221f5093fa38f36f644a6b5ab4f8ac20fba82267d0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.server.deviceconfig.resources": {
+   "signers": {
+    "d36b4575c1aac533d97c3983e9c94a313625e7ccc4094662caefdf930f75f5ff": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "50480ee1abe09e9bd33b5988b3a4b463ec3cf9aeb8a6e543c78edf1dfa7f7f43": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.setupwizard": {
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6857,9 +11044,11 @@
    },
    "parts": [
     "product/priv-app",
-    "system"
+    "system",
+    "system_ext/priv-app"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6881,6 +11070,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "e9066bc8847670d9e8d72459269d4311c7d7968cb90dff07918d99fcaa3eb46d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "34895",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6889,8 +11087,15 @@
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
+     ],
+     "n": 1
+    },
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "poco"
      ],
      "n": 1
     }
@@ -6900,6 +11105,7 @@
     "system"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -6920,6 +11126,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "767e4c9a2c6a57cf92e0518947481cd99da78321d81b83fa07813c0665d29c74": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2017400073",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -6969,6 +11184,7 @@
    "signers": {
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6976,6 +11192,7 @@
     },
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -6986,6 +11203,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -7007,6 +11225,49 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "e0cb1319b5a7aeacb2223f8f13fffcef2700995d879e5535b35bec0c8ec7154c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "210698265",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.videos": {
+   "signers": {
+    "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    },
+    "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9e9f6ac1ad829666d628f337183c43577b1d3877cb87f168f8041acdc8be8f78": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "439891991",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -7017,6 +11278,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -7038,6 +11300,71 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "35350d178a60e13023a7d3a6d7e42b36396345f841bde8be8f9615f62e466f17": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "812709203",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.wifi.dialog": {
+   "signers": {
+    "eedadf3ec275aac62928ed8ae6300b282bc9f2e153517b90d3fe259a44e744b5": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "0e1196f29d2e67082624670c27880776fd4cb464deec80d3d2ab30b6c8eebc1f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.wifi.resources": {
+   "signers": {
+    "ce0ff265e2d7e4c685823fb03b4decb2e572695ee35e38983f830e6d49e412d3": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cf3621e5c9d81b986314596804fb69958b3bb0069ab86503977e151e9ca8db10": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -7046,6 +11373,7 @@
    "signers": {
     "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -7053,6 +11381,7 @@
     },
     "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6": {
      "brands": [
+      "poco",
       "samsung",
       "vivo"
      ],
@@ -7063,6 +11392,7 @@
     "update"
    ],
    "brands": [
+    "poco",
     "samsung",
     "vivo"
    ],
@@ -7082,6 +11412,15 @@
      "ver": "1561317016",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "f979d90aa36cca16433f3f0f1b773a6cc263d174996610907293ea03684680ac": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1561317016",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -7150,6 +11489,62 @@
      "ver": "114184",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.mainline.go.primary": {
+   "signers": {
+    "195976448fed0bc9c7ed75025e4bea01ee4970564426dc2fc61271fc56f52d31": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "b5bed00b839831f2f0cd3ef31571fa16c8bcc9f85e4367c5b445aedbef7033d0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "373529000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.mainline.go.telemetry": {
+   "signers": {
+    "352cb66b8fdcf3bdd0dec1e1a9634add58967ff3342572022de7a88666a51a70": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "57993107405455e0a7ac1c4e6dbf12f5acab1ce10f7b5f71e7a203b607f202d0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "373060000",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -7234,6 +11629,62 @@
      "ver": "20604",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.huaqin.factory": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7c6e43dce4800b09655f3f37230ec0aed3974eace4b3a63bb1fba44dc3d589c0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "40",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.huaqin.sarcontroller": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "1ad38cd7ea5fd23782d2de6b4ab611917a8a53fcabca78f42b66bb4f4694ca6d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "102",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -7814,6 +12265,146 @@
    },
    "reports": 1
   },
+  "com.mi.AutoTest": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7eafd1975e8d241b8acc6dcdd546300cab46e86b0ab10b03b1621567a6ed7017": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "18",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.mi.android.globalFileexplorer": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "4a4c4bdb18fb705cc564d83652f508e8969d14ff9f0512eb0aff9ea499ec7a37": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "20240041",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.mi.android.globalFileexplorer.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "159c14ce39735f82119388b9c94209feb2eac69c422e92fe6b942711ff89d440": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.mi.globallayout": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e51c30b9114873307bd084faa5cd83d28e1a6c2a6bd5eb9500ed13b47d5315a5": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "3010043",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.mi.globalminusscreen": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "192cf0b81dcd7532da7ca78a363fb1f9d2661052e98df65588b84d8e4840eb56": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "202503030",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.microsoft.skydrive": {
    "signers": {},
    "parts": [
@@ -7830,6 +12421,356 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.analytics.go": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7447d886f655d18bc89b0a0cd2c06cfccba47f7a9284be0454bf4b0c6df00bab": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2026052600",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.bugreport": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "6b407473a4162016f9d9d49e6f53a9c063a41562450c37d8030a7c88fa6bea59": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "15000508",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.cleaner.go": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "49e42f27fce1bb88547d8b35cef4a7e8498a81f0bc32e5556fdfd14d779dc2bb": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "627",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.gameCenter.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "9d5390f2b34d1e8012adabce43bc871e4e7db4c6b899fae5e61de23dea2c7979": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.global.packageinstaller": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "20d6b825ec3fecf6a45db4d87ba9011fa5cf1001b9a2fe9d224fd5c6804589d1": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "394",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.msa.global": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "7f1503cb0e09b005c6375330ca76371639cd76cc1d5dff6cda2874c0a03af197": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2026090200",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.player": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "212b1868bcffe30410b523a63aa66a6138d5224c5818c3c5fad0e583606cad68": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "5570",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.player.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "de8e03d4f158d0e514565dfe0be0541570b0bd6272e33070a002e603562f4c48": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.qr": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8a9017f256475b6bdd0109ac7e805f5d5b9ab0eef3060112e1924519812c79fc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "20250327",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.scanner.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "2c6d214744a83ee8e422055f59f7453b7f92ab8ac8594ed956dc4ef7b67f906d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.theme.lite": {
+   "signers": {
+    "3ef011d4e0622084d2d18fc6d7fc45e45fb8fcf84865bc622582490ffd02e864": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "240c43166e6b5e5c1806b1a5ae0e8309b85d90e26becc872aae43bda25791eee": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1000019",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.videoplayer": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "068a1cb52431ade62ded602728fbd3947481526f92294e6184fd06d6f8a03931": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2026110960",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.miui.videoplayer.overlay": {
+   "signers": {
+    "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "53cf79d109d8cfec921faaaa44822f4fe8491f63afee5b33e23d46c426f1ae4e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -13140,6 +18081,328 @@
    },
    "reports": 1
   },
+  "com.silead.factorytest": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "eef102638c8f0bdd7fefbb058e24279195159ee00fdd4b510b4525e72e0f6acc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.cameracalibration": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "a14969103a8a1691d4ec2b0431e352839ef320e45f34610c5c7810b62d8a0065": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.camta": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "5b3ca10495df4d04a88c1c2eeeb86100233beaf05e8799ea04223406f0bd511f": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.engineermode": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cc9c61dea8f68bc8c7b758026742ab2631bd143c0ed937ac5c826ae7f103d36e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.linkturbo": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "95ed66fa468b9191e6163848ec1a2da490ece1c17e889c206631fb63aa92d9d3": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "34",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.logmanager": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "528a1a3ccf5c17a44792c1b7b9605a3d6921e2a8bfe71a663c0c9dd01612bff0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.omacp": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "f6abd5ff0f4aaf7011f56ee7ae0f1957e6d516e8de500275deabaca8e05203ca": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.powersavemodelauncher": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "09151fb3ffdf77624ca1c70dcd81dae7e5c7a2750ff2ff9da06e9cb048de2bf9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.uasetting": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "541cbd529e4a36560083b8fb27146932ea33ceee9141d41146c0a0c7e839e86b": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sprd.validationtools": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "4f3627d9f2646407962a5cf762bac453fdc86b3d247bdcfeaea316462e6b5765": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.spreadtrum.ims": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "e2220ccc696991107d980e955da50c6bd993bafa0b9655b4e6ff5dff919c306c": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.spreadtrum.proxy.nfwlocation": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "0f719a8bdbb2d8141d9023d366fe7707c9ae6351cd4f5f5600b683c7018c3d09": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.spreadtrum.sgps": {
+   "signers": {},
+   "parts": [
+    "vendor/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "8942ff370fc1435709aba56bf4a1e2e8933c42c5a4ef33e158d6617a5db67636": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.tencent.soter.soterserver": {
    "signers": {
     "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
@@ -13147,12 +18410,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "product/app",
     "system/app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -13163,6 +18434,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "d57059668018b28bfb967dcafd141c190345e3aa35773b905c16ad25eb139e53": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -13191,6 +18471,230 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "c23a499b056571c2b419df14487a72a3573c03844093babf30e4b0adbb610885": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.android.wifi": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "979c744fc1a990f43b56dfd27a03cb9b3459a66059e7984ab14d0f737b0c37ae": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.color_display.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "cae5190aa5c6f5e3f4416ef786685c6b7b21b580c1c8ce47804678ca557d4af0": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.connectivity.resources.overlay.go": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "be9cede8e5fdbab2fa418dfd6023933c29355d46e9bea4f4f5b80833c32e4723": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.connectivity.resources.overlay.gsi": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "65ecc574f8a2d1f9d8e1b2c55f276bf92647474287f12cdbb748f7088ec1f667": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.phone": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "6506c9589d93d4cc5a1b5a47e3cfbc3944291ad8680f0c8f4b97ec56963b9fc6": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.power_qogirl6.overlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "033b5a2cc8c75b1d12c3feab636c6d35c453a4bbe4ae36e2461d06a10096c4f9": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "33",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.silent.reboot": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system_ext/priv-app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "ed76076f18a447c09ad2df16ffff6d875653cdce364e6ba7ba980d31c3c272ee": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "35",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.unisoc.tui": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "d67d34f353817574ba4d6d8ed08ae78b0b465951a4989bfee35bbd22908abf7d": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "1",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -15421,6 +20925,118 @@
    },
    "reports": 1
   },
+  "com.xiaomi.discover": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "08ec7d025b5d1fcd8b4f5dd545206301a98ee91f2ea80da84a92fc80a3e94efc": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2000888",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.xiaomi.glgm": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "01bee44cc9ced4ab9020fda4d0dea68394a9d73e9ac6618caae8c5e1b0caefb1": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2026051300",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.xiaomi.mipicks": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "0e71616c08a9aade906b1e75e25111ccfc674aa041ff3269113518333eaa742e": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "6021722",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.xiaomi.scanner": {
+   "signers": {
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "poco"
+   ],
+   "apk": {
+    "2f628e5044a925806141e48cc97d028bf3621fcb6b997b146d38881ade5abbd1": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "13220239",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.yozo.vivo.office": {
    "signers": {
     "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
@@ -15456,12 +21072,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+     "brands": [
+      "poco"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "product/app",
     "system/app"
    ],
    "brands": [
+    "poco",
     "vivo"
    ],
    "apk": {
@@ -15472,6 +21096,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "4cd071fdae3265d6713829d71660740582541a553e2e87616a2ba27dc4d89fce": {
+     "brand": "poco",
+     "model": "25028PC03G",
+     "ver": "2",
+     "android": "15",
+     "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
