@@ -131,6 +131,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "984bdec5d9dbfd00e4f16a41bc7dfa8167198275b2ae9da12c9adc01cf8ec2b8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1009",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -849,6 +858,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "ab54cdbc0d201cd373a980f1a007f524055d31429fc6f92306aa6192ec2b89ea": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "410200100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -950,6 +968,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8bd043582f5698fec4d25595c8597b394899ba3bab4ab3e5d40c207c5cd31573": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1134,6 +1161,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "3289d13bc0a0043acb8ac52c63f6e183136693382ad9bf25220c9709a3d510ad": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1208,6 +1244,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "33c1fd3359cb03201683c4c71779a461f9eceab4af6946826db371bd0220a91b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1285,6 +1330,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "190067836156ba42b7cef7436b6ccd71d5c4925cd0634bfcb719ae7e4e140344": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1352,6 +1406,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b49508b76b007deb14353b78ba5e003fa9edf99f03925d996fedb0fa8fcd0d80": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1457,6 +1520,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "45eac745516121553afd9299d625805cf62a3c039757fa21f3c7ab232638e1ad": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1556,6 +1628,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -1571,6 +1649,15 @@
      "ver": "290000000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "6cc6636b8d6f57448d09341dc5bab94e3dad05a7e0fdf2e500e8252be7b4aa6b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1649,6 +1736,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "e3412f62c39db19ad8c0b19b579f4f70b321c2d83df143f6942364e2c370cdfd": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -1751,6 +1847,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "6e1417fd522c77118df2fb7c85387280cffd7dbf9d24a0ba2f0528e483b51c10": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1938,6 +2043,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "23197c71afa79e0823508716053fe5afb1d875ff602845933951ba59f4e3e00d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1986,6 +2100,15 @@
      "ver": "812710704",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "cbf2373677762cafb39c0aa5a84d868f63abe4617d67a4484f6af52cfa55c7c7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "720418021",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -2055,6 +2178,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b7974006f7023302e97c482199f926986df65ea9d561463d8438a2a635659023": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -2208,6 +2340,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "56a6e3cba1ebb0c6e1257e3d15f715b39174bfc259ece918cfb353dc7b6d208c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "27",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2259,6 +2400,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "1b930afd81f765a3366f21e57cfcfdefc867fda93e859b136aeef27ecfd9cb0c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "27",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2286,6 +2436,34 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.defcontainer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "22969efd2a2a90fd15fab5b4a61f6fa07f3b925ccbd6742cad23f9f43bd44dc4": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -2375,6 +2553,34 @@
    },
    "reports": 1
   },
+  "com.android.documentsui": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "994df7c78933b90d4f6ff74b1ee9970bfaedc3c30b906abd7e0cd20e9bdb57ca": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.android.dreams.basic": {
    "signers": {
     "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
@@ -2424,6 +2630,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "a40d8618f7218b890a927ca825c666c39c9c278e01cbe4e613e9915e8c16f82c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2459,6 +2674,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "02db843df205b40cb01f0e208e78e0587a774690b9c5f28d014b8e1f88ea8c96": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -2611,6 +2835,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d9f8f629e3161017c69d89ee70f93f401619b893b0f818d822e36d38130e329a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2656,6 +2889,12 @@
       "poco"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -2683,6 +2922,15 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "88ac94455bfd79598e5d0de3d9a00ee729b2294c320b1d78ccfbe49a3b528757": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -2757,6 +3005,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b35183650402c6cb79c92c47f498593e393c0e72d07e017af9f2b071d60b4421": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -2891,6 +3148,62 @@
    },
    "reports": 1
   },
+  "com.android.hotwordenrollment.okgoogle": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "2d65c5500866473ac70bb690b0549f3c2590e813366947ef6803b3222c30c3d7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.hotwordenrollment.xgoogle": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c18baa2039bd81a0d1d85527663e305188554c06e28b093cf82098d92140321d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.android.htmlviewer": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
@@ -2960,6 +3273,15 @@
      "ver": "300400000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "e1e66a510c9fff803359e81ad3638bfcc42bf9c6b1c4b07e678fe3a01e8ac2a0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "300100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -3110,6 +3432,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "d0e866dff0d89fb81f6e7e65c392f644a698c9fa5c2e6f3de18ea31d0c3fce7d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3147,6 +3478,12 @@
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
       "poco"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
      ],
      "n": 1
     }
@@ -3197,6 +3534,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "415691f1dd466100c910465fa2a01b907e9a0b04164b6ec83d529380e4fa7065": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "vendor",
+     "n": 1
     }
    },
    "reports": 1
@@ -3206,6 +3552,12 @@
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
       "poco"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
      ],
      "n": 1
     }
@@ -3254,6 +3606,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "48adafe44233982798d85fd615bf4dfb4f367416a0e7d982103b961ac8711597": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -3317,6 +3678,12 @@
       "poco"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -3363,6 +3730,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "93f8b4ae54707bcf098261e667bae9f76903e0f6c78560e0ec7a67a0d7f4bd17": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -3784,6 +4160,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "deb6a77c933fcd5201dc77e40ae87d45bfb2988a468e52479edef152206bcfcf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3934,6 +4319,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "617067322d46e320c0512014f65475d4230c22606d8add3318c5192269125f14": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4007,6 +4401,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "78603f4d46ae504760204b59e9f5f2d96fb1ec85b37f64dbcc6a6eb904c294cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -4157,6 +4560,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9260760f0fe492c2056aacc53c3447928877519120c9b0ff9bdfbbafee296e92": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4230,6 +4642,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "716978bee9ce8e373abe9466a002cf2b410840053017036f6b98e94d26eb59bc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -4551,6 +4972,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "de69fbbeb4a3bbb6d142e26de8373e4c80c415f4081b9908520d5b62d421877d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -4899,6 +5329,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "4e0252f4f1cec6f98de8f45500faf3c705c30bd9db664f38a9f433c82be15a02": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4972,6 +5411,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "26e2a98a4ee925eb753ecf7a68ba8cce54539091414d08bbedcdd484801c419d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5071,6 +5519,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "ccd1faa8924dc318c51a80ac4fe24c41edd160fc8ab3b98d309467fd5d431f75": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5146,6 +5603,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "000c53ad2f0f0fd66df970095cf0a5816942f9869fb54fa1145bc0aa56c4ab45": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5213,6 +5679,15 @@
      "ver": "1210000005",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "7e98a2c18e66c08ea1dc00679e0aae5310178e1250dd880e82b3ed6af13450eb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000000016",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5362,6 +5837,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8eb360de85ebaf78922847273630d71e8b95fcab81427da85fd7be19500c4a58": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5437,6 +5921,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "1c85380f1f054394e1b82d6e5f9dc89a94b758d7056774ec726668bcfea9bf43": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5510,6 +6003,15 @@
      "ver": "1028",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bd8876ee2ddebe89e45f14a76db54111528982cdaa72c4f79e248a55058bb098": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "904",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5626,6 +6128,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "f6aeb1bdb601f86c1294722b9aafe4877e41b72ee3ea595e549ed4d5197114c1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5699,6 +6210,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8438ce3af68edb629a5a31607d298a6368f0998f8b55b45c4267e30fb5bc37da": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5825,6 +6345,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "94b7c9514a45f0c3d1cc0a33825d7ac426fa9aa26848f0f196f9791d82f1f9b8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5899,6 +6428,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "87ac4f74fe6c8b42f6e540a8dc57c5eb97eb08166eb4d480bb359fd092ea6d23": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -6002,6 +6540,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6972faec2cfcd94a12c49b849938254c70425d57357eec85d99d7ea2a06908dd": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -6119,6 +6666,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "31d79febe94ad586bfd91348dd6623026e95860751da0275e8f89bc01e644b1a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6194,6 +6750,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "fda0a722da2ba0429b4b42b1398b3096e1c5cf3f463a3b7fe708409d6fe84c0d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6264,6 +6829,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "3ddd665c01cbd32b438a8a4a4c8970ee3f4be7c5f7640487de330d3fb8e8cf79": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6322,6 +6896,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "50f050dacbb500e711528ceafe7e13042610a27ee625400909820c97809013db": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -6427,6 +7010,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "741775bf4f423ffe35ffa338b09db80875470b2a37dd4d1b2d49bab91f054910": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6502,6 +7094,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "950e41a4ada53db82eb909a03aca3e7f8f1788480940bebc4a907b3686fde800": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6575,6 +7176,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "d118852fe0396aca4b926e421d01fc9ce0fd295eddb995ce97ba57c11e3699a4": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -6674,6 +7284,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "691e1a1c1078ae97d2658d3311faad2df5a46fa141085a2b8b71102c2f234c1e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6751,6 +7370,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "26b1422b730a58d8c485061cf4cb3838ad2abea5408b691fbc3a2a8a5cfa51fa": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6792,6 +7420,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "cf673ec3c34571feda6d0c1c28218c2adaaf7c8bf1bf614b6244999fb92d32cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -6865,6 +7502,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "884936aefef77430b077489df1ad898e02ec8ee296c268f87fcce5fc22c55fe5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6936,6 +7582,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "77051ca2c61160f21984c6a3ad7e25aefd552c343faa25df693943e0f3a9567e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6991,6 +7646,34 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.systemui.theme.dark": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "4ce156b512c1146e672e92680a7cae66e1874eb4f912946978753f75dcce6642": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -8267,6 +8950,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0ffb447522378833316fd6a2e7c92b14cbabd268ab7c687bb91181ff3e350fdc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8418,6 +9110,15 @@
      "ver": "85501940",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "2edfb1649a029fe53b10ad231379a7d94cd86a26cbfa1e1a8ef98f10a569a546": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "85511100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -8579,6 +9280,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "894a49dba71175b02b3521999c20465864fac2e145096a650e3416c5d7421ee7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8648,6 +9358,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c3ea00040b770bdc379f8a6fa6e36ecba628c4ca42ca930820de9e4d79a3d068": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -8723,6 +9442,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "459ec0326f37a7a6a3edd8a8e29697633dd344e16d76e4fd6e2f2a08df88d640": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -8801,6 +9529,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "495fd73aa359e80c33c1b9b22b527042e4cd28e1fa5dfe3403822862a0439b9e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -9336,6 +10073,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "a88ea9dd99e179691c0fe23f3203fb3a300cb15b160d86bd5b883acd05396beb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "200001014",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -9362,6 +10108,15 @@
      "ver": "30900",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "14e8144aeeaca102152205dde415357e9603395a1f60ab03f4c8847832b43b22": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "30640",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -9392,6 +10147,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "babc5b11f9b96ba78504f189f344c3847da9d7b105951457208b4f6a88035fa1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "10005",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -9420,6 +10184,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "511d94e2a1ca2ae2788553a6e7016165c793d5fa7293194d368a03b36d65fdec": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "30000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -9442,10 +10215,10 @@
    "apk": {
     "263d91f10798c90a5866cc0e918e85a0c95ddbc6154285c1c6b9c53dd244841b": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "41800",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -9475,6 +10248,34 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.enhance.gameservice": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "64384de365e574e41f1278001b79d743a6a9d55fa810646dc9916ee1eae8687e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "190000004",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -9547,6 +10348,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "13cac223c869c0a6850e7a4dea8a5f8713bb43c85e8e99690eb7fcf0bc0b9c90": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "708024988",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -9572,11 +10382,11 @@
    ],
    "apk": {
     "53693dc06453a4360d32a8652e88a886c8b319864ea1f44cde336e14305de981": {
-     "brand": "vivo",
-     "model": "vivo 1819",
+     "brand": "samsung",
+     "model": "SM-N950F",
      "ver": "1135847952",
-     "android": "11",
-     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     },
@@ -9711,6 +10521,34 @@
      "ver": "30001",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.gd.mobicore.pa": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "a13db276f44de1b3f77b8336bc1e1c2a35a6b8fd7dc525aaa37d45b284353d92": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "4002",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -9938,6 +10776,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "0dfe3a00006d6869bfdbd7b7f37fe82af088d9f31572fa0e7e73546bd1fa5130": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1068809342",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -10024,6 +10871,7 @@
    },
    "parts": [
     "system",
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -10057,6 +10905,15 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "66e8a6d1b508ce8474a65c208fc0d6dfb9d745fac47b34777d13658bb02ca3b3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "8558",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -10261,10 +11118,10 @@
     },
     "3b0c2d225f52bc4d5679cd4266e7ace64e681346dbda6a770274c53abba4650d": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "10263001",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -10444,6 +11301,27 @@
    },
    "reports": 1
   },
+  "com.google.android.backuptransport": {
+   "signers": {},
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "e9a29b737ca9a8c251e18992adbe30996c95f511a6ab225d04a1077f34fe4516": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.google.android.captiveportallogin": {
    "signers": {
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
@@ -10588,6 +11466,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
      "n": 1
+    },
+    "d1ea5c9d88c099d194a17322bc65d1675171aa9bcd73fba1ebf69aca67408d2b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -10706,6 +11593,12 @@
       "vivo"
      ],
      "n": 1
+    },
+    "3a448f6bd416ffb5e5fac29103a8c123131ba86347420c881dc32f215860ad53": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -10752,6 +11645,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "apex",
+     "n": 1
+    },
+    "63343f9675e52bfc34885eef6c5ce1980c2eda6b0559d3c6e1b4d4f7ae7e2903": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -10803,6 +11705,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "99c44fc469f0865d9b014cea75661bdc011b8f174c929e4545a8093bb232ef27": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -10849,6 +11760,7 @@
    "parts": [
     "product/priv-app",
     "system",
+    "system/priv-app",
     "system_ext/priv-app"
    ],
    "brands": [
@@ -10892,12 +11804,34 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "c5d2fee86c72201a63d9337701b41ea6c1ff23063121cbfcb5980dc611bdede7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.google.android.gm": {
-   "signers": {},
+   "signers": {
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "update"
    ],
@@ -10931,6 +11865,15 @@
      "ver": "66160149",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "0a5c701c3220a72f5e97db94d47cd4ba0e6547e6147f4ec98012150217ebc5cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "66239184",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -10981,6 +11924,15 @@
      "ver": "264832022",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "44267b2ffe1887606f42671fe381eb816c45f0799f943f746938ca7256147947": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "264934013",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -11034,6 +11986,34 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.gms.policy_sidecar_aps": {
+   "signers": {
+    "afee62fb653c9d863d1a6d6046b35225bf6380dd4657b105e8331a1de49f9f91": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "60835b97f38d9e64d4f554a73dab71c892153486a8e0fd81461c3d85359d9fae": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2757081",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -11208,6 +12188,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "85f5c1c6d01cfd0bc890a941f9a58457f84736a5dd7150017fd42662912da9a8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "301698282",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -11232,6 +12221,7 @@
    "parts": [
     "product/priv-app",
     "system",
+    "system/priv-app",
     "system_ext/priv-app"
    ],
    "brands": [
@@ -11265,6 +12255,15 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "689e43eba5df2792436402365c04257400b2eed1117b700c94b6f8a1fef62d7c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -11688,7 +12687,8 @@
    },
    "parts": [
     "product/priv-app",
-    "system"
+    "system",
+    "system/priv-app"
    ],
    "brands": [
     "poco",
@@ -11721,6 +12721,15 @@
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
+     "n": 1
+    },
+    "5de42ebdfdca79fc607cf1efb069317867df4f5278ca8deb0be6a60c585f28be": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -12457,6 +13466,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c1a3f1f3b836d5b73013090616472d233514c53fe185e75b560daeabc0f0d36a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -12496,6 +13514,15 @@
      "ver": "17309",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "cab7366c43faa360b7eb9124f7af23d7b1473fd1411adc95bb52ec36a66b2910": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "17309",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -12634,6 +13661,15 @@
      "ver": "4",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "6ad93d13720ce0f18525e51f60ebbea23215c90109cf0be470837dd49e821f6a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "4",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -12814,6 +13850,7 @@
    "parts": [
     "product/priv-app",
     "system",
+    "system/priv-app",
     "system_ext/priv-app"
    ],
    "brands": [
@@ -12856,6 +13893,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "6afbb49efa22a1745068767d43d6e36e2a0bb3e3ac6961c6f9e8d42d96c18cac": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "228",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -12915,6 +13961,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/app",
      "n": 1
+    },
+    "7fbfff3799af61cdcc599561a3f09ad0197d8ce91108b2748af6a8ac223d2cc5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2015080710",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -12954,6 +14009,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b3480b4603fcd2af05ef324f7e8e26a9ae1aeb35ede13d49d5a6932942077ca1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -13023,6 +14087,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "d62d12874a59ca3070ceb94f4a14a0e02004a46aa6ef91447c0de8b1f8b3510e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "210701400",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -13062,8 +14135,16 @@
    "reports": 1
   },
   "com.google.android.webview": {
-   "signers": {},
+   "signers": {
+    "6faf3c4140407473400934d117815a21af1cfefc5c0bee61c858bc3d72ba6fe5": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "system/app",
     "update"
    ],
    "brands": [
@@ -13106,6 +14187,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "c04ef94d197e2605a54cd073ddfd6582ee9ba4374e7bf60f37065ab2d8440ec0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "394511605",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -13230,6 +14320,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "0020d105dc22de8fba135beac19fb37656fba527af42aacb77206b7f772fe288": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1561176938",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -13269,6 +14368,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "341d8a65db53ac69f32b8fa3609b6b21c748dca7281c9fcb28a7ed8665b725ef": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "263130283",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -13398,6 +14506,34 @@
    },
    "reports": 1
   },
+  "com.google.vr.vrcore": {
+   "signers": {
+    "0131326fe2e78de96fc84cd0b5866343b90fc2094df3b7c38dc431bdd6a31b0b": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "37580dd7d6d68fec1c0b2fc99b37f54a967d6e544bc0704cefd2126189471206": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1607363513",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.gsma.rcs": {
    "signers": {
     "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
@@ -13457,6 +14593,15 @@
      "ver": "21303",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "e83307091761535687fffacb2bccfe67063525312f9835f514cc5079a5ca2d5b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "20301",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -13669,6 +14814,43 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "a17b85c6745dc21f454db34e4308e09446f4d03033b3217dc8bf892d31bfef11": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.linkedin.android": {
+   "signers": {
+    "3b6a403ca91d56ab854517720203176640816d3f923f92cca16138f5cc3d0727": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "a41a3303dddec72b77eef106210b5b31f80317444fdc8b0e0535a911b7335e6d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "215100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -14269,6 +15451,76 @@
    },
    "reports": 1
   },
+  "com.microsoft.office.excel": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "40b22cb423d43e07bac7e1a19dc7f8542801b61627f0bbdc80605f423b3997a8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2003501347",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.microsoft.office.powerpoint": {
+   "signers": {
+    "b925136f3ea7c0a1951690a1ab313910da81f40994a85342ec622888f1287051": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "0884003ad80732ac5e087cdb32afe9c156ddf3a9d28048d371d6048f1c1f35b2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2003501347",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.microsoft.office.word": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "8b618385cf287496e49eae5f66669aed4616eec669457a5658db6344aafdf829": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2003501347",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.microsoft.skydrive": {
    "signers": {},
    "parts": [
@@ -14284,6 +15536,15 @@
      "ver": "2027722612",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "d6f60dd458749da63750bc2989dfaac1c61d85f969e33ad3eeb7798df8db805b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2027722612",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -14640,6 +15901,62 @@
    },
    "reports": 1
   },
+  "com.monotype.android.font.chococooky": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "892164be113c30daeb9df7d1faa9ca34b279b33e632f16fde3724336f489a066": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100400004",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.monotype.android.font.cooljazz": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "1a8ea49905d83a5be837bfaedeff81a266bb3964f9a70b04e46595e339f1edeb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "200100002",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.monotype.android.font.foundation": {
    "signers": {
     "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
@@ -14671,6 +15988,43 @@
      "ver": "230400000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "495c2ce8b0211c3cb0e30a3438ab965eb91bcaa0ec167fa840c232e05f6465e2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "220000001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.monotype.android.font.rosemary": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "3ead4d6d91f79c99f32c27eb1e8482f1d7862bddd43aa7e6812c8e6b6af0da27": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100300003",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -14891,6 +16245,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "aa3ee844efd4f6efd5def1e1f777c7421fb7beaeed3497dcd783e4b4644701b1": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -14917,6 +16277,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "7980535dcbbd43f985677255dd0b74ada75198322d03daa16b6c9760411827e3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "400002000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -14984,10 +16353,10 @@
     },
     "0623243ad430e539af27ac91c6ff29d24fda6eb2041fae7c1bbf59144ce3d1a8": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "350100069",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -15033,6 +16402,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "5d495f91ae647a2aa11545be982ca7f805cc138808d0e1508f64446f2c53abfc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "33",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15076,6 +16454,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "1f984b4c87771a6c782f26b032f9e9613ee83e5b970a38cf03f90b7ebff4ca47": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000437000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -15163,6 +16550,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "3f378561f1cbbdbe1a0a33514ed9dc6a27395b2daf0460468f2a49d773c8e5cc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15206,6 +16602,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "4a1f2fa4947d948738d146aa5aa48de47aa66027523514ec17001e7fc7620e82": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15247,6 +16652,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "23701fdd640f59c55738f663363a8ce664279650b59485d15ed711cea9ac6b4b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -15385,6 +16799,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "d4c8e42c1311de386172ecc14dda0610f294ef3bbe0d752b03021a96625b304b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "30",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15426,6 +16849,43 @@
      "ver": "331100025",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b920f57b5ef33269d32e7bc8a3bcb80a22db10c2f539d63d29ed7d30f8ec9e57": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "18",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.advsounddetector": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "6bfe5eef6e7e0be7144ae364779c15d60455db3d9a4de4655b179783321cd7cc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "210000002",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -15471,6 +16931,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "44c0415c86b156250a28331f1d1d5cee32c492c29f41d5783cf21a531a974e82": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "425410000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15497,6 +16966,99 @@
      "ver": "713705000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "27f884168967713c95f354e1c8834fff34a4242f3b7d9fbcb62127e0519a77b7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "400605000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.assistantmenu": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "d9d797d734f5c0a84229ba6f38fb85e3324375a5821f8d3978f31fc66dd20c60": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "500000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.camera.sticker.facear.preload": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "f4b9f63afd4d1453a60a443069b41103f32edc2b0336545afc6c39c64a1d7375": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "103700100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.camera.sticker.facear3d.preload": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "570f204f069a8be80cec01757badbbd0482c979382b960932bd73d2bf75fd2d2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "101900100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -15546,6 +17108,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.app.camera.sticker.stamp.preload": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "42bfdce2ecd40675a371dbe283fe98d037e3407e82ad1f8072dedb7f63b32928": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "300700100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.app.clipboardedge": {
    "signers": {
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
@@ -15568,6 +17158,15 @@
      "ver": "311800001",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "84f83b1e599af0cff15f22baf432b3ef4f8e09bed5676773e708a28442c929f8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "130100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -15596,6 +17195,15 @@
      "ver": "713607000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "501feb80f4fff3119decfb0758655e09218f6fb648a9c360d61cc33e882aa0c9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "408407000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -15684,6 +17292,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "70353ba2cef6295d288adf885b343d8ad62a6a4b7b3b75dc0b0f1e386d54e961": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "304000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15770,6 +17387,120 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "554a21ec15efbc8f234b921e4ef1cfbc162458bb4a6bd32b28407b5a08be3c0a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "905400100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.interactivepanoramaviewer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "e297632c4dad5d7b6d8b245a51164fdb149de6b5d8a4b4f8a8f8428d227bd55a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "203700000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.ledcoverdream": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "37ea98ed0b498bd42662364fad1d5e0292f72d5b7dd9391c8cf233895ee8ed0d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "213300100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.motionpanoramaviewer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "f18a11b57e5b6ef1210dcc631498424fcb32e8b3be4e99c3656c7b7cd2fccbb9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "207100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.notes": {
+   "signers": {},
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "3fd62676099c089d70a112b5df4fc70c4e5654538309bc22cddeef6c84a8d37e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "443361000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15817,6 +17548,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.app.readingglass": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "7e92af3dd106b1b57461286eca181929a50d33f9f06c570044e88df51a94b113": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "131300000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.app.reminder": {
    "signers": {
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
@@ -15839,6 +17598,15 @@
      "ver": "1220506000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "6b08b06bbd85922ebece841120929abe6acc9378609653b00f69d1b0cf9849f7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1070606000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -15868,6 +17636,62 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.sbrowseredge": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "bd6e4625ca77df58cb1dd92b286e8895a9e4f4c412462f1dbb9dbde59aac55fe": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "302600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.selfmotionpanoramaviewer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c1f4c133caf79d72a910dca4a57252c355bf9d70a01c055e80262ce5fd939b28": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "205100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -15910,6 +17734,15 @@
      "ver": "311006000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "d99bd84d0d719f77550d2f1fc6e0b9b2ca5cf42cb6c7bde5e0f13ebc22136838": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "104600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -15984,6 +17817,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "bb8a802b472c1fbc17ddbf6560eccc7e1a92f3a4e92ebdb26ef83a1d4ff871d5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000000021",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16056,6 +17898,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a3b28e64cd8696d505e1444ec677787417ed684640aa022cc48b38551680ce74": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "291306009",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16063,6 +17914,12 @@
   "com.samsung.android.app.social": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
      "brands": [
       "samsung"
      ],
@@ -16082,6 +17939,15 @@
      "ver": "1150014000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "343a5fc78ce9f7f1a2618914823b51ea6c2b9d181e66af8593c1784702d50289": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1001614000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16127,6 +17993,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "c9f59081f908808d8ecf50d3fe313071e857b79d4a0f4a5c714162e672c8d69d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000031000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16155,6 +18030,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "7c25fccb1982b3ae68a3e858189cb2c3434b473858263e6bf48258d749314bd9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "725100100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.talkback": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "d25efe642b83a156a89f2ab93882e6a8b6eb293b12872be683cab1dde1e35a96": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "510036100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16181,6 +18093,15 @@
      "ver": "422907011",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "baa4cbe3b81575c6147701a41b7ba925d6f791ab6b4d878763e50a91fe1d2b6f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "334907000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16224,6 +18145,15 @@
      "ver": "1210200272",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "5a678a770bd864fc62e8f2d91fe0ad2ebe3b1b2544ef337d1937db1c295ed112": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1013000040",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16295,6 +18225,15 @@
      "ver": "210123001",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "0756cc227e65156f45c7a2bc5591f7959e7d06e35df37b09529cdf7c9fcf0ca5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "111513044",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -16505,6 +18444,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "416087aae4b61854f50820e48f1329f80974070cba7e2180307e8044a1a8ed9e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "430402000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16577,6 +18525,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "7877dde89d139a4d9223a74700ed66e8317cd72bd88434001c89ae0001e42cb7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "400000006",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16620,6 +18577,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "0397d85b6dbb0e42dc07a489bd5330fec376ce0b616fde06338e327f8df119ad": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "901600200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16646,6 +18612,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8af0745904de319a56c69fd7f96555fa519a7f26e88a993740b39d6aba5bfe4c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16719,6 +18694,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "e30fc5948e2ad6f39b71e676614a0becda3db6df790ca51fa6cb2be321a6a164": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "335400300",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16745,6 +18729,15 @@
      "ver": "100300000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6c9bf85a78d817d064ec356042fc76528496299b00c62bd5f44b53281b79b961": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16791,6 +18784,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "ca783ab1ab8c3d616a0fe5caef5f3079d46c4a8b8cec6b9ff21449656331ec54": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "282504200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16813,10 +18815,10 @@
    "apk": {
     "9c32e4b428cce4602028e11520a3de2124d746d74ba17dfd404fc77bbe0fdf2b": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "235300018",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -16906,6 +18908,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "029d043f37b0641c8899e1f9e5fd649da95e2a79c1d22c8207523ca06d7f21ec": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16932,6 +18943,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "80067a63dd673a32015b6fe8225f34654752ea24dbd28f7af64b82281205b71a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -16976,6 +18996,15 @@
      "ver": "1221400000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "eae1e4a83fa53594c8178705d963789a042ba25184900119279bcaa1a67c2df3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1060600005",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -17081,6 +19110,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.clipboarduiservice": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c9139645837d69904a32148df13daef255fa39e0b98ca2a076c2d82025e1a9a9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.cmfa.framework": {
    "signers": {
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
@@ -17116,6 +19173,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "32c332b4ad0f837cda2e2b342974aea5d5708616dc40c9fbad665ab338cbea36": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -17131,6 +19194,15 @@
      "ver": "1150400002",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "9ee98cd52924cc0179596e18eb11546e2d50f884ad5467b2e1b146ea485bf916": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1023000040",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -17219,6 +19291,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "5dcd9ef14a93896eccd0154168f887cdc8c8d04d50df131d4e97fba867fca501": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "200000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17260,6 +19341,15 @@
      "ver": "1272000004",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bebeb11d78815868ec8af3829a05104db381307eccb877cf776b9962531dcd42": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1023000040",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -17305,6 +19395,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "cb7c43fa4e83c2dfa99b62cd40849ff6c7b112c87a8ae7dc03be864f0bfb9432": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "111300037",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.drivelink.stub": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c91bc0036114476eaba56ba551ccf1b6b8ae994475f28464fbb96e5ee5763de9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "120600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17346,6 +19473,15 @@
      "ver": "200600000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "a133abb4cadc57c865e40669201b55a298e770f5964f821ee128a105245afae6": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "103000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -17435,6 +19571,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "306650feb929c98756f1b339c942433b2d0797fc2e0fac6430fc7536ff07e7e0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "901600200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17461,6 +19606,15 @@
      "ver": "100000000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a53ffaad284a5bc873021eb5159157828125ca09bf44274c27d368b8f009168a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -17501,10 +19655,10 @@
     },
     "f9b56a0f1b67c9498316238e00789a6d1aad5e96beead3ee364c9fb4a5abf229": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "731802100",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -17579,6 +19733,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a259e1d8c2b94c6aca2a57a67f8570c2d0b5b27e82b13b92f8ad29dd0f6f96eb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "600906000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -17621,6 +19784,15 @@
      "ver": "300404000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "14b9ac0d33950938b5fbb6ccc668b7e8b4ba5f70e870642d832c04f82796a7c8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "252004000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -17667,6 +19839,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "25a0d6dbd383deec79a115e2b65191eac9de8d5db57fed9bc39b65ea9e405aab": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "211000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -17693,6 +19874,34 @@
      "ver": "100010410",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.hmt.vrsvc": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b4c8b718adcdd8324f03b36c75c5260eb133dc5781c58ce50d440438f79d2369": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "320101000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -17838,6 +20047,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "01499064deb608d0963cd7b10a89ad1438c02a8383c89f6bdf9f58546dd3bd38": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1013000022",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17882,6 +20100,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "dc292b9a2a33033c22a1b566472d4df9bd945d1371d561d3fb4d93d575117110": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "401303000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.keyguardwallpaperupdator": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "f48dcc297685cb1bd1d5dc0149f0043fa9d453ba2b9fce31a3dd56c754c77eec": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "203600100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17925,6 +20180,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "411ce81736bee56b52ff7e4fbc3ed940509c7bce8dbd1dd6e0ff18527b247c88": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "228600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17953,6 +20217,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "2a106dfc33c1ad784e5ce73feaad67f7dfcdd5864d40374ef17922f49f712c4b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1002200000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17979,6 +20252,15 @@
      "ver": "140500000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "e313ba3707ca4e5a94268bd2296f48b7fa77cc61f1193f264f937ca9516ff725": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "112601000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -18037,6 +20319,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "7cf86171fbab85711e3a87107af0e64f2aef07ec36e1aabc8a598fbc1dfc9bea": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "5001015",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18063,6 +20354,43 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "e5d3d79ff5b612ed7625a52092131007ed98a71d45f289e03df4eef2e07ed759": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.knox.containerdesktop": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "5de4876696721cf02186b615af734504e3f3ed0b0894a8bd0ff17f3478befe98": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -18195,6 +20523,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "f0263324a217a06dbf5ff498d46a054890126d27eeec953d667f407be33e43cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "104900000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18237,6 +20574,15 @@
      "ver": "1388201000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "ca0845268c5e0570d10a1138a80a23f26fb9f44ff58ba46562754ecb273dd176": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1050400000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -18293,6 +20639,15 @@
      "ver": "217006000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "31b72dd0711df58fdb715ce1301b1441343caf7aeb7211720718769ae671671d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "208517000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -18392,6 +20747,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "5c38da94af8fa6116923f0bebc16bbb7cde0238d68490ccbb43675f6cdd6ce7d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -18552,6 +20916,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "4f455fd7d2ca9d08c55853ad84e70e733c1135481e75f0d91a2012070c3373b5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1016000001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18587,6 +20960,15 @@
      "ver": "1390300002",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "d923d22fb96b251c9306c463bac88eafd3d4fd4fc5953b4e276f887cbd09f627": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1081100001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -18645,6 +21027,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d9edec027659a02d48a2e4713482ecd81d61c24eb77f571967ce5a3a039be197": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "120200060",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18686,6 +21077,15 @@
      "ver": "250609100",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "caa0e4329455791fe497747614f00badaeb1211d2607905e13dcf2f699c05d76": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "230300009",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -18829,6 +21229,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "78bb7d9134f4adc072248e8b1f0555983c072b6e3acfefa1e2c0d2d10fd185fb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "401800000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.provider.stickerprovider": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "ec2c48d9e7c331eaead5354e4711bb73442faa4686bda73f29a0f471645fc231": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "203700000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18915,6 +21352,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "d33ea7b359a772b97ba614a86de8842e2ac99e89713c1e9d0313f8835fc585c7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1012703100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.providers.context": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "49aed433c6e8ce15fa828b5adf92741c1e0a71f19c7e8ce03e830e190a85141d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "12",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18990,6 +21464,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.rlc": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "bbff20d93c2fa400c8ab3a176bae539cd928f70b28788f31639511dd658271c2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "220500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.rubin.app": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
@@ -19030,6 +21532,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "2f918a11463220c6b4169ca0de5bdcc1e163a74562911edc38787fc685e33c32": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "240701000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -19058,6 +21569,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "6c0826472bbf7150f7a5b232ee21c74220c8f3d376d77c2f6cdd3b8db0f28f2e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "430310900",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -19084,6 +21604,15 @@
      "ver": "521206000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "30216b745f06b6f195e244a4b40bde09326e6d05d06793c1b6e7c89632a16f4e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "430308000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -19129,6 +21658,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8246ad349eedb6d6358572fc8ec325bdb17081fc5b2d8e6b6929a20973498930": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "310100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19171,6 +21709,15 @@
      "ver": "571103000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "2a1844b0b99bb76dd1344ade700038c8554d300ab17a7a9258d47b76708ca77c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "561125000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -19242,6 +21789,15 @@
      "ver": "240200002",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "d4f7d8a9c85c89ad84367dc5bcf920ae7fca0cee36dd21a586dcb8cb9e01a87e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "230700001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -19373,6 +21929,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "9d729cedfd0ca0d58e2af4d36e020fa8ad0b9f6d84546c6ee69b256cd19ea4c0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "800023100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.server.iris": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "d66a90097cac994a90aba62b3af0dd0e9ce260db2edee0fcc285bb674e3faaf5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19433,6 +22026,118 @@
    },
    "reports": 1
   },
+  "com.samsung.android.service.aircommand": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "5a1f72ee3f2016035f1a3e577a43d8cd7807c79463a7832949fe35c3ed5886a7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "353400000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.service.airviewdictionary": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "0c7a31dce04f51c27cbe69224f49e87c39bac4dba708453c50e839f0f2469c98": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "201800000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.service.livedrawing": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "73c5260daad0ea0f4a0c2bff8e2e9434ec700182ef611dc59bff791c7e0aa50b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "211700000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.service.pentastic": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "99a1c5d1cc36023829fb2a99c990d9169870bf81de88948971a781f40c9a3369": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.service.peoplestripe": {
    "signers": {
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
@@ -19455,6 +22160,15 @@
      "ver": "1250001016",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bf5b05ec39c5f34ecd74ea8381e0b5f2cb228f03edb4a7a8c0bdbcf6276a41ca": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1600001026",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -19528,6 +22242,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "16abcd7fde458e1f833532dcd29961276adf3241c532037d36df7a2f6228d942": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100018000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19569,6 +22292,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "5e675b60370a52af53f7c075fa994a8d8711caac51c7eb75ae21ba1a6c77ca10": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -19657,6 +22389,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "aaabd321fa2c7219b4ee5c3568718d9dfb3b47ee7f56f32a5256c3834acce8ab": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "620600110",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19698,6 +22439,15 @@
      "ver": "321700000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "2699b2dcc1131aec54c14074df786e115d63976dc93f8fcaa55cd113c57cafc5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "321500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -19743,6 +22493,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "6c4f0a7ed14832a8076a91950ff6da9a81c69d2bc6f9066e3c9f6fe597ff6a40": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1002301100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19784,6 +22543,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "4120f053e0dd165d7eb46dbe33d967887a1e4118eb0221fc617ce16c2e749451": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -19829,6 +22597,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "c255e45340a57c4a0c0dc3cbef11d6e6f090e1e3db0323235e9c2b9f8c6b7d37": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "120000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19870,6 +22647,15 @@
      "ver": "821300024",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "37b3aa1f46275c8561516f9fa41c66f7add10e83a00ac4c5896c9ea17d12218f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "606600100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -19943,6 +22729,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "84147c6829388fca0ca80cfa0cbda87ed00a738b5208ff6c3f3ca9377f050753": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19970,6 +22765,43 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "052704c406340d65a573ade72b090a496c161dbaed03c3f1c5c99920bd51a101": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "279100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.spdfnote": {
+   "signers": {
+    "3b07df5cc336b98e0d31cf58c654ecd19333b7e5616621374b6a3a32468373df": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "51fb89053f3a1049c4277ba8bb2ada50a67e16e48dbd83af439358620011a1cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "243016000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -20015,6 +22847,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "49696c651d477f2bd21542df6b9b2821e318ee9eb1d1d79954dcfe3a1ce9dfd3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20056,6 +22897,15 @@
      "ver": "600000003",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "4f5d5f47207117812716054b6111e267eb4fad11cbbb57cf54c372d5f4e95dc0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "400000006",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -20178,6 +23028,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "60521cffccc98f72af48f614ee94343bb1bb0561066d16bd5d041c1e15a50ef3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "8000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20214,6 +23073,43 @@
      "ver": "600107100",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "b19042155b8cd8e308261b7774b72d9f89868dbb6900f539e7370414434b8b9c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "601206100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.timezone.data_P": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "45c86ebb4238d16ca3c598c61df7b67f213def70c0af2f0d786594779da8ded2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "102100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -20272,6 +23168,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "894019fb3aa21b4002735362578ce45b8ef07de4b50ce27f709e23db9f777054": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.universalswitch": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "77635d0cd7836be33bd9d4299be0ef3c07242b90fc74149e3ccda44249999310": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "200000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20314,6 +23247,15 @@
      "ver": "732310001",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "a87fc5b061d16662289f2a89e2814d49a9ace7cec0b0f3f8efb85f2b0b15a11a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "730610001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -20388,6 +23330,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "4116d60912cc3c2a04f1f86c7a932703a2d09ed720a829fb72ba442abb401302": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "377306000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -20458,6 +23409,71 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "1aa4f19063178af45c7098504b5f516da216a4d77d97f4b0f34fa78a58a715b0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.widgetapp.yahooedge.finance": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "49cce8202a361964443718db849ea9c6e0325d7a567cb6d3a939431805e53a3a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "601300200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.widgetapp.yahooedge.sport": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c13f03277ca42b8d47ad1a2fdab1b59979cda1489a52bd90a6c4dbd087adb00e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "601300200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -20536,6 +23552,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "52be636bb61d08725a2b1372da4d4d0e024ff756e9d8aeb1e3ebf6b4a29f1d0b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "250112000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20580,6 +23605,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "b9961583a283f9d6e933e7256574e6afe4264019505518a8214f91c92bc0449e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "232400000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20587,6 +23621,12 @@
   "com.samsung.app.slowmotion": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
      "brands": [
       "samsung"
      ],
@@ -20608,6 +23648,15 @@
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "e81c056183783cfa68491b73a15ff840eb6c2a646136f862d5d563d59643be1d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "330902400",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20622,6 +23671,7 @@
     }
    },
    "parts": [
+    "system/app",
     "system/priv-app"
    ],
    "brands": [
@@ -20635,6 +23685,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "7ea84435471f916e50ef145905183018f5687cd4d0894f4820155266e9db2cad": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -20677,6 +23736,15 @@
      "ver": "614800000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bdc4f515e25d7d82f489f007153870529e80d7110e83945f2013dafa0b3d374f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "408100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -20722,6 +23790,71 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "fe7bec1c87d3789d5ed64639eae38e0b074ee504f25b4d5b2aa041a69a921b12": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "110014009",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.daydream.customization": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "863ae96a7733ab461f1e9e5bade6c1cd6942c5e9f73aa795362b95e0df5a8b0c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100300000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.desktopsystemui": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b7861c8e37c411052948c897be2bccdaf41151e1654c5f43b97fb5edcf9adf5a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "20171030",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20763,6 +23896,43 @@
      "ver": "421900000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "453c0006ec4a2ae8f04d553f5f69f853c4bfc357e7965834ef2b21ddf8547552": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "302600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.gpudriver.N8MaliG71_90": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "8e198402f7ca41c8523f634765b6061a5fc488f241fc8d62a05a047317e7f357": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "101200900",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -20834,6 +24004,15 @@
      "ver": "132000000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "1fdb3d86aa764740d63de97719e1f2e86af1bd986681cd2e9076d215ed1df002": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "131900000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -21065,6 +24244,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "2bcf65a47d5127abe6fa00a54d95288bb7287da9452d592ed2c2aba83dc7fcb4": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "203100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21106,6 +24294,15 @@
      "ver": "7",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "7e8288bee0bcae58ce80f817fe1452fb9e07150f46d2cec0da3d8596d4b94ac8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "7",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21164,6 +24361,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "3b36301abea35c861c75dd57bdfd38c5a30732251185767e1ae31f1983fdc8f2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "130310040",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21205,6 +24411,15 @@
      "ver": "510100000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "26a5ffb61191be509a6f8d92b92464812c47911acdcc5272614c0e1df133b0c0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "300500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21250,6 +24465,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "aeb237dd32135a5965b347b20e33fb22de0c2db7275ec31e7644023ab5b55e11": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "23011747",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21293,6 +24517,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "5ecdb866de4655a54005d5db270331c41f800053c3f13cf05167540a2736533c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "201700300",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21334,6 +24567,15 @@
      "ver": "100",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "075c67350bf13884277f61534a6adba7681a9cb3f2e9f972f4f0530b8d8f0ece": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21407,6 +24649,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "43e18739136a6def2ce228c83f4f8113d34422c4ff3422452b06a2967e19fdba": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "202500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.svoice.sync": {
+   "signers": {
+    "be1c523fa36a002d17792c9bef256fdff1c986a2d52a722f9666c9bb80ab2858": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "8c678b236ae5ac4f55eff2b29bea0486790a16fa454d90d5d1d10c0366436e07": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "300000023",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21435,14 +24714,31 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "13c255c995c2877b17d8a51d6e53b8e3c84fe2bec160fd0dc6d562b0fad9cec7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100401000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.samsung.systemui.hidenotch": {
-   "signers": {},
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
-    "product"
+    "product",
+    "vendor"
    ],
    "brands": [
     "samsung"
@@ -21455,6 +24751,15 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "product",
+     "n": 1
+    },
+    "8d435fe9baa64cc3a29de6a7a2f5040d417250b70cca31e89e2dda50fc70b99d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -21476,6 +24781,118 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.ucs.agent.boot": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "f48ecbf1e347d945f62ee97fb4162d0bb75d1093f7fb949b78652fdbbdf24696": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.ucs.agent.ese": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "7ed49bcdd66d59809f07f41e213706a71cdc3796005b5cce6741b3366ef7fa12": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.visionprovider": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "1e46938510890b05564a3d5bb2e4c68ce3d6fe96088f901e00a20bad15183447": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "240101000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.AutoPreconfig": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "25b8c60c646a2d10078a596f458364ce867d1b37934a7e87d9e043bf7f597b9c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -21518,6 +24935,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b9814518ef56600a7f8847042f386851430ded1e254564524cfdc717342c04c3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21563,6 +24989,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "42964ae626ffee45c62e90d11c1cd08eb96820c1d6dfea4b7bce4142fd2f4de0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21606,6 +25041,71 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "dcad50b0169a4e1cbe1458d60151513f9ac39a4d5bc334daa22edccf14f35a62": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "114400001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.apex": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "cd39bb8d6db47338e0976c089b8fc4316c9d57666fde4879a3f6c820f01fe86c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "303800000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.applinker": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "8faae62668414f9d636217f15943f81e5d2917646196597ba5f3b5054e5cea66": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "112600000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21642,6 +25142,15 @@
      "ver": "510300001",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "c9c082dfa24665cb593c15a3ac60f8b03e0fc6fc1a860e52a26c578a6ee1b6f2": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "510500002",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -21687,6 +25196,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "ec2332ad463dd482df45e2815d29029fea181f92ab6ba27d20b67775bf366f89": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21730,6 +25248,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "21f3d802bacd0bd12d58093267277c60863f709e8e7237bbededb793876c5949": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "900179100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21771,6 +25298,15 @@
      "ver": "302800000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "7fabaaf04ea26136d5e896fdff0e91a27505ac0ea4719466cbc587c31b677369": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "301500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -21817,6 +25353,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "4270062646a6c92198f5a166142544f0b35b32a2f9b70101c043ef76b6a30857": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1201900000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.desktoplauncher": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "21cc65a2b3fa5e18415d9e578e4f72ad124cc7af120cabb058cc1a497de309a1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "270701023",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21858,6 +25431,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bdc78ccafaef3df4fc18897f3506679259379b6bac345d211b993f42548e14d0": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21946,6 +25528,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9a9aa4ba0bcf076f0437446501395d2eb89733faf20daf60dd0c3caffd36ac9a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -21959,6 +25550,12 @@
      "n": 1
     },
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "32c332b4ad0f837cda2e2b342974aea5d5708616dc40c9fbad665ab338cbea36": {
      "brands": [
       "samsung"
      ],
@@ -21987,6 +25584,15 @@
      "ver": "1210705079",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "d42a6c98c3e8891dcc9a541dbedd25716ac9a8cd0cb61c6d55a0168021d64d5e": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1004005038",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22030,6 +25636,15 @@
      "ver": "1110600000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "4ffe4458273d0caf9b18983a3140859571f76b370a1d9bead75761fab4463f44": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "357300100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22076,6 +25691,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a7842b8f3270bad5521ebd21cbd55ad4501976961f886d49d42ed35bf0f9a89d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1011301391",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.ocrservice": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "a4a8b3ea9112d35a529b0db58eff7f07f904fab7d0c8ace6acef40085ead742c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "140200100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22117,6 +25769,15 @@
      "ver": "1200000004",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "13408c6fd8dc2bee50df9493ef10a97e6559dfb1e19db403a80477e455ae4cdf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "211000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -22162,6 +25823,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "50f5511580c1be7d5fa0db6c178254b019741362ab720865c6049e7ea06ce8b3": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22188,6 +25858,15 @@
      "ver": "824300021",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "58694b074eb0787c00be6febc62450e5d27f6d2df1bdf81fd0877d42e7bfe298": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "702200005",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -22233,6 +25912,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f19aeabb97e776620bb8ef8d266b75bc74bdb7ef9756a6ea3c78e1551fb4a14d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22276,6 +25964,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "17b6d14b49b239a6abc875ce8300ce27765509c1da88c695ff2ff3d6034472d1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000001019",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22298,10 +25995,10 @@
    "apk": {
     "1ff132b02658ea902d3b57767f0812054ea815b0edd3f58f9d76ca8f79d665c9": {
      "brand": "samsung",
-     "model": "SM-M215F",
+     "model": "SM-N950F",
      "ver": "461211100",
-     "android": "10",
-     "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -22347,6 +26044,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "68ed44e03f114220a61970e149ec94daa70f5bc47962c7e9ab45a7479443731f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22390,6 +26096,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "c9aa9862ce8af54dfa785b20742a8f0585318da1e56b009ad73365fb2f307634": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "102400000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.simsettingmgr": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "43148637d51102a6c6ea8d342456833edecc52d614f92daffbbb6fadd49d5238": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22431,6 +26174,43 @@
      "ver": "954800000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6349c073abe48e58b98323d0e640ea9b2868514ec7f077b194153eabe1a41110": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "915700000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.app.suwscriptplayer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "eaf9246e733b5a2146a4d2a8e8396cb2c506fab4cb33c0474c9e37fecfa248b1": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "201201000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22505,6 +26285,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "f78b68c1538885cf8ecea651922e40dce5fb5e9d5c5821089544925bf1a30839": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "250004048",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22548,6 +26337,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0d36456d5b623e9fe91f8bb51fb34aa102fee2cfa36fa967077a1511363c1c37": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22574,6 +26372,34 @@
      "ver": "272800000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.cover.ledcover": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "ee2014a48b64f4d46eb1233bfa205d2336c7930290f98278e4ab5e0c2bee1979": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "133200000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22619,6 +26445,71 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "043bd83d6702c70b55f68375334a8d295f99107e74d2f4917b36462836e59b6c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "161804100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.desktopcommunity": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "cd00c783d60d7a6aed94e54643fdde1f0467bdac89314dd612365999bba44730": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "113000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.desktopmode.uiservice": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "fb563710d617756898b6888040d510dbdd08060a126a6257d302736da88f7105": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "312901001",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22660,6 +26551,15 @@
      "ver": "700901000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "ccd9cad75b8c42f790be76b796d23b30553a7ee387bc9f1270ff57a777ad72f4": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "531401000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22705,6 +26605,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "ef8bed96fa48b4e89c1fc105b1f8ce3070b20e2282d4bdb70b0c9bf68e595c70": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "160700027",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22746,6 +26655,15 @@
      "ver": "5",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f8483b869d1176a0244a66a5f1df82e3b5f2d3f7e811b5275fdcf3c65bcb6e15": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "5",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -22791,6 +26709,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "7730b5b38a82057aa18f87be03dde3f11de442aa82b06b094422c060803cdb8b": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "702601207",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22832,6 +26759,15 @@
      "ver": "110058000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "3ea1f7f328fd7a1d98dcc268d4d7240dcb40a7b23cd083bcb7e4eb884f2f926c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "804200200",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -22878,6 +26814,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "df9c356adc8ed7e501e3346390d5d03f6afc121580ac032849c5bcc2aee38b7a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1151000002",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.gallery3d.panorama360view": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b64f69134028740e55ecc9d1180da735aa25c5b1d94a6f7bfb2e4462a2a4745a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "4",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22921,6 +26894,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "970013a567edd7fceb9bc28a2fde47fc1d6d36329611f1ac845ae473636debca": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "332333030",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22947,6 +26929,34 @@
      "ver": "282783000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.mimage.gear360editor": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "1c642ea63c382f20d109e9c76bb29a43766adb559399efe74f925fff657afd75": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "262750000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -22992,6 +27002,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8e7394a88d4fb019b3e1d99cc2141678561d5fd6db44c62055696928a89d9775": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "262775010",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.ofviewer": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "54d9d289803bf228cd1b776b0fd3166a18b681d934bf3d9868ef54bbf6fcf7f5": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "301300000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23033,6 +27080,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "e68ca06b26f57e11d9d9a1d78360678b9864c5d39d84382f2065463b14387183": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23078,6 +27134,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "ba905fb1681d9a86594f85578624f8cbca0e1eb3960d073ed40b0f506d2d5d24": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "210000005",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23119,6 +27184,43 @@
      "ver": "110006000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "c995a163827dd9bd4ead3fe95d91f375603016e14ba638fc83b231e7a14ca915": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "200300000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.providers.security": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "a895a33b3cd6be7963323c6c84e26450a90f93ed0b71859b59a05fe1ac520252": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "110500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23164,6 +27266,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "42f900cf373b58dbd99ec179a10899e6a3e6cbe5d6bedf71313a9c33f10db352": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.service.health": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "2f1e8f37ee13ec3cea5e315fe67daec0f19755b5895ec032943180e600d0d6cb": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "214003",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23207,6 +27346,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "caaf4a956cedf26c8f150d2bfba46fa3cb6ebf90253aebbe3116a7d5f6391d29": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "441301000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23214,6 +27362,12 @@
   "com.sec.android.splitsound": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
      "brands": [
       "samsung"
      ],
@@ -23233,6 +27387,15 @@
      "ver": "1",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "db29e11c6728e32fbfd448cbdd089d486859a656cceaab0e16190a7b828a6216": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23274,6 +27437,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -23289,6 +27458,43 @@
      "ver": "202400600",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8b6cb41d16414b1c0f95939caa9ec056fd9b95d6cc8fcdaf977539b4b53d051a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "202200700",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.wallpapercropper2": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "5f775d379ec249ead98a88d88b5678d9c0096b63d13c40698adbf485b1d4023c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "400004048",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23319,6 +27525,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "ad8935179645ebca4bdfd24ffa36b4a07dc3c495a932612e1bd05c7ec549d314": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1000500100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23345,6 +27560,15 @@
      "ver": "171302400",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "f1a4bac95f6b7e34b2c55717456976af78a4c731ccd8910cdade02cbb44a3efc": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "171300400",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23390,6 +27614,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "13bad47cb3f25f49225b5d7a36e3933a88f6a571447397219603797b3ae802a6": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "300200100",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23431,6 +27664,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "ce550ae18c87130792c74f67a0546e564a44bc8fc0571d98c409f8147f5b58cf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23476,6 +27718,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b3ad57e7194125640e72c3bd9d0ea446eeae02f3ee6261c7d3c120b61935a74a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23519,6 +27770,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "638f3badedbb6fff8038f1217dcf1b957d5a66ce4742eab9ca5d5cd54972c56f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "2",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23545,6 +27805,15 @@
      "ver": "2",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "83780a6fc5b678f76961363a31ca95e9ca6b1b5553bdb4621af7770fc4373ee9": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23590,6 +27859,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "6e751f6c8cde82a5fc4032c3897f61aae3b558568c0d200438aedf817105e022": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "205100000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23631,6 +27909,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "037bd0223f8cbd13cd3b1d9620d17fc8839e6352ea744c0a9bc20e89e9aadcbf": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23676,6 +27963,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8b7b0180694481ede6813defdddf199c91d234103da153ba3fe253ccf23c7864": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23717,6 +28013,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "76c3aa10f1a201804d5c0514a8f831ff031a5236b0d770a77e511210d680ce19": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23762,6 +28067,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9ca5d681dfc04ccf247e9b89da71d1ffbc1499f8bc131c036307974d3eacbdb8": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23803,6 +28117,15 @@
      "ver": "355300000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "2a6a3caaf923f35ad52cff0f0f009d03fc75b98b94b4f00117cfd7eac8bca453": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "219500000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23852,6 +28175,34 @@
    },
    "reports": 1
   },
+  "com.sec.factory.iris.usercamera": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "6a2d6f7b61763b825ece5eec6197cd1d3b3f8b11bab73996c1fc8a95d901d234": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "100000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.sec.hearingadjust": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
@@ -23891,6 +28242,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "52021044a807c89f899493858e2ed1d6c75dc64ddbb11f7b5294bc3fefb7e188": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "715000000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -23898,6 +28258,12 @@
   "com.sec.ims": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
      "brands": [
       "samsung"
      ],
@@ -23917,6 +28283,15 @@
      "ver": "1",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a364e2e6137b636b29d17f026fd7c2aa50b7126120312b9c0e5c4b60a574091f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -23962,6 +28337,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "926b0bdf7bd0ae4f333aae7df6eb5f3385f29c5d8805c26f09a0be788df3c816": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "20170811",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24003,6 +28387,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "50a65b11d8679fe095377d3b9fb8674f45adb4ae3a7f18034ba16836a2f6a06f": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -24074,6 +28467,15 @@
      "ver": "537300000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "5a9aa8f8c1ab2b5d3f6a98357b5da70fc10f82be200b2834e90344ccb9fd745c": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "352700000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -24162,6 +28564,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "1ed0c6e58ed974367b38b10bfad9943cab9e139d8a97da90783d4a83b7f9671d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24205,6 +28616,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "301d5acb4e87542a94ca61a4b2a783a237be9a9c40f534d0fb2e697e768a7651": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24227,10 +28647,10 @@
    "apk": {
     "9d442e70981b41b475ed00741f7809e50689ae67c1071698a26481ef255ae48c": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "342700200",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -24276,6 +28696,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "717ec3aa303af1a25084b3762aea520f3e5933b170998d82efeeca4fc8cab2f6": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24302,6 +28731,15 @@
      "ver": "650889100",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "3d0b393074204cded7efce07ad3c136323f8a1a9f1a0949844e6dea13a94cd66": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "634703066",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -24347,6 +28785,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "80db0e912ed705ef642228f37ca06cf0da0be8a1079d5a37a62eae5d45dd9389": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24384,6 +28831,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "89e3bfc0ea3b9d24b7d8883a0f756e9862fda7472c6397536736dc216a5884e7": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "120400000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24391,6 +28847,12 @@
   "com.sec.vsimservice": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
      "brands": [
       "samsung"
      ],
@@ -24411,6 +28873,43 @@
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "4b040f770ce8300db94904c0345ade83aeb87d17342dfef43942d859aef84f50": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "1",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sem.factoryapp": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "2632c8f8b71161130d67a15e526310298a9aa2feb220d5605bc9d346a3640433": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "35",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -24459,6 +28958,15 @@
      "ver": "104081000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "1bf268766517976631a469e5691db4620c4cda33522db5fd4b3450efb2a1ea0a": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "104023000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -24766,6 +29274,34 @@
    },
    "reports": 1
   },
+  "com.srin.garut": {
+   "signers": {
+    "8f04c2ce133f50068c7e9e75a0f79dbbd7a189567b42efb0797e813384db0220": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "e5eef7d4d8bbf0fc4e941942948f7562f5f2aa178621b32e36cceda3fa50f41d": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "88",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.srin.indramayu": {
    "signers": {
     "04b3f9ed03bd517da6002536aa81c94e835ae9ce85a080cbb2fd26074ae0d5b6": {
@@ -24784,10 +29320,10 @@
    "apk": {
     "bc9a12852713cd0aecb12349677d7d9219ea0856483bc04071b063723b316dbe": {
      "brand": "samsung",
-     "model": "SM-A507FN",
+     "model": "SM-N950F",
      "ver": "1910000150",
-     "android": "11",
-     "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -24846,12 +29382,20 @@
       "vivo"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system"
+    "system",
+    "system/priv-app"
    ],
    "brands": [
+    "samsung",
     "vivo"
    ],
    "apk": {
@@ -24862,6 +29406,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "7f3ccf2fc2eb7dee97ff68ec00f36ddcfc253aa06b448400fde9048f35ae32ac": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "28",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -27299,6 +31852,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "97c81fb5100540d0d7488a17b2dbb288145e05138cdeafe4cc32e8373798ff01": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "721900000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27340,6 +31902,15 @@
      "ver": "372700000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c7319ce35a008781c2f486d9c60243426f274d3921bc082f48aff0ccb3924015": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "335200000",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27480,6 +32051,34 @@
      "ver": "130111",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "flipboard.boxer.app": {
+   "signers": {
+    "a6785fa9b3da2a1da4ac1a6f70656046dd7cdda0a442e9f1b50d97076905fca5": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "8b05caad4d31e5449a3fbe5c7bc5a608665b71a03848ae961bd870a10502fa90": {
+     "brand": "samsung",
+     "model": "SM-N950F",
+     "ver": "3222",
+     "android": "9",
+     "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
     }
