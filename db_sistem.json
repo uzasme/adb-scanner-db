@@ -47,6 +47,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
+    },
+    "e6aa9ae77aec86f169aab3c684985f0de67d9de54ddb8b7c5cd6c39f69896f09": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -75,6 +84,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "6742b19cbf7206fe6b448d1a9b07db4c8a69e1d27e9a52ec492c180a74dbbed2": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -179,6 +197,15 @@
      "ver": "1009",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "1a27396e8372ec278bff77f540fd915740013e76b41d0d424819c18c37537d8f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1004",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -1246,6 +1273,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "0c93160b4bb61c1d7f2573f62a4eb7dfbbc78668edc4a9f7eb9ca246caf15330": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1465,6 +1501,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "d43101d3d850c1f385764b40e1386eaa5bf7cf488cb91008efc996058a8c739c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1577,6 +1622,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "d333373d325ccf328b8f9a847985e9618eb577851c0ff792888e3add5d964f18": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1611,6 +1665,12 @@
     "bc707fe8b7be5aacb63752905171c24b5cc7256f945f3486274579013faa1d82": {
      "brands": [
       "oppo"
+     ],
+     "n": 1
+    },
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
      ],
      "n": 1
     }
@@ -1677,6 +1737,15 @@
      "ver": "1",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "343c9a8620f1e21cf89ed338b56b756a3304b6c21e63f59e568fa0faf476c469": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -1775,6 +1844,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap/app",
+     "n": 1
+    },
+    "8ff9ce36afac4100c1507de7abb3c99a68866d9e492ec73f6d5f4cc6b6c2aae9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -1906,6 +1984,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c4bfe4edf7ab21d73bab34edc1a4dabb9c60d92b30d22a5bc44b87070360aeb1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1990,6 +2077,12 @@
       "redmi"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -1997,7 +2090,8 @@
    ],
    "brands": [
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "efed077eaf83a0439b5362bbfa4eb8fcc188d8a3a90778de81ce387544d464c5": {
@@ -2006,6 +2100,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f235284877bc7dcb879c1024c7434dc6bbfaea9c7be238278dc683f825ce7e63": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -2163,6 +2266,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "30cda5742f9db63d7aee3032c1cb46ed870621b0da452638763fc7fabee0895a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
      "n": 1
     }
    },
@@ -2354,6 +2466,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "93c25727fc95e621e1cf701ff8d3c84bdbb00464202d975ab01c66ff2558299f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -2616,6 +2737,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "2e4bcc58d3e2bf9c9cc03f236b7e0864b6f172d6be90584d08eceb2ece7ca18c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2693,6 +2823,15 @@
      "ver": "815405804",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "0c84dbb9df2199d073232d8f8217bde5f14c5bfcd13671d442a510ca8edb474b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "815410900",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -2798,6 +2937,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "1b4ead225eab423184c82f9699b592f5a6ca9f0dff35c808542916ea5effa3d2": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -3014,6 +3162,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "725772f649bc6eb3e218eec200aae47fc8b4193b1cef1876e6dda3d0fc3921bb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -3077,6 +3234,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "0d69e65db07cb851833b12dfcc2ee906c9ca108b2053c767e66657d717a819ff": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -3352,6 +3518,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "23673c2e3312b530a1d2de6fac031c117e4756089e771b52c5c336d3c38e3054": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3396,6 +3571,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "633ee1b936f85930c578806e30a5e924603f398480b54dd93520f51f62ac55c4": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -3500,6 +3684,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "81f48b4ac22e66e37e9f9af760ec3b23f40536ae2c0abd6244dd186c56ed36be": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3595,6 +3788,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b964cb7c71ae98a45f841f92acf67514efd97e749158579af8b68fb2261c0752": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "12",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3667,6 +3869,7 @@
     }
    },
    "parts": [
+    "system",
     "system/priv-app",
     "system_ext/priv-app"
    ],
@@ -3710,6 +3913,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "7312f7d80cc102193d3018faf3486a4c38bed6d32b8e05c86cf7045da43563ee": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
      "n": 1
     }
    },
@@ -3820,6 +4032,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b0bd27b75cc49739b1b8554efb09aaea31961a04a3be1f71f70fee62a5f24b0a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -3935,6 +4156,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "761071b5c5f815c1f2a9fabe2ffc3833bb33cfc02ede89393a686d6183d95045": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -3970,6 +4197,15 @@
      "ver": "30",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "06c3159ad8212bd9aa392255cda0cd4fa746603c71109328dc46e8c8f60c1eb9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -4138,6 +4374,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "d1eebbd451b6022592086232101f379863ba97840855ebf4fd89e006a10305bb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "300500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -4363,6 +4608,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "412938d349915f297f7a9e772b3cc80e411866a1260ae4ff5b62e33d73e29208": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4487,6 +4741,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
+    },
+    "13f51d5c5b25d1bfdf300c7c93830e977e419d67f5c31d280d5f3276f4a8f6fa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4572,6 +4835,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
+    },
+    "7a53d9b3209ea75f3789b2fdebaea7283369fe161e9099c46940ad86640f5a68": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4633,6 +4905,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "04bd9d8ad93fff55477395e67f3d7194310378a495e6c961e3dce0a5e468d11b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -4719,6 +5000,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
+    },
+    "73dc28ed5cd14a37a99cd198c65ccc15587f792f31ac6de43cedcabe708c2022": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4780,6 +5070,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "73c32fe64172b0215de32e099521283ca5a7c027e2636fe1fe6267e66d868aaf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -4852,6 +5151,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "779b0768df9a4054546996d7586b9f6bd2b416274a7cd2620fa4ec1d21743051": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4903,6 +5211,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "efc482f9133a04bcebd55d897a3eb0da6680e3f14dc46b42d778f557b9cff729": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -4956,6 +5273,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "2f168b923bac375ef034f3739619f6898be23154d1202cb92cbccc629890b7c3": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -5007,6 +5333,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "592cb78710cd2a77f1a8973cc5da7d213f230fd7b6e2fa832da4e15629fa7b1a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -5079,6 +5414,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "a2d2d32e712087e179fe820d1b77e565d5bc690762b835f86d2fb4960b27a525": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -5128,6 +5472,27 @@
      "ver": "1",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.internal.systemui.onehanded.gestural": {
+   "signers": {},
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "208f740a43439bda9d2e96ea7d9026fd4ee69b81ada8fbca3e126f2756488cfe": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "product",
      "n": 1
     }
@@ -5243,6 +5608,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "8fd82a184972eab52c0844c472a495c1119dfd5003e1383479a2b181cf8f42a1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5334,6 +5708,15 @@
      "ver": "30",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6ae3e6988f70d282a168f182babec0752786fa114539bd24dd4b6cc7323abce4": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5447,6 +5830,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c86b959bd4c3b3b7006db76b33a8e9088c9c39a1984772a2d3158abf765187de": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5556,6 +5948,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bf277f21c6abd41e8e08bb4b9c02204827f51f8738d6f71a626246c65f284e16": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5772,6 +6173,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "dc00d4df59cc275179d209b0595adc17253e27d6ee13962d3dc5c4c0faea604a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5881,6 +6291,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "4eb945eb7984342f4d1c7b4b1ff18ab07ece27250d367a7bda52f737a1eae82d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -6404,6 +6823,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f1722230b40d93d1a9e73763756f52c882cbaababae0663ac5c2fc017b2d62ed": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6656,6 +7084,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "2eba3e059e029ff59f0d106e34096547f6ff4f45c661063f3388a02371faf356": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6766,6 +7203,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "4120aff8c1403bfdd4b8a3e891432e4f348d083ce6236f6fb95dcf7d8c702ed0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -6925,6 +7371,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "cf1da71b3f0f5cda3bc25670107da436bdbe7aca86638ff2257561435ffde50a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7037,6 +7492,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "a9ac4803d422da3a890d2cee0e30dcfc20bc6623412382add8144b75e8b2381f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7140,6 +7604,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "23644c09f6693b76fdd9dbe5b572e6926d0c7031a2952d2161941f185b44aba8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1230000010",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -7356,6 +7829,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "eb30855d2283920ffd5d09b380579ec5b4d2195e4e54024992fc48f91faf46aa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7449,6 +7931,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b8b4a1f5f5468746e999dbf0002cedf9fff62036c95985a2d1c2c0e4da06b823": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -7560,6 +8051,15 @@
      "ver": "1024",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "08c91453d961a747c0fa188ca795f7023cc89e02581c0b3bc160c69172294371": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1028",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -7704,6 +8204,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap/app",
      "n": 1
+    },
+    "017f959707812c4ae47351e571c3f872dcbffa08e405b179099a87e15e6a0cc2": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7814,6 +8323,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "2db1204c52445ee0519ff95a3f0e2f599b538f320de3c8aa77c468dda2a45776": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -7980,6 +8498,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "fe0e93bd2f394cf41331331e1242e40c83604125da93df94bb6d81d05f9daf49": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8090,6 +8617,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "3dd0a349df4f654ebc476163d172755282a9868c56a77e6500fa08c343fc62bf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -8232,6 +8768,43 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "8105709e0b9f945b181bac6ef76eb98b83ae185ec8d3aa65d21c27c2a4c8616e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.android.remoteprovisioner": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "4f26c52691470872a45cf769dad532465e1f5910f5acec777a3ac4b00d9964f6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
      "n": 1
     }
    },
@@ -8387,6 +8960,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "b633a250d9fee53ea2790ea8796045a0553455154a8a1db8979c9cd63fc48aae": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8497,6 +9079,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "eea9cc6e8d41195183d1a946f34f621c09ed8b63f752872ddac2eab5495effae": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -8621,6 +9212,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
+    },
+    "a009def4f6195313e2a1e7f977f0a1b26abe75538c2b52ee2fe8ebaf2edabe44": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8717,6 +9317,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
+     "n": 1
+    },
+    "d090f6dfd48c01278c775494995d10b2af429b619f59905de116a8122a3f8ef7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -8850,6 +9459,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "b65b3d48d4f093c3325931b79cc2b467f1cef3096dee5b8120419029b9c89014": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8961,6 +9579,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "30f85cdb6d898278578b1026c5f791c0660fafecb5bf64a56f37c11cc9357c26": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8995,6 +9622,12 @@
     "bc707fe8b7be5aacb63752905171c24b5cc7256f945f3486274579013faa1d82": {
      "brands": [
       "oppo"
+     ],
+     "n": 1
+    },
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
      ],
      "n": 1
     }
@@ -9070,6 +9703,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "89083ddeeea2a895c39632611f16b999454e98e8665cfdf67b0a393ed938a3b1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -9347,6 +9989,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/app",
      "n": 1
+    },
+    "b75d728675d894929bfde0dec92dfc57c176940e52f8f7217ca83c289409490c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -9397,6 +10048,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "4b04618b106cbc99946be2c136e06bd713747eec43c1dc91e9d72f0003c4e859": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -9506,6 +10166,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
+    },
+    "360cc6d06f29ec1629d13ccc0b460bbf280f54c3f9d9d5f97c04341f47cc4b2d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
+     "n": 1
     }
    },
    "reports": 1
@@ -9606,6 +10275,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "05062ed9ffe72773edd82254a24b601d2db9bd3c9340d1fc5a2345e91a640b18": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
      "n": 1
     }
    },
@@ -10304,6 +10982,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "d0ec071b92a5dfd02f2d2a9ac83fff1c5cbfa33f546e0769007e4ce501167061": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -11408,10 +12095,17 @@
       "oppo"
      ],
      "n": 1
+    },
+    "32c332b4ad0f837cda2e2b342974aea5d5708616dc40c9fbad665ab338cbea36": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
-    "system/app"
+    "system/app",
+    "system/priv-app"
    ],
    "brands": [
     "oppo",
@@ -11472,6 +12166,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "ef59adf47b3d8d7faa64db20b923d43c7ef587b918d28961b5700236a6c4c4bf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -11594,7 +12297,8 @@
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -11661,6 +12365,15 @@
      "ver": "85511140",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "0514e272975ec7b1a6337550b2e1377f3a090babc41d514d9bc236fa41d818e8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "85511130",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -11861,6 +12574,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "abedbe7f7ff727bd3eb09f9eecfc9c090a7a49a55537ee42f6c25026f47393fe": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -11969,6 +12691,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "efa649d6ae0cf6a2507d9c4a7c97757ebf97966d52f64169bf2c6a8ba2488168": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -12069,6 +12800,15 @@
      "ver": "30",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "addebb0be318793083d7429097157a8fc66b6cab96ce964178e7dd1a0372ff78": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -12175,6 +12915,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "87a2f9bddfd40d1af64dce43c2a6e24bf0125b7f45b18f68e39888645ac16a8d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
+     "n": 1
     }
    },
    "reports": 1
@@ -12189,6 +12938,12 @@
      "n": 1
     },
     "af4ac81d5bc07356dada5eeb4f392dcdce8396cde70037db2dc1357f657be446": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    },
+    "83e1258e3021787f2e31192d3e87f5ec2f67b419f22b482efdc57d39c33cfa9b": {
      "brands": [
       "samsung"
      ],
@@ -12228,6 +12983,15 @@
      "ver": "1",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "98f6f0da3c9f1f16a08ade7d682174ecb15bcb0d84de7b5124ccba5692fa1f15": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -14756,6 +15520,7 @@
     }
    },
    "parts": [
+    "system/app",
     "update"
    ],
    "brands": [
@@ -14800,6 +15565,15 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "c0667af304dae5d9d8cbef4e87e28dc1313334fce744203b9f127733a7d8c30b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "355908846",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -14858,6 +15632,7 @@
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -14894,6 +15669,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "33bc314ebe052a1f6069bf7097826d8f3b3265a8c0984d1294a5076f1dcec6ad": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "355908800",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -14912,6 +15696,7 @@
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -14947,6 +15732,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "33fcdddd163cca489f90d3f60eda688513d17e0a0a8f3c060ce9a737d95ef5c5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "355908790",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -15266,6 +16060,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "3c825bed38df5a049ba251627a32cf6780568808b3af2fe38498824cfc0234d1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "199",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15403,6 +16206,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a7ca1877707b056413460ed6324b81eec0dcf42ef862040e10ef56c0ba889437": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1068929364",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15429,7 +16241,8 @@
    ],
    "brands": [
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "e5fbd6cb196825c8e689123c2df99cb1a7930c2cceacfffa21b6f684ca2a29c8": {
@@ -15447,6 +16260,15 @@
      "ver": "330909400",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "5455dc0775fa42beb5bec1105a665d244a77c2f55899df77f9935ca0afd4bf6a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "330909900",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -15722,7 +16544,8 @@
     "169c54643151c150ebae8f5e7f33b20a384182751861df4f2fe8b7f40a1ef44a": {
      "brands": [
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -15771,6 +16594,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "3bb9e1528c0fc28c861426972e02fbc9fc78fe7dfbca2cebdc9beddb445c9cf9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "7891587",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15814,6 +16646,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "ec473c981c90b82408c6523d7251198d317930ab0ee42701c3f255078bae4fec": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "10245489",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/priv-app",
      "n": 1
     }
    },
@@ -16171,6 +17012,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "cf299f81e2109da4000204f2016cf0dbbcbc34e88a96602c10ea6af6c1616531": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373511000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16181,7 +17031,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -16192,7 +17043,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "5af1de6f1e2218028606e6f5cb56a2acbb4a8d3e89d42a09c1c9d8a6797e6bd2": {
@@ -16219,6 +17071,15 @@
      "ver": "300000000",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "35ed503cc25dea733eb984d9716e615977c19f74e3c86aa9da97f20f4992b29c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "300000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -16252,7 +17113,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -16263,7 +17125,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "1b409439e0a9a8c1e734c594072af24b732ef52863429e96c361bfea9eae8680": {
@@ -16290,6 +17153,15 @@
      "ver": "300000000",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "55ee94f8c2baaaaf02dc0786126be0fc73acfc278ec9a527b98bbcc88b0c76a0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "300000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -16358,6 +17230,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "157689020ba5e714ac4a3c8632c361861118e2e04d1498ce6142ab7dad1d8776": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -16368,7 +17249,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -16379,7 +17261,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "ed27635445a16ff7ca32633aaf9aaced1790de68e9b4527cbdcc47ab6f3b69ac": {
@@ -16406,6 +17289,15 @@
      "ver": "1",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "bfc6687b55694befe4a1cc79d69bde7d926ee1b3a0a873fe4f5db2a24a4caa18": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -16496,6 +17388,15 @@
      "ver": "361003020",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "8166223a938e6e6e1b76bf8a28115b5b80647508cedac98f87b7bb9d1fd772f0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373040040",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -16595,6 +17496,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "e886e24d9fae346a839d6ff892e708e8ba9e60b383c55f7575b7fc6c68d276ed": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373040040",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -16656,6 +17566,15 @@
      "ver": "1",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "c634f753df536af12f3ca1826ccb21347bea66c9d44ad08248abac8401a78af0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -16773,6 +17692,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "127fe66504e036a3687b81e7114997c2626930cea29fe100fb38e82accc27d06": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
+     "n": 1
     }
    },
    "reports": 1
@@ -16840,11 +17768,11 @@
      "n": 1
     },
     "111717efd767b02e60e6e1200e579b70c962a9a80331819c8fdd80c8dab62242": {
-     "brand": "oppo",
-     "model": "CPH1937",
+     "brand": "samsung",
+     "model": "SM-A135F",
      "ver": "66261326",
-     "android": "11",
-     "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     },
@@ -16935,6 +17863,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "1784c6737460a62a5719cc2999286f5ed1581a9d88d5b0d84539d3878dc9fe68": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "264934027",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16990,6 +17927,15 @@
      "ver": "3",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    },
+    "e7b4e1278c76c805c9b5bf22b9259a5e3a24ad310f08fe2c6dd01c273c1efb80": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "3",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "product/app",
      "n": 1
     }
@@ -17248,6 +18194,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "87f2a7b1ff4cc8d4b528b30f58fbf7acf0e8e76974f7efb6422e717072f5ba53": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "301847832",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -17320,6 +18275,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "dd69b04b98d9b086138ac7b27924c9731c1c22357904a0ac40b53d720d13312b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
      "n": 1
     }
    },
@@ -17437,6 +18401,34 @@
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.ims": {
+   "signers": {
+    "c25d5afacb6783109d6136d79353fad4f6541c3545d25228a18703d043ca783f": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "update"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "9072f0f010132757f0efa5ad759269667ed2c982633204c01ba4e48c71eecee4": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31153903",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -17650,6 +18642,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "63cdfbc5fc6cec9642a87a0d1868cd2db14773b41097d9559bd3339e4c43a2d0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373588000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -17699,6 +18700,15 @@
      "ver": "360915120",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "91a07f0f1f77e72cfc83c76797813004acb5aaefbfb0a13dd59b7a56539f78fa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373511000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -17804,6 +18814,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c526a18b82fa450c0adc1d14640bb58ccbf095e3761f82ab96a4a44870d488f6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "311011000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17814,7 +18833,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -17825,7 +18845,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "84b193771d82f769f4e0d0b8e4e6bcf2a3c11076ec2eae71e939e149f6793ed0": {
@@ -17854,6 +18875,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "1c0def715fc73b040a37361dfa1ae55abab9cc2ce8a7a7f4b4f8be861e47e90a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "37",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -17861,9 +18891,11 @@
   "com.google.android.networkstack.tethering.overlay": {
    "signers": {},
    "parts": [
+    "vendor",
     "vendor/app"
    ],
    "brands": [
+    "samsung",
     "vivo"
    ],
    "apk": {
@@ -17874,6 +18906,15 @@
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "vendor/app",
+     "n": 1
+    },
+    "beee5099a1d7ea3041831c1e71b19a4dae32436847bfc9f258a626ee940959aa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "vendor",
      "n": 1
     }
    },
@@ -17979,6 +19020,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "d1e0011b615c7521592607269b70f745e847ae61a3b0ab42896f9b0bcb61be07": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/priv-app",
      "n": 1
     }
    },
@@ -18115,6 +19165,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap",
      "n": 1
+    },
+    "16da83a272f4f61d6e7f0ff1301a4ea1821f85a0212cca31b2068e9481641cb7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -18185,7 +19244,8 @@
    ],
    "brands": [
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "2814f22c1b50bd23a5b8e476208bbdbda502286fb3f91f5dd689f5fdae5f27ec": {
@@ -18194,6 +19254,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    },
+    "53c957d7edd862d2c06b335c0253b333dbb933737359c371bd8ce752056df6fa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "product",
      "n": 1
     }
@@ -18234,6 +19303,7 @@
    "signers": {},
    "parts": [
     "my_heytap",
+    "product",
     "system",
     "vendor"
    ],
@@ -18268,6 +19338,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap",
+     "n": 1
+    },
+    "462cd77815b56aa7b5565aa1cb0521be7e9e92c84e59b2bb92e32456822c6886": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -18306,6 +19385,7 @@
   "com.google.android.overlay.gmsconfig.photos": {
    "signers": {},
    "parts": [
+    "product",
     "vendor"
    ],
    "brands": [
@@ -18319,6 +19399,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
+     "n": 1
+    },
+    "49bc348f9d574baab428fbc657640e4f953498e64f631317ad052b0317648b47": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -18408,6 +19497,7 @@
   "com.google.android.overlay.modules.cellbroadcastreceiver": {
    "signers": {},
    "parts": [
+    "product",
     "vendor"
    ],
    "brands": [
@@ -18422,6 +19512,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "159e3aa4b1b262cedd48ed19373c4c91dd3f6495c61a5f6105fb14874cc98a9f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -18429,6 +19528,7 @@
   "com.google.android.overlay.modules.cellbroadcastservice": {
    "signers": {},
    "parts": [
+    "product",
     "vendor"
    ],
    "brands": [
@@ -18442,6 +19542,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
+     "n": 1
+    },
+    "1db91d9122e8ff24cb2e44d863ebc7809032a0011020e857da960c537e1b85e5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -18514,6 +19623,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "54ee4a5a9df5022934f9f7d6b8d3cd9a8f292d34dcb04010a612f0dcfd74d7bf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -18575,6 +19693,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "3eec18f7ccab0d08bb02029e4b247d6d571e63512b4b031269992857a4ee4851": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -18627,6 +19754,7 @@
     "oppo",
     "poco",
     "redmi",
+    "samsung",
     "vivo"
    ],
    "apk": {
@@ -18655,6 +19783,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "5b4b867ccd04f7dcf1e70800759bb10fd88f270d061f2b8e24c86899b4735946": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -18727,6 +19864,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "638a92a2a771fa3d6ea9d3a2a52fb8825b91510f64f297625afe37d30592fe37": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -18797,6 +19943,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "9f6474ba8d32d9c31d65c0b44a0c8e531a8a5037b788c0af721cce86de23acc5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -18877,6 +20032,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c36e797b9bc8955791e6f26c38d319891fcea391a298a45838d14dd7ec49c610": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -19015,6 +20179,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "f943bc64ce28b5fb2b913c4dfe554612afc6e03a30cd316b861b37795255e951": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373510400",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -19046,7 +20219,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -19057,7 +20231,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "c823c5317ac5795e2b5fdc8f56defe795de02ef0638a4174da7656dad434da10": {
@@ -19084,6 +20259,15 @@
      "ver": "35",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "13d575846b312e63d11d056ab8f4987b6e217c5dbd8b64be7e4c70e0521f2352": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "37",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -19150,6 +20334,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "17c20f4aa546ae0627696134b4ee50673ceb9bd9c46aae8a2f214a5726a4fe56": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "4",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19209,6 +20402,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "2ceb0f95a8cb9a9f95faf0e6a230690788fe01d284ff63a3d8a47a6847c2c935": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "181664443",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -19219,7 +20421,8 @@
      "brands": [
       "oppo",
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     }
@@ -19230,7 +20433,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "551860652561eed76374521e32b52e4d502559dd0d2fb75372fddf2f26cc309c": {
@@ -19259,6 +20463,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "c7dbda7a28b3ef8ca9cf70f7de3c0ebfec98a06203a0f0e95ef55cd9930c2d89": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "37",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -19268,7 +20481,8 @@
     "5cfc7e009ab3fb580bf7ad797fa298a72c470196d406a0a0d4d53751c635fa48": {
      "brands": [
       "poco",
-      "redmi"
+      "redmi",
+      "samsung"
      ],
      "n": 1
     },
@@ -19285,7 +20499,8 @@
    "brands": [
     "oppo",
     "poco",
-    "redmi"
+    "redmi",
+    "samsung"
    ],
    "apk": {
     "cc4fd886324e3e322daffba24ecad5e40991a6601946684f79c51e0904887724": {
@@ -19486,6 +20701,43 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
+    },
+    "a4a59cff67a6ed4813724fdc14bc301d40ebef32b224cb420eeee3ce3956a8a0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "15966",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.google.android.signature": {
+   "signers": {
+    "d3b3210bf9da7993e19d9c2ba6ce2ce7ae8a5b0a4cf7441d9370572ae7257f46": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "apex"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "aabfb26e2a633bd1468f420db8b305348d81da4345f9b09b7d1290edd10a299f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "37",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -19556,6 +20808,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "044cc57bce2f6ae3930c28fd784ae12a1781ff09d204db50e775093ecef12661": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2017039780",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19608,6 +20869,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "b680052da895d9a198b856162148de78bc5ad550e46d92239ee9c9308c86ee04": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -19726,6 +20996,15 @@
      "ver": "210701400",
      "android": "15",
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "bbb8bb771a01aa946f59bd1dffdb857e27c9f8fd5b861f8f1e874536ba919160": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "210701424",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -19850,6 +21129,15 @@
      "ver": "815410703",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "18ec5502e8cee1e87d81e8bfe710c798d57915cbd8fe8683c5803024a8c2d984": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "815410700",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -20030,6 +21318,15 @@
      "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "71e1f107a679b0c3a9f1307d5aaa63e5513777d2156502672afe059523340c2f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1561322576",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -20117,6 +21414,15 @@
      "ver": "114184",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "bd6b555a7400d09c86b34d248f9c5de8b3bdda1bd4ce4e6645e315811f4bf311": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "210287",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -20237,6 +21543,15 @@
      "ver": "360702000",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "017550a95df0c361a0effe5905552c39ace09f3de8e8d8232b908b9780056f59": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "373506000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -20675,6 +21990,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "353da5a059b8b0152fad870417e84f2bfa85b7c948a8e2c7b3ec5d6a0b6e8202": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "30401",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20906,6 +22230,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "7acd892a1c7d7244a1cd030c60f9ff92db27fb87d23b337dd2385397687deedf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -21706,6 +23039,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "90cfef00c83ca105ae4176e3dc363226c064d254249d26569eb7b7c493788972": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2027722611",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -22209,6 +23551,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "7e03893a0da90d4e3a6e03dc0d6e172928eaaa629ad6f1d407a606700cff45cb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "230400000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -22272,6 +23623,15 @@
      "ver": "110200000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "203a4dd90e1b5decdb0e685f623432f5f4c8ca952be5ec7d844971e55a2d0320": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "110200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -23386,6 +24746,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f5927119958432c7c66465e33d4322fa756177fe62791946fc03f1b0fcac35b8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1350100003",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24473,6 +25842,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "11539eb491e616b5574367841821790f28d0dc13f66b18b5a7f96e8c68396261": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "330000007",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24523,6 +25901,15 @@
      "ver": "33",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "314df107111df3b312c4c2b702f87326b78eef6942c6e703b1db4ebe32bd40d7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "41",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -24578,6 +25965,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "65416e9a3622a03a67e7c35c7594c16e009a6b4bac420a864ffc9090a9c9ccea": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310104000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -24619,6 +26015,15 @@
      "ver": "190121301",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "17008f38fb52fb1cbe2c8cf3e328e33befe16e8ebefa210cf202303a2e549a9c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "190121401",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -24672,6 +26077,64 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "bfd88638ed08d69023e4d8a1f69f270a865bccc48c997b46798a0225e43d9d6c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.ConnectivityOverlay": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "c62aa96822408d0f8ec9e7d515013f726ac98cf3f92fca88d5b31d724ec579d8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.ConnectivityUxOverlay": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b1221972331a7bd04f65432887dd1f45a657b81f2abf70ae09d1d9a1d8fb305f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -24810,8 +26273,16 @@
    "reports": 1
   },
   "com.samsung.android.accessibility.talkback": {
-   "signers": {},
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -24825,6 +26296,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "848a5ee1b692d52b4f3b7603bbdf759c6d8937cc8700c37d838ffbc69997da1d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -24867,6 +26347,15 @@
      "ver": "128100000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "84d60271027818845191b1a627c105fbd6c94a3a1e7817266e6cb531cff0c639": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "152500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -24920,6 +26409,15 @@
      "ver": "30",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b7a46261d4f7708132053f3d272ca1fe4ec3bf709cf6db1ffe8538769a1e0fae": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "341300034",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -25089,6 +26587,15 @@
      "ver": "400605000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "af58bad90a95b5887b45a90814f7c29b1a758f21fedd95cf0e52c608caadc605": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1312705000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -25283,6 +26790,43 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "27edbcd7807a43547d3fde7aec1b86ff89b9c984ae34bda1d3d6f8d3c48f9d16": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "401900000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.app.clockpack": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "2a148dfd3d1b2e8cec250d725a509915f5f6de3d615dd5bcba830f14c0249efa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "720201100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -25318,6 +26862,15 @@
      "ver": "408407000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "dd49ccfea6901c11481afc9e996e47df6c5711bcb7a191b279974f55f9bfa5bc": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1312207000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -25361,6 +26914,15 @@
      "ver": "1272000004",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "d23081679a4ad2afb5c4f7481aa39851f152fe0810cd97efeccaff1bb32c6dd0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1312300002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -25415,6 +26977,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "42e19555abaa8ddafc795458e67abb892bb744f6071af167554d3f460f70482a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "713600000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -25456,6 +27027,15 @@
      "ver": "141204000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b24587cbb6a2ac3401310eb6c8ca9b2e5058edad9911a7a9230cc8d2708eea8f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "172704000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -25508,6 +27088,15 @@
      "ver": "905400100",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a7b8700962c636bdb8fac7eff1433db04e622f4f25683546b9ba4aafe6087cc8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "994000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -25658,6 +27247,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "756a3b3cc4b617f78ce5984513ebf508b3924b98ec18fa1752807e8fcb88b09a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "542900000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -25700,6 +27298,7 @@
     }
    },
    "parts": [
+    "system/app",
     "update"
    ],
    "brands": [
@@ -25722,6 +27321,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "59aa749ddcc8c2e9fcf8256613ac7164bf1a0d07632221698ec09d6a5ea442a3": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1230801000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -25859,6 +27467,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "18642763db8804d5aa646d9f0b012b856799ee2f63668b713692ce93426ce361": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "410602000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -25902,6 +27519,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "f8f3183f78a465f527279c3817b30a340b48bede4591ac4aa0af5710a1c62ac6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310204000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -26021,6 +27647,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "ea6a35fdb3217c5eb3dace20b68c336d11594f78f8fb2d276a858bababf2faad": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "495801000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -26114,6 +27749,15 @@
      "ver": "1000031000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "18fc00c00475ecb10c36ff4cc70c88ef9c1c598908787e3bd701d54686861712": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1001200012",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -26218,6 +27862,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "7c407d5f50dcb64ca0c69259f5bf4f0274a1453913e770cd9cd6f5926dc3b359": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310407000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -26270,6 +27923,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "13fdb7350863cd618d06e304fed8d5e07a88a8920448f4e87d1231bfa2f7ec1b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310000148",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -26296,6 +27958,15 @@
      "ver": "110400000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "c68692429e4297be15a92074523f502e74d3ab663067a590bb3b727ab86d439a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "111100000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -26350,6 +28021,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b5a760aa47b60ca692b25a889ffe288a06201f2d9211b7d073ab58d2def37da1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "210122004",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -26376,6 +28056,15 @@
      "ver": "100200026",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b1ceb3323e13fc6a7a8de7d8e44089ebf753ad4ac312bf1a46540216915c71b5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "100300000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -26611,6 +28300,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "c72a45aac7a0215891f70f91d7a72a8f0a4426cfb53bfb68f53643193003e7fb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "351334100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -26646,6 +28344,15 @@
      "ver": "400000006",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "1750302b36daaae645c84f3566ccba96cdd0b0e126f567d241a2d11ca39bf49a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "500000023",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -26698,6 +28405,15 @@
      "ver": "901600200",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b6452a6d7e0db62b22aeb0388a5bfbbd409ce2f996006a69a483166de18e8bed": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1100025000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -26778,6 +28494,15 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8bd92c9446db461c5562982f2edcbdb2c40acf21183be66fc7310a03816f0420": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27031,6 +28756,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "3af9f59a7ecda13d59bc0f646456379730cf30b60fd04e66a6912b4c262d8d1d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "4",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27121,6 +28855,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a01765b56634e6d5bc2b912b9964e08276ec53a7fd8c567e73f5ce7f3d6b6249": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1230510000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27147,6 +28890,15 @@
      "ver": "1200041000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "3bdf87eff9d29f3d70444708d8a01c9f4d7f161efd307cadbc9ebede372dc6ff": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310112000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27362,6 +29114,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "4cb717f72f164ddc578d342f589a33bdde114e980bec31145a66f79edc044b32": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27414,6 +29175,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "76905d5e17d4185608acf0f77cd931545a471301e065a64ddc23345db6d9aa53": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "320000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27464,6 +29234,15 @@
      "ver": "1023000040",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a2e4d2a410aec6fcfef660875be91f5a66501b96b47e6fde5d3e57f51f4e7432": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1312300002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27598,6 +29377,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d40a58815f9f8b6f19f614e31296452eaa79d907f3c9ae551eaa4918385e9fa5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "201100000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27639,6 +29427,15 @@
      "ver": "330153200",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8ac674f4d8a368a043a31452d6967d71cc574a712fc827739ab33da73d94180a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "330366200",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27692,6 +29489,15 @@
      "ver": "901600200",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "434a4f46342fd59088c3dd0f6506cc4aa965ded78c3ee1560993d6457865a287": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1110600002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -27775,6 +29581,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "7398f57ead235161ee731c8476e46528620f04134ae766a983b112ba4a7b4477": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "722500014",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27819,6 +29634,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a224aa17ed205719f02dfb20f4121450a9981d05b10d66a2a4d9096a3ee2f251": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "320000008",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27833,6 +29657,7 @@
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -27855,6 +29680,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "377d35971a061284ce7e273ea873397e93851d3acfb4762a05ab0ad9019dfcf6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "600103000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -27909,6 +29743,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "1c960bf530957a7f1749c67c9c240aa74ec8621d7cecbadbb666419c8376db0b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "400004035",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27962,6 +29805,43 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "3893e2ff8048e0e4392bf57fc8c4ff50cee3f1f35abc8ac1736e6ac5e74cee1b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "350600002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.gru": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "292431b996eb2deb581fb498368933f9afebdda7b7861b43d1c6be88e48c6120": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "110100000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -27988,6 +29868,15 @@
      "ver": "100010410",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "18fde2062ca3b62f7899fab7b8b26152064e36873fcfda0dca1421b3bab10a70": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200002110",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -28061,6 +29950,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "681c5100e5fa67df5f4dcc55c8ec1bf148867c8e519b8fbc7a9cba655ec33fd7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "547034300",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -28170,6 +30068,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "3f495d68dfbd805a84f95dbce140352b880b63ddda08ee54f364818241c5e641": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1330000038",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28222,6 +30129,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "1cbe2a43e2d2802fe84fc8bcd7dec183130081e54c1b1e6b08240f1db21d82d5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "410209100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -28303,6 +30219,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "17cc7f6cad72a652204ebde196c1345cbfa25b7a17613a6097f0bef91054787b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "308200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28338,6 +30263,15 @@
      "ver": "1002200000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f9ac61d34e99941abbf5c16282ef31b31bef8e7246e28d0173545f26d5176650": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1040300003",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -28377,6 +30311,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "fd51eb045f617dba680246b3dbc002cf45556576ee63a9d185e354213e02936f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "140504000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28403,6 +30346,15 @@
      "ver": "120026100",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "9bbc0665b0176ef71aa69e5b23b0879ea9a6de62abcc6be2a1d7f86c627a9c25": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "130006110",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -28442,6 +30394,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "40e0072aad45c7d707f1d8b0cff2507fbf88c74698df248c8b4d4ff9af3950b0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "5001015",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28479,6 +30440,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "30f31ebeae272cdb7b3939ef6acb2c3a5dd1776a22ad4822d1b0f6d3df83d80d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28511,6 +30481,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.knox.kpecore": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "fd6a6e0eefdd2c39dfcc73fc0fb3e03d86357b2f968f68f21b051c8dddb5ddc6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "220601021",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.knox.pushmanager": {
    "signers": {
     "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
@@ -28535,12 +30533,28 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "59b1f9377bf043002f54a1677d7f1e45650baa2dc231e11003ea0022c324a4a6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "120003110",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
   },
   "com.samsung.android.livestickers": {
-   "signers": {},
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system/priv-app",
     "update"
@@ -28565,6 +30579,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "4b80ba4124352d44390a2b9e1740034fed6dc6f962806fbfadbb184bee29df9e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200043000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -28592,6 +30615,15 @@
      "ver": "30",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "08bc577814c4d6e38e6c69edf956b8c8e8781cd888fc34140f7caf0a3eea133f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -28644,6 +30676,15 @@
      "ver": "104900000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "ededcdb4221a8b0a89010648282eb17212d8836d63f4287b8b0aa99c2edc9e2d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "164900116",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -28725,6 +30766,15 @@
      "ver": "100000029",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "85e12b04280fd95fe62868566493593072a1831b0ad83d9ac399c52c6a8f06e8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "100000035",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -28872,6 +30922,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "4eaaf7abc238ed109f43b3451053780bde168edc86f389187649db2d5f7928c0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28944,6 +31003,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "54b96c62d84176c75f98bcfc30933a7396ccfb11b11149e619727269b7a24536": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "130300005",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -28985,6 +31053,15 @@
      "ver": "201400638",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "2b47800f853f61d3e806f8ce714b925c9bfcf7764240426117b04b7541610761": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "211400561",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -29039,6 +31116,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "b4731664fde20ebedd5a1d6500c54f3938e96ec8ef97b19ff22d0bfa992ae0d2": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1312100213",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29053,6 +31139,7 @@
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -29085,6 +31172,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "e9c893014f1abeb9f71157de4f3e6ec988f6794da2a8c24cb1b5b87554eba6e7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1300400017",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29112,6 +31208,34 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.mtp": {
+   "signers": {
+    "02280123f03cf1d289a3861390becbcc0cadd5000d16b484251ce0fd99004652": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "dafc4aa0526dea5be95f3b762228840b0eec411b75857500fc5df9ae6344a946": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -29202,6 +31326,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "1fe7190f5baf821cd7459c454be9e408e700ec2b3e43007f00408a4c984ead14": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "250616100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29216,6 +31349,7 @@
     }
    },
    "parts": [
+    "product/app",
     "system/app"
    ],
    "brands": [
@@ -29229,6 +31363,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "354ed5e4254e1d97cbe167956d65df1570fccbea73a0ffb4d1586d6af4b499bb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -29272,6 +31415,43 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "875f4f70dabd7d4047f850ed0ffded392a2dc58934e34b58cce9bd6501da3dc9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.privacydashboard": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "abb0568ab8e1f955867f548e89c1c15350835d722fb255562dc52aad86b91ceb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "100113000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29286,6 +31466,7 @@
     }
    },
    "parts": [
+    "system/app",
     "update"
    ],
    "brands": [
@@ -29299,6 +31480,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "0809674fd2e3c760a660c73c40d76235039adac4033bf30548f45fd49b21de91": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "112021000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -29350,6 +31540,15 @@
      "ver": "401800000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "045953acf19ded54f4e9cfcbe59e5b898479ed27484dfce9087ae94289ba2fc7": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "522100000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -29475,6 +31674,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "28796c4118d99b9d840c8876b2c6a4e35cb30a4f151717d750665ee4ec455a1f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1311604000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29501,6 +31709,34 @@
      "ver": "12",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.providers.factory": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "911fcfe0c143e413d16f937199613f777e7e438afeae19ccc592c6bf3a633553": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -29544,6 +31780,15 @@
      "ver": "1114",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "1f7a38efc35c23b4c626a719733ba0075dbcfd634fb527763a16f1b6c775e5af": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1200",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -29781,6 +32026,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "880a4cfe36a0602069aad370b909b9abadd9c857f753c574b338c6c546839820": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "310308000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29833,6 +32087,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "973754abc80d7b9b8650a31de8d66a2c279cb7acef27dad909c0d2d850c871c1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "510515000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -29914,6 +32177,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "e7e40e55d8be6a5f1c83726d3a99d27fec597ef714857115cfc1d722e86d4b23": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "240405000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29957,6 +32229,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9feb9a9e7250481d40ce9da1c88f06c235110f817d2771f147bdf752c49731d3": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "401500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -29998,6 +32279,15 @@
      "ver": "100124000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a03cdd642def304bd29fe635261ea1966b21ef984d4693e171e369fc764b878e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200032000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -30106,6 +32396,15 @@
      "ver": "112400200",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "f33830bb6bae6fae92135e799a2a284bbe1a8a4ebdca839b170076ddb278d06e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "112900200",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -30285,6 +32584,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c49487fa5079a9abccca099319f6efa5f70bf2acc8c2389bbf48ee305cc3384f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1300501000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -30299,6 +32607,7 @@
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -30312,6 +32621,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "e00e43ea5eb35c8efd28b985fcd70affc92713a6cc7f667239c1fb39b0c4220a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "150101000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -30365,6 +32683,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c299dc60da330d32318ebc09f4da369dc10736bb156e041cfc682794a1819688": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "300033000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -30415,6 +32742,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "c4dddc9bc1b0060b008f0f1db6aa1a608528e50f2a4fc7e1e4adb0eecf1f3463": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -30512,6 +32848,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "1d55585d9a58b2bd44d88b85508bfb6db96e404196dd4eb82a82f2e2d6d86228": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "721300130",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -30562,6 +32907,15 @@
      "ver": "321500000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "eda8e96d937d16ab42afbc3a5cf46673b5f66dff0626f880847c7772c380972b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "400005000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -30616,6 +32970,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "42473b06ca32f8f1707dbbf9708463615ffbfa40c2f87c4ec92bcbdc8814fbc0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1301004100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -30666,6 +33029,15 @@
      "ver": "1",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "3e40fdd6fc4e87abad72599279167626e903ef89442c17307c91c5f05acc8ad0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -30852,6 +33224,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9b7a4023a6cd528b11865a11486e11ebeae2312ae41e25d362ed06278fc70b15": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "211800000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -30937,6 +33318,7 @@
     }
    },
    "parts": [
+    "system/app",
     "system/priv-app",
     "update"
    ],
@@ -30969,6 +33351,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "64893d8ff9122a1b4fbc7b95cd12436fb8b362199edd85e4950c7d83f1d89a8b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "225003100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -31020,6 +33411,15 @@
      "ver": "400000006",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "742432ba1e669c8928a921df389bbd2f0c9b16387761a81027399eb1881a8c73": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "600100006",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -31151,6 +33551,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f3a6231a66f76447965037200766298ea1bd7325dcb80ff5a5e937c9325af5aa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "12000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31197,6 +33606,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "e9ab1f1db47fafb3ff82459c74db2bbcdd23ff9f3ca5c2a062b879132663193d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "520504102",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -31372,6 +33790,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "14b3e31cd8509ce0e83e255e71b57e129577426e710f7d278016bf36d44891df": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "731610002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31464,9 +33891,16 @@
       "samsung"
      ],
      "n": 1
+    },
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
     }
    },
    "parts": [
+    "system/priv-app",
     "update"
    ],
    "brands": [
@@ -31480,6 +33914,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "660ecf318715336d395993551fb147e02afba9082ed8f5ce6d22a15ce66b6896": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "14",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -31532,6 +33975,43 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
+     "n": 1
+    },
+    "7f5cd7623c0022d61f9ea9ec23ea7c10b53481685bfcf1c0fe54af16ae63a826": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.wcmurlsnetworkstack": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "product/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b210d6432140952baa1080a04ed1bec64e61faf3ceed4b1f14c47a64665bf159": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product/app",
      "n": 1
     }
    },
@@ -31593,6 +34073,34 @@
    },
    "reports": 1
   },
+  "com.samsung.android.wifi.p2paware.resources": {
+   "signers": {
+    "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b841cbf303fb18f9fc3a31a4405f97b28e87647dbd24fbc10ef5130a24eeeb04": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.android.wifi.resources": {
    "signers": {
     "b9a42dd5fc4e054889ae4127a6274cec64e75c41733d42f5991e7019f9ea5caf": {
@@ -31617,6 +34125,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "8bc3c534387bee68feb7b24eb8c95a3d13a3d658bc18b66d20592822eeac8945": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31636,6 +34153,36 @@
      "ver": "1",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "2fbc2629aa7c278984777c27f3ba2170dd922e077cc47fd3c3afca0c6a9724ce": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.android.wifi.softapwpathree.resources": {
+   "signers": {},
+   "parts": [
+    "vendor"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "70ecb6b8878f89a64aa88f489fd82735a258aedef1e1a7b325e4f14f5c09a839": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -31728,6 +34275,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0b521e3bef8d85682062027e9bf29a95bd7855a381afc417f28b1bc4911cf60b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "403904000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31809,6 +34365,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "a53a599abf6d226f9a933e3d2008b6b7296d62b91f9b9779916c959746b74cc5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31861,6 +34426,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "aabac8ce377d36684c990dd51799dd28909f51b1c318b47467c920bfb396af33": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "706300000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -31911,6 +34485,15 @@
      "ver": "110014009",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "d5c09b3a6a8de21e0eef6f792c946480942bdad32852e3c7ebb8f68648e40d76": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1300000023",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -32021,6 +34604,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "f01ee68c5e395bde898e752dd719d8c0c1d148365e676b787c1a0f7d5f8b705e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "701400000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -32077,6 +34669,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "9412059ddba4a0b2c86a74cf2f744e2545cdb2bed4c33724c26131864caf0adf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -32129,6 +34730,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "8131e6d4face199d80ed780192a936936fe6300b873702a63b747ad1d264c7d1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "132000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -32159,6 +34769,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
+     "n": 1
+    },
+    "a30ed38ff4173b10f0ff4f8bd971bead9f50f46c175e558cf7716b4ca9f9a5de": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -32284,6 +34903,15 @@
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "69454dd8d172d27a7334498577440d4fb242b3fb5f770f30d4b0ff864f527678": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -32314,6 +34942,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "vendor",
+     "n": 1
+    },
+    "9e9a312379f5b0c1ca71718402f5cdb9796cef4bd5512da9595b2d90381e889a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
      "n": 1
     }
    },
@@ -32367,6 +35004,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "dcb5431bd4f9f9e1a9339b2af0d52d45cb66c49ff30026f38d2d6f7dcb1b9ecd": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "706100000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -32417,6 +35063,15 @@
      "ver": "7",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "7dc1a58e5dc7c7aa4e9cf5684fb7f6bb0940585c2ec8dd0cb720d514d85de9e3": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "7",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -32540,6 +35195,27 @@
    },
    "reports": 1
   },
+  "com.samsung.phone.overlay.common": {
+   "signers": {},
+   "parts": [
+    "product"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "856be8dd37bbfe96686396ce039c6db70303830bbd37462f7857f48df552bc72": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "product",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
   "com.samsung.rcs": {
    "signers": {
     "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e": {
@@ -32586,6 +35262,15 @@
      "ver": "23011747",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "b10b5d4f013fcae0890bfd2e11f5c03e688c7500197cea09760d5cb2ad7f38fa": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "23011747",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -32640,6 +35325,43 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "33290e514af6b5bfc750c5a54b8aff3cb5d1e5937c63a7b7cee24179cab6b5f8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "304600100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.samsung.sait.sohservice": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "44776f9ca6f0d4cf052b41ba273a875e5076b243257b0809406da5b319ab5faf": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -32690,6 +35412,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "800f04486995ee16d190f8a20227df4a03c39cce9f02c7f3c9d02c3098f5939e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -32770,6 +35501,15 @@
      "ver": "202500000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "466a0c7c986c8433ffa5bb570baed25ce2ff021ec34451f5fb9a6d742c23270d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "704600000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -33060,6 +35800,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "a2e086a1d4b56b1a958ce55eeb59e98a33294763dcfd48e65f1274852ef4a7e2": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33112,6 +35861,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b7b725d8a96741ae36a1ee978d19c0e341691d9ec531daefb14259e72b4a6c14": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33162,6 +35920,15 @@
      "ver": "114400001",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "80eb81d08baba5efa021e4db29c2d93dc65d01377d2ab00494296392bfbd2b56": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "414000001",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -33220,6 +35987,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "c68c8e56beae6c4dce86bca02effd7f0c5ed0cf314e6ad128657e286ba9e9b84": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "220800000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33266,6 +36042,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "ce264ac4c52bddbcfcc366813666f0fc6f135a5eba33cd7fb127e63805b4aaea": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "505300002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -33317,6 +36102,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "682b122f49ff74548e14b198754f5f697a9aa8c2eff5c6c392076dad63792658": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -33371,6 +36165,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "25724442aa344da468892efd11aceed535cb3a4ca5b13a7563631aebdfd17cfb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1200736130",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33421,6 +36224,15 @@
      "ver": "301500000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "81cdf6804f5f7e6f667dabe6184884e886509c5bbd4f6780dd38344d26d6d952": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "302900000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -33475,6 +36287,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "02d8b67032edd1524fe792fa4dfbfaeb438b9cf2a7a574309e66fdccc393780f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1212101000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -33556,6 +36377,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "27b562390cc831ca47e4f4457b0b0d97f74c2fe2a966519b98dca52251538aa3": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33597,6 +36427,15 @@
      "ver": "1200048000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "21cfad803bb2f1c04fa6b49fd06030ab4ca15f4a08777d6393ce5f86c970799a": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1202019000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -33649,6 +36488,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "80058874d0d70d3307637de3ca575b1496c81ebb9c01e540005c716822c74328": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -33709,6 +36557,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "715d10cd6c2c847bc96d72c571208492662e87e4e1e814f9b32d027092dbeae6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310905009",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33759,6 +36616,15 @@
      "ver": "357300100",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "d5b7d6d054b56ff625cfa329134ee6a95437c832db81f9b99d671f7284158377": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1115300000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -33813,6 +36679,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "7d4d36ceb41775e92fef0e5e89b9d92f6a03b58c8f6d83d36d1420a93c8f987c": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310205362",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -33894,6 +36769,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "6f02901142e998f877d1d2f4639141263399c97669b52cbc3b97832b25b05b1b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1300100002",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33946,6 +36830,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "96cf6ed01d7d6b9f44c79a070ac8baf6a13789d4d58f6c2c89fdd7e240a6a287": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -33981,6 +36874,15 @@
      "ver": "702200005",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f16a317e3d0642e0def6efa9c4a33975dbe67c934a45430664a34cefb498fda6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310400000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34087,6 +36989,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "facfd9968f1ae6ab366a1ba6677a71c8483ee2261d5771e689b3ff1fd3d2cfb5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310001034",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -34167,6 +37078,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "691449d757091efee600905cbdcac384b6933612b64d3d0bb641dd573b14bf9e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -34217,6 +37137,15 @@
      "ver": "102400000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f64bab55dbb3a2878bc916af7474bf6cb8ef59037791b39db86df0badebd4248": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "210400000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34299,6 +37228,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "ee1d2b1a190c5e48edfeb8f323aa297bb4f9228d870058fa23370b2fe98db3f9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1205200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -34370,6 +37308,15 @@
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "e74f38b987329e5616f90febcaf849723d6d49a7713d03eaa1f2bb355fd92f11": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "228205000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
      "n": 1
     }
    },
@@ -34458,6 +37405,15 @@
      "ver": "2",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "8474be67ae8dab1f01ee96e4bd42a3aa5237d8e2fc2ff0797294229e95c4fe78": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34566,6 +37522,15 @@
      "ver": "161804100",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "3ad678cd719d490bf84dc83592bebe1e74a8ffb587068ab66775e92d48f6e4d0": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "164203100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34728,6 +37693,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "de9bc8b72ca211a95e2f92ba5b05323bc01b369597e0d2bba170a619eac51345": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "190000019",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -34778,6 +37752,15 @@
      "ver": "5",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "75f72d67e9d30ca5f471f5f90ca3068d8894374cc386bed7630aa846b7c5094f": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "6",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34832,6 +37815,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "0c7ab1a7f01c80cb22064bcd02506f2741afc0e85cb9ae7c89b0765dac939485": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200018000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -34882,6 +37874,15 @@
      "ver": "804200200",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "c9a89e6c7b53f95fa0e04f7344a20f93dd0a288a28ca1cbdbd470d36c042fa26": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200024000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -34936,6 +37937,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
+     "n": 1
+    },
+    "18e30921f79cab3a09564d07b893054662247e2b767717e79adfb142361f0339": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1310400004",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -35125,6 +38135,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "5d9867e81ec0ccac8566636631bd1999a64459996a81857dc280d6d57d9ab42d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "302535020",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35257,6 +38276,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8732aaf1dc9c8dbd35e3a8e4713f37983eda54a32847d39096cf94a4b18cf170": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "210000009",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35307,6 +38335,15 @@
      "ver": "200300000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "0bba7f314cc32a18f227777184ffdce09501991e3f0afedc417db6971db5a534": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "410005000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -35389,6 +38426,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "154c18f7cfafbf9bfe8edb4c615d3b00cf00eed53c0023d72a81fb80be409f5d": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35415,6 +38461,34 @@
      "ver": "214003",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    }
+   },
+   "reports": 1
+  },
+  "com.sec.android.smartfpsadjuster": {
+   "signers": {
+    "34df0e7a9f1cf1892e45c056b4973cd81ccf148a4050d11aea4ac5a65f900a42": {
+     "brands": [
+      "samsung"
+     ],
+     "n": 1
+    }
+   },
+   "parts": [
+    "system/priv-app"
+   ],
+   "brands": [
+    "samsung"
+   ],
+   "apk": {
+    "b52eddd3d0dda7e6dfe04221e817011de7b2ab514a8324c3c32c0f47ad17cfe8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -35467,6 +38541,15 @@
      "ver": "441301000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "8e2211369b57c3b64b44536a60f026795ee7b7dff35b7cbb3f7385c1e5e4e479": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "701101000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -35737,6 +38820,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "4012e28a247e8ca396e039156f6fdb21f95ee8207096468169ec095db1c5b5ef": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "301500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35787,6 +38879,15 @@
      "ver": "1",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "b44b3a306177705346189d437b2bad4a07f603343f80d9410c82a22679ae2ee5": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -35841,6 +38942,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "aa3d84b77c04e54ba808fe2a07c0a598d2adae4e619519e6c3e8216ce3384e80": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35861,7 +38971,8 @@
     }
    },
    "parts": [
-    "system/app"
+    "system/app",
+    "system/priv-app"
    ],
    "brands": [
     "samsung"
@@ -35892,6 +39003,15 @@
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
+     "n": 1
+    },
+    "ea3449e05fce801a75edb82711e62c1146ae8ccd7f2256eda10fb9026dfd8955": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "2",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
      "n": 1
     }
    },
@@ -35982,6 +39102,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "373be543c35d6f1d12bf43ff778bc2c15467d4371ecdcea03094f29f5dd9fedb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "220000100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36032,6 +39161,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "2d30b46c324199d3c6c42d2ba44bafc7e75311b3dd0fac2dcd19486d5369b966": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36086,6 +39224,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "e47915d3e4d65251e179a0e1167a87e952bec17ae933e578152a5dc0dd576e45": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36136,6 +39283,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "9a5dcc5784c949b17fa1c13b84f8e69082acc54d5ac39a71f190f9d481c5141b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -36190,6 +39346,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "72c46d34f32bfbef01124bad9b81397ee1c15472d128f8c7e33ab1016fce9d29": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "31",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36242,6 +39407,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "faae01ddb17a302803767efb9b643c76bde09978f4eb78f6afb05364ebf17c55": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "355500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36283,6 +39457,15 @@
      "ver": "322205094",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "50eeccc3d2bfd479265b4de60ba09bb8d3176cf542364a52b70e793abdab5e01": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "342206222",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36363,6 +39546,15 @@
      "ver": "715000000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "5cbb0db31b1106c841c78d9749396872f0f1cd112468bb633139093404881611": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1202200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -36460,6 +39652,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "67e4629bd265b00bea3d68c98ac698fcb37cf039a8ff082096593197405d9ffb": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "111000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36512,6 +39713,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "7527ffc496be0cfd3996673d7f6139fbb85c0cd91655c15645edef79243259b8": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36538,6 +39748,15 @@
      "ver": "101000000",
      "android": "10",
      "fp": "samsung/m21nsxx/m21:10/QP1A.190711.020/M215FXXU2ATJ5:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "fbcb35034f9a507076a38891df455058bcf7b58865beef5718a9f77d3caac4c9": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200000000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36592,6 +39811,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "6fc1ed4af1015fd28afa8904580c75bee53d219d10ae63e4f2c41e5082c1ac38": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "604900000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36633,6 +39861,15 @@
      "ver": "109100000",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "9e9597f4cccbf2f657c0bc0fb60a35868491b5364cd86ef71e97d53e56e3d502": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "111600000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36687,6 +39924,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "f0783c36afe312d343fb54140bdd73577fdfe1e1a405297530a41e2c0c67b8d1": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36737,6 +39983,15 @@
      "ver": "1",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "9dc0d0751ce51dc15ded47a2d89d6df2be25ca752a36b35820f216b3f3e5d8fd": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36819,6 +40074,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "72286f9226b04cab50b96153c2b3aa9681886f3413ade6d470d980ba3521dafc": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36854,6 +40118,15 @@
      "ver": "634703066",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "f46a117bc81b8ee70c1eee6649e42bd1784a95c95a70d53677facd8a7bebbd0b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "690563100",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -36908,6 +40181,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "869ca05d1893a2f86ef455861e18bff15e3b5c598ee5a17ff5317b41b4cb079b": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "1",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -36952,6 +40234,15 @@
      "ver": "120400000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "a5f43ffa4a46744bd2f3e72c2ff00f97048ba1eea5e7a196c14ef8b8a5f6d6b6": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "200600000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -37110,6 +40401,15 @@
      "ver": "104023000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "ca434fd6c0366f8459bde448b86f18bfe90c36c183645a0d4b2d0fcc9f574f3e": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "104081000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -40175,6 +43475,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "6378da779016e7c6dabc64e5dc5f7364865d2d6fb9cb0350328c57bc83d94f17": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "760200000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -40225,6 +43534,15 @@
      "ver": "335200000",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "13486bbeda435e7d3377b540995625a26a2ee264e223bca25fa5c982e1a16431": {
+     "brand": "samsung",
+     "model": "SM-A135F",
+     "ver": "390500000",
+     "android": "12",
+     "fp": "samsung/a13nnxx/a13:12/SP1A.210812.016/A135FXXU2AVJ3:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
