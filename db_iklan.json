@@ -1,12 +1,17 @@
 {
- "version": "2026-12-18",
- "updated": "2026-12-18",
+ "version": "2026-12-19",
+ "updated": "2026-12-19",
  "entries": {
   "com.document.reader.pdfreader.pdf": {
    "tier": "ringan",
    "reports": 1,
    "first_seen": "2026-12-18 14:50:32",
    "certs": []
+  },
+  "com.intsig.camscanner": {
+   "tier": "kuat",
+   "reports": 1,
+   "first_seen": "2026-12-19 10:23:55"
   },
   "com.pdfreader.pdfviewer.fastpdfreader.pdf": {
    "tier": "kuat",

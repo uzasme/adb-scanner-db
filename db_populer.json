@@ -18,7 +18,8 @@
    "installs": 500000000,
    "installs_str": "500M+",
    "checked": "2026-12-19",
-   "sembunyi": false
+   "sembunyi": true,
+   "ditanya": true
   },
   "com.pdfreader.pdfviewer.fastpdfreader.pdf": {
    "name": "PDF Reader & PDF Viewer",
@@ -36,7 +37,8 @@
    "installs": 100000000,
    "installs_str": "100M+",
    "checked": "2026-12-19",
-   "sembunyi": false
+   "sembunyi": true,
+   "ditanya": true
   }
  }
 }
