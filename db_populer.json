@@ -1,0 +1,42 @@
+{
+ "version": "2026-12-19",
+ "updated": "2026-12-19",
+ "entries": {
+  "com.document.reader.pdfreader.pdf": {
+   "name": "PDF Reader & PDF Viewer",
+   "genre": "PRODUCTIVITY",
+   "rating": 4.71999979019165,
+   "installs": 10000000,
+   "installs_str": "10M+",
+   "checked": "2026-12-19",
+   "sembunyi": false
+  },
+  "com.intsig.camscanner": {
+   "name": "CamScanner- scanner, PDF maker",
+   "genre": "PRODUCTIVITY",
+   "rating": 4.564043998718262,
+   "installs": 500000000,
+   "installs_str": "500M+",
+   "checked": "2026-12-19",
+   "sembunyi": false
+  },
+  "com.pdfreader.pdfviewer.fastpdfreader.pdf": {
+   "name": "PDF Reader & PDF Viewer",
+   "genre": "TOOLS",
+   "rating": 3.6600000858306885,
+   "installs": 10000000,
+   "installs_str": "10M+",
+   "checked": "2026-12-19",
+   "sembunyi": false
+  },
+  "jp.ne.ibis.ibispaintx.app": {
+   "name": "ibis Paint X",
+   "genre": "ART_AND_DESIGN",
+   "rating": 4.450859546661377,
+   "installs": 100000000,
+   "installs_str": "100M+",
+   "checked": "2026-12-19",
+   "sembunyi": false
+  }
+ }
+}
