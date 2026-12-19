@@ -6,7 +6,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16,6 +17,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -34,6 +36,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    },
+    "2fabf65044021202e6da5257ed16755d7b776eedb1f89e459b60c5671dac49f0": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
     }
@@ -74,7 +85,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -83,7 +95,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e9aaaf9f06342216e29fc2c8998e8ceb26bc211e2e34b44d0e0271b314e6a282": {
@@ -290,7 +303,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8ff49180dafa04dfefc0252008d861c8af78eebc0d1852fd3d23ffd08c1dc9d9": {
@@ -311,7 +325,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "48a445375c87fc94b52e13e2ed5aeaecd00e5f3adc49fb980abb289ea42fcb15": {
@@ -351,7 +366,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -360,7 +376,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "60482609136c7f69e548de34bc8a760a7730259520cd345f366b4711cd4fca40": {
@@ -381,7 +398,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c39e90d4eb7b8da5178c43dae332cf0ba7484e846566b1e5f1f365579da96d05": {
@@ -400,7 +418,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -409,7 +428,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "596226ed21dc2b66d22f9fec34dd16277c284ea523f525df22344d4b8109ee01": {
@@ -420,6 +440,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
+    },
+    "3c7b1daf8ab1ee0f6ad9fccd5952c287011bdc6b41592dfcc11b9bb0767d2435": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -428,7 +457,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -437,7 +467,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9d9016d07f5bf1c6f23d548957681e6d84ff4090c90528ed2aa22589888b5643": {
@@ -542,7 +573,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "d05e685317121fef4d54861204397f702326e251750e058b0c6de861409a0fc1": {
@@ -563,7 +595,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "454742f51dee6661e0763046a1d9f42dc08ff0c4fbf828e0b274580f3ebb106d": {
@@ -584,7 +617,8 @@
     "odm"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "46160b29436aecf9c4c2c6db0fc6ff757f6145ee2ff68e1a9cd323ea7b1dbc3c": {
@@ -605,7 +639,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "60a598eec2a1ed3452b01d8a9eb1d0351c87a8641c2604ad664da2f40585b856": {
@@ -626,7 +661,8 @@
     "odm"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e01c6eea4adacaca8ce0750aa755e0b43064492b0dd6cf2c5547624beee7f751": {
@@ -647,7 +683,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "1cc2b34829b8b4179e901f3ee80f23614aa2e91fabb8165d2ef2c38940612da2": {
@@ -668,7 +705,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "2f6c9b7b593ca1513ab04919267f1a3c3c2501939ceef5a6149773080b86dbcd": {
@@ -689,7 +727,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7197aabc750c4896aa69a6c9e4eb38423bb07bce67c43d1e47f2b0e2e02bc0cf": {
@@ -710,7 +749,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "3aece643d462a01d4d1bc0e4207c77611dfcbb945d810e33bb6680b8807055e0": {
@@ -731,7 +771,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "38f00575bdb995ec9f1430b9a8f7607c34c6fef726dfb35f3002191294421166": {
@@ -752,7 +793,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "33a639da10ebae29db9cec1f2a100fc04d9bca90f73bacec196e1a5cb07d5bad": {
@@ -773,7 +815,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "662240968deaf4c951ad79610c866f24eff934917bd7d98aa3e54814ebdb3e9d": {
@@ -925,7 +968,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -934,7 +978,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "22248eafea17f4459a7829e324af5b056f5e74263c1e862d5e4866c6afede841": {
@@ -943,6 +988,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "5adff3ee9a5914d0233875ff22d72be5eb20713e56d3589b3c28d0b75e8da0c0": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1050,7 +1104,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -1059,7 +1114,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "75a1f4a528918f40b3bc288d6057f7d87e95c90182a16cb50d7b3d8d9aa50346": {
@@ -1068,6 +1124,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "bd5c5c30ef8c208e453b003b2f040718974d3efc23f24cfb73b91dc993dba53c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1090,7 +1155,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1113,6 +1179,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1168,6 +1235,15 @@
      "ver": "30",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "841a0dac8aae0fc5a70d336d0dc101e150e1c5725fb7440205939b3ccc33a2e2": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -1302,7 +1378,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1321,6 +1398,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1378,6 +1456,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "860e5d3b3fa2c106550e1ad2376203c0a0cb9208d6f4bdf2b4c2db81878f422d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1398,7 +1485,8 @@
     },
     "9ce631cbfb2d59a596cbe7597f7260f7ffba6cd11ae7a3b7481a254631dcb63c": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1422,6 +1510,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1479,6 +1568,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "1d9663fbcc14e014d370e7022defa8de45b1f55b87537568b3af830736cc13be": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -1499,7 +1597,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1522,6 +1621,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1599,7 +1699,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1617,6 +1718,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1722,7 +1824,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1745,6 +1848,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -1814,6 +1918,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -1834,6 +1939,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "eb84a6a126993431b1db891d1150cfb15448d98c9fee526a2ceb11aa55141f45": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "540010800",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -1842,7 +1956,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -1851,7 +1966,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e9eb78a0428cec703947ac37619f4e706cfcc9a0fb159fa30171a0c3735a7f40": {
@@ -1870,7 +1986,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -1879,7 +1996,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "efed077eaf83a0439b5362bbfa4eb8fcc188d8a3a90778de81ce387544d464c5": {
@@ -1953,7 +2071,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -1978,6 +2097,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2035,6 +2155,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "22a621db73a3c2623f7d4b5a7263f637f92c75140a52faf7148f908251cdb085": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2085,7 +2214,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2094,7 +2224,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9ac9b1eb4a32666ace2391a7aa510777d4587f5db4d36d94c8c9ba619af0c54a": {
@@ -2103,6 +2234,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
+    },
+    "f789d3106300c3d1e04e9b86b8d73d07d1099d9014578696a6a95cff45d78bb6": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product",
      "n": 1
     }
@@ -2125,7 +2265,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -2148,6 +2289,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2203,6 +2345,15 @@
      "ver": "30",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "170e5181b776d453011f3e9b8230c33b13f2a9f3e79e6a2204c734b12b0c6eb8": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -2372,7 +2523,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -2397,6 +2549,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2454,6 +2607,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "cf119383f55d2c68bbe093526d05695d21aa12128c8e5d0152daa21c13a317b4": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2466,6 +2628,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2523,6 +2686,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "2077d0c4b55ca53ea6c3622a7a3bcb765eded1d804d45c1513f50227e1665963": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "815405804",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -2543,7 +2715,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -2560,6 +2733,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2617,6 +2791,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "10180f65ceeebb3cd7cee04a8a178351af1c20195711881650161b05342ce67b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2625,7 +2808,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2634,7 +2818,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "db4fb223c67f7c5df960033d81e817d50622eeaad0025719d0cd1ed8f84a4264": {
@@ -2659,7 +2844,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -2677,6 +2863,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -2706,6 +2893,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_stock/priv-app",
      "n": 1
+    },
+    "4f5713f0bba808d05113ba39d8b8f44b3641bd1061853466d754869febb88ee6": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1024",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2714,7 +2910,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2723,7 +2920,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "60f18bdfbd4032cc8ba41900996e23215192ad7a9760acc7954c79bbf927b1a5": {
@@ -2732,6 +2930,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "6ef2dcdcccdf2dd81c74f6cfae115f2281412f65a5a6875a3be35d9d966a4f3a": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -2744,6 +2951,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -2757,6 +2965,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2815,6 +3024,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -2828,6 +3038,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -2875,7 +3086,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2884,7 +3096,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "f2322c7c8043990d2bf556f5bb7c53afb48817d105159708f7d0b12586211bd0": {
@@ -2893,6 +3106,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    },
+    "6a3428eacbd1a09529ff551f9b4c8b8614d1c6409f36f0aab7d8280ae17e662b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product/app",
      "n": 1
     }
@@ -2931,7 +3153,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2940,7 +3163,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "d84316785ede06aacde59e571a2cbe46233382f4593c7731a045466336040c0f": {
@@ -2951,6 +3175,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "3199c060cce7ddf126accca7fda173d3c74d3611f37fe1261e5f1a931f265b39": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "124",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -2959,7 +3192,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -2968,7 +3202,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e0eba673fcca8a332cbeaf1ab92eebedb2fa87522c849307d05a5921ade6ca57": {
@@ -2977,6 +3212,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "60fc083fce1cd86eea9c4ce54089d743af6809e8248a8d941014087dff5635a8": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -3049,7 +3293,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -3059,6 +3304,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -3095,6 +3341,15 @@
      "ver": "28",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "143aa78cb33b6659d6e3c6a7d9501261b1587a6421e312ff3c3079f4596b8ecf": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -3163,7 +3418,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3186,6 +3442,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -3234,6 +3491,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "962a0699307f3f5d0f494e66105c24f58897dd79cdef3c60654945bb0375b1fe": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3254,7 +3520,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3270,6 +3537,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -3316,6 +3584,15 @@
      "ver": "1",
      "android": "9",
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
+     "part": "system/app",
+     "n": 1
+    },
+    "230819788def93751075814ce648d24490cdbe78679fec9d7dbc449f1dbc81d7": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "12",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
     }
@@ -3377,7 +3654,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3394,6 +3672,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -3423,6 +3702,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "77167e438b65c40e3e2cea23a3afc820148589e93f60eddef736a1f6fdcec979": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3443,7 +3731,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3466,6 +3755,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -3523,6 +3813,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "da6d6cd21ef2d2252df906e88f992d312b0bba23c6a8d2177a22b822d4a9ed1d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3559,7 +3858,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -3568,7 +3868,8 @@
     "system_ext/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8f2efdc34ce6a506947e1cae725f36f31225bf0179c41917e9087df8ded2e8af": {
@@ -3577,6 +3878,15 @@
      "ver": "3",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
+     "n": 1
+    },
+    "9424c07a0823dd851d1f8479a1c6e189293ffeaa526b0683dc3a7ede850972ae": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "3",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/app",
      "n": 1
     }
@@ -3738,7 +4048,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3762,6 +4073,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -3819,6 +4131,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "a95b9e426ab8bebfd7f6e47c5984fd1807d823b2ece54c758379b1a54d400c18": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3827,7 +4148,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -3836,7 +4158,8 @@
     "product/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "65ee529a9f065f86ace40ab488fe7f475ea7d5e36f70fdd028f4c799aae7b7d7": {
@@ -3845,6 +4168,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    },
+    "dc6c14d2bddec28078d2e3edddced4813b2560f2ee073b60e1b5ab66ab147067": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
      "n": 1
     }
@@ -3861,7 +4193,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3880,6 +4213,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -3909,6 +4243,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_stock/priv-app",
      "n": 1
+    },
+    "a81f90b56b7b0bb77274f28441bee066fd9bb9b171da3520f3278461404f5026": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "100",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -3929,7 +4272,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -3952,6 +4296,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4009,6 +4354,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "8792001fbcbbedf3cd076c5369efd853511b5a2c30433916d4069d0331c02a7b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4017,7 +4371,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4026,7 +4381,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "b200453ff016e6d060e41f1f93eac8318aee8d7b1658f731403bc6593a8f8869": {
@@ -4037,6 +4393,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "5f836b98194d611b468e728217fd94f02afeec9e83117f84500360d8fa5c66f5": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "0",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4045,7 +4410,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4063,6 +4429,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4111,6 +4478,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "a8f465e5c360a5152153d215722984f1a89a0f00d9f520995f36a98cdc0e7314": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4119,7 +4495,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4137,6 +4514,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4185,6 +4563,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "0088b119118fea28c1b496a3e3fd38eff1d34ca5940c724150e1b37daf92c630": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4193,7 +4580,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4206,6 +4594,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4253,7 +4642,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4271,6 +4661,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4319,6 +4710,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "vendor",
      "n": 1
+    },
+    "875a2b9a98d10a40e8679d5d57352f837dbfba4d9be4e5c581b7235cc125687c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product",
+     "n": 1
     }
    },
    "reports": 1
@@ -4327,7 +4727,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4340,6 +4741,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4387,7 +4789,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4400,6 +4803,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4612,7 +5016,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4625,6 +5030,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4681,7 +5087,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -4690,7 +5097,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "5430a7ecf3e44cb5731c41096ca36821c431814ccf4eb63ae2488861cfadf2d6": {
@@ -4742,7 +5150,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4767,6 +5176,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4824,6 +5234,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "359e84c24a89b5ccef07b96abdec06f6fc31e7dabaca124ff9c5eea82f105651": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -4844,7 +5263,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4867,6 +5287,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -4935,7 +5356,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -4958,6 +5380,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5015,6 +5438,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "272b0585b24e211741a41e9edf830c753b37ef1962a85388b80030de3661efd9": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5035,7 +5467,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5058,6 +5491,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5115,6 +5549,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "334f3bfde9022052b51ddc85098e4af1e0551febc24aa65d953e75e582e000ba": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5123,7 +5566,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -5132,7 +5576,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "a2d5b74db5a069f261983069c27259668555d9e0e5dc2330b18c5afe70bee4c2": {
@@ -5157,7 +5602,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5175,6 +5621,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -5204,6 +5651,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "c96ec9dc0aa6586c02c7834f038a888a7470a780f5914082544d7a8f425785f1": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "150000008",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5224,7 +5680,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5248,6 +5705,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5305,6 +5763,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "3bdbb6bf93ef8e26d1f4d44859feaf70944c34b2721f616295369c25a0aba32f": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5325,7 +5792,8 @@
     },
     "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5348,6 +5816,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5405,6 +5874,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "ed9bbc1162d168e16b4e34fa2af3ac455802f144932d3831588246c84c17281d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -5413,7 +5891,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -5422,7 +5901,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9344cf3bdbededeee84029dde668e858b2cff28fd493b4ad5fdd7cb6affd178f": {
@@ -5431,6 +5911,15 @@
      "ver": "10400",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "cd2a3bea4cb37624b2c88865c3f74368806636f7f67fb3c19a4ba71d88337822": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "10400",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -5494,6 +5983,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -5598,6 +6088,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -5630,6 +6121,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -5670,7 +6162,8 @@
     },
     "0b43d7feff67692ef8f6557232985c8ef75d0117c86b5bc02f4c2f8e52886c6b": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5695,6 +6188,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5751,6 +6245,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "0799904bc27435be2c6ae64a399ca71c44dca83ab6712db5bd32bcabff32a9ad": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
      "n": 1
     }
    },
@@ -5828,7 +6331,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -5851,6 +6355,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -5907,7 +6412,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -5916,7 +6422,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "23cb048ce8c124c9bff868a89f57534c5f1e586afe7b11341054e858207d48cc": {
@@ -5935,7 +6442,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -5944,7 +6452,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cc9d8615a3e76d94ba332f8d2a0155754bd61d7da94bfc07e4c154402a8539e4": {
@@ -5963,7 +6472,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -5972,7 +6482,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "0065625b44223a4b7cc68cef01482036144b983813d36aa691ba01b8cc92be14": {
@@ -5991,7 +6502,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -6000,7 +6512,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "890fca2c044d2e960f201b40753259cf57870de395c4826ca9ba25e2f7d72d28": {
@@ -6019,7 +6532,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -6028,7 +6542,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "4f7e815bdf9db3750d9dc217293e7d2eab2f4b629c852ecb4329ea308bae948c": {
@@ -6059,7 +6574,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6082,6 +6598,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6159,7 +6676,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6183,6 +6701,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6240,6 +6759,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "e568ad863aab462724b6e8444077b4b18115c4377c531c127ff8ab169fc1b8bd": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6248,7 +6776,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -6257,7 +6786,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c886b8ba49caec3fdfd2682f6dc3487b98b16669f6ad6df0945c645a2accf525": {
@@ -6309,7 +6839,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6327,6 +6858,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6384,6 +6916,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "712fc044ba3f1db70908a4137410ec6742842c02c1981a74572e8580578d6afe": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6404,7 +6945,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6428,6 +6970,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6485,6 +7028,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "880f1442f5bd9da3263a7c36efff8e3702f651e6d3a0ad8ee63d2499b00ea46b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6505,7 +7057,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6522,6 +7075,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6579,6 +7133,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "e9b7ce157e5015b55f135ff4ee12c9652d28f591fb7b2989f59fb18bfcb11fab": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6587,7 +7150,8 @@
    "signers": {
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -6596,7 +7160,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "75dd594560826da391080879cf864be47fd95bfd172ad438fea903081daaf14b": {
@@ -6621,7 +7186,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6639,6 +7205,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -6668,6 +7235,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "e541a0516612de4ee391a0893ddc52d8ace927b536f4b01dc583f3d6ce20af9d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6688,7 +7264,8 @@
     },
     "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6712,6 +7289,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6769,6 +7347,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "004c7fb3d201556313c6bc1a5a79bbb34373aaea1e72e34dd3cf3647492e27a3": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6789,7 +7376,8 @@
     },
     "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6805,6 +7393,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6853,6 +7442,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "0484f8bb0b22dd18c96c277aa269cb4ed0174cee836eb620f9a930df451b8fc3": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -6873,7 +7471,8 @@
     },
     "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -6896,6 +7495,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -6951,6 +7551,15 @@
      "ver": "1024",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "377764bfc8d77a39c623d259120987760e32161e3b3babe9703ba35bbec34d59": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1024",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -7017,7 +7626,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7036,6 +7646,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7113,7 +7724,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7137,6 +7749,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7194,6 +7807,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "11f5734447450bec8ef16bd94d73134fb84374865e17251dd2995efbb2093f7b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7202,7 +7824,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -7211,7 +7834,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "07eb1957a16c9bf227a6003b8219a5a20684b0fdd1eb1d2ae7759ba9f5f837c8": {
@@ -7232,7 +7856,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "f66a0d1ebe2469d446c82a5e50be32993ac568a98999a0515b06cbc19e70e591": {
@@ -7263,7 +7888,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7287,6 +7913,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7344,6 +7971,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "736188fb42ef43902933d9252c507bab0f38614e84ff714a81376900f11491d1": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7364,7 +8000,8 @@
     },
     "e4431422e25ae61fa3655e9f908a9b40da2acd67fab99b737027c21fd22b7d40": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7388,6 +8025,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7445,6 +8083,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "e3dd345ed404e76b2e568804a565386b464547357c0c0b368b853bbed3fda28c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7453,7 +8100,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -7462,7 +8110,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8b3cf8955e8e38fcb71282474fa687b2e2e9d1aa2d9793280f7bc27b12e1fd1d": {
@@ -7471,6 +8120,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "99a6a9226cc0da2423692593b165fb15f58d192ac54702a22c2fd3d4e565e753": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
     }
@@ -7493,7 +8151,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7516,6 +8175,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7581,7 +8241,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -7590,7 +8251,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9d44eb0213f4804b3ad9832c523d37e53dbea2f291ea7c3f7deff15bdae8140c": {
@@ -7601,6 +8263,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "d6258ad951f8ea7cf40367fd256271812ebc4d431e13369ff1d6bea8c0963e18": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -7609,7 +8280,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -7618,7 +8290,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "632908bf8be6fc1fa2c39c1c6f4999dcacf35ee1cffe8ff0d6ab766e3feda429": {
@@ -7734,7 +8407,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7758,6 +8432,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7815,6 +8490,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "ff8acae370073aedb4ffc5a33659f4fcd767dcaa6757a5e7239d686e17df7b4f": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7850,7 +8534,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7869,6 +8554,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -7926,6 +8612,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "f71b91d28cc93cc15669780f8c10c745991030f075c4f72a120db4a69fd85efd": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -7940,7 +8635,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -7965,6 +8661,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -8012,6 +8709,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "58dc7f50aecee73aa3eaf34e1660c64a9021609c2b4f539c5b9365c0357de2ce": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8020,7 +8726,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -8029,7 +8736,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "f50b90971cf141b36d9473234695ab15a681ed8101f722fff31a844db3b3349e": {
@@ -8060,7 +8768,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8083,6 +8792,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8160,7 +8870,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8183,6 +8894,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8240,6 +8952,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "db0e2b2bd03247680ee183bf008fefcc165ad32926c3ee3207eb866ec1c343da": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8260,7 +8981,8 @@
     },
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8283,6 +9005,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8340,6 +9063,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b11d7093396c4ea08ffa9c48ef9dfed47a5607ca4874d3932ff4ca1f72f37ecf": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8382,7 +9114,8 @@
     },
     "5e1299153a37cd822e51fc39e7dc8571ad844199a4b5a481ddbcc1a74c05e657": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -8392,6 +9125,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -8410,6 +9144,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "13a63b0b4719f082e331bed00d3667ff6e87f254741fa718de0323ac9e689940": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -8510,7 +9253,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8536,6 +9280,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8592,6 +9337,15 @@
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "845f8580532326ea2cbb8fa48d43cebfd700163ea24559f4f1b7f32ad5fd6e0c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
      "n": 1
     }
    },
@@ -8665,7 +9419,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8684,6 +9439,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8741,6 +9497,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "de4d3dfe4f6462644305b97033b60b0ac1f861db68c3fe1c0f2f2e0d03b677d1": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8755,7 +9520,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -8774,6 +9540,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -8831,6 +9598,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "03808455bee65638d08dafed7e3a5c3bc9c05a36b2fbdddc298d4f91740cc29a": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -8839,7 +9615,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -8848,7 +9625,8 @@
     "system_ext/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "ad9ecfb3d0e5d0f546bdf399aa5c45a270224e7654abbc512569f5e6c22503e9": {
@@ -8857,6 +9635,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
+     "n": 1
+    },
+    "0ef17d3f38fdd06e6a5fb383f1b73cee3a1149d4ec4c77322fdda0d8d0c2486c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/app",
      "n": 1
     }
@@ -9455,7 +10242,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -9468,6 +10256,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -10603,7 +11392,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -10626,6 +11416,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -10673,6 +11464,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b6f41ab9b8b5dc631387b903f12b2a0f3d8a1fd6bdfdcfa0cdc6482d8caf3750": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "2",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -10683,7 +11483,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "70c73e71724a3e07529c128fb333bb1fc635499c639a6f40eaa1470a0dde7486": {
@@ -10704,7 +11505,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "68920a4863c97fb17c82c5565e881cd1976989b443747cf820c33d5606b9e929": {
@@ -10723,7 +11525,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -10732,7 +11535,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "2aa4263e9f78ee61188515b4b5af91a8b1fd9291314035672f122fe28a72a8d2": {
@@ -10751,7 +11555,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -10760,7 +11565,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "fbe751045c3877991b448f622db5ff717ed4ab49ba74c81cb2447c0d9340efc6": {
@@ -10787,7 +11593,8 @@
     },
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -10798,6 +11605,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -10846,6 +11654,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "edc459e783b582a9a01fc26f42449665b9fc0629c3cc73e37bbb91fa9c89182e": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "85511140",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -10882,7 +11699,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -10891,7 +11709,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7b104b19fb92810188c1e833f2768cf5e7220689343cdc159451b8acde8f1c99": {
@@ -10950,7 +11769,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -10974,6 +11794,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -11031,6 +11852,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "system",
      "n": 1
+    },
+    "d94d9e621e8b9453ee223efb7b2a934d9210e96b2eca58418bb40019700a35fb": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -11039,7 +11869,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -11048,7 +11879,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "a1ee723a0e048170e37a7d1c00257c9a3c0f2f8243bfb3ef1f42b889d26ff89e": {
@@ -11057,6 +11889,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "f9fe53173604fe54b56660fdd5ed94c2ded1d47f9ccd31e0176fe6b2425f65b3": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
     }
@@ -11148,7 +11989,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -11171,6 +12013,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -11248,7 +12091,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -11273,6 +12117,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -11479,7 +12324,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8bc4e3980dd05fb405a705a3ed13187a7e2f89040b4a2174b604bbd82397c172": {
@@ -11488,6 +12334,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "2785b66c124b14e735a9794a23beef0d5ea048f0f3bdf6ad101bd8ef6778a990": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -11500,7 +12355,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "61e6643ea1d753f56ea12db9c6d56144b88a7194e53101378070080979498576": {
@@ -11509,6 +12365,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "vendor",
+     "n": 1
+    },
+    "43fe7f4e307593ad4a675baeb2ab3efdc2775d7694356fd252744ad021853959": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "vendor",
      "n": 1
     }
@@ -11521,7 +12386,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "6262b001b3daf29f0a92741e6f8a45e36d62b081a545111b462467db39c74c9a": {
@@ -11869,7 +12735,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -11878,7 +12745,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "61490efd110308a9215cc2fccf72b1dfb11c36ddfff574bf4c107ce12300a0ff": {
@@ -13880,6 +14748,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -13892,6 +14761,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -13920,6 +14790,15 @@
      "ver": "1115698542",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "bf326ab8cb1163b6ee269308ebea82b90d6322e32181cb7d7043f50e6654cf93": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1126650153",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -13971,6 +14850,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -13983,6 +14863,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -14023,6 +14904,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -14035,6 +14917,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -14241,16 +15124,19 @@
    "signers": {
     "b8bf840ebb6207a3da4735334436393c6b0de22a72dc18476efa0814284bf06f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
    },
    "parts": [
-    "system/priv-app"
+    "system/priv-app",
+    "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "3502405f22aa07312007b947ec501cb24e034cb712722f4be072d36c2861b5ac": {
@@ -14261,6 +15147,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "c159d6cbd5612de99db77ab5e34082c5eda17de07991a7d37adcdd2dd1c8d150": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "20251016",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -14269,7 +15164,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14278,7 +15174,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "16730a9e01f29192f04a50665de917c9e155476fcb93af95c74e6b83020a84e7": {
@@ -14299,7 +15196,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "73b2866a75b95e8da356d19a16834c5938c0bba3695ff14c78a2b6be72f1f344": {
@@ -14318,7 +15216,8 @@
    "signers": {
     "a08a4f9cd154f5f00d6505a6ea166384c71e91f4c9d468b982fc1fae2b892e31": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14327,7 +15226,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "824acfe8f4ac73b414505548e03c18e32f75664e6cd759b04a69eeb6e4b5bdcb": {
@@ -14374,13 +15274,15 @@
    "signers": {
     "1d4f2ef662f8d086abe035e9f5c3ad34700baa831f3e7e32edab303effb8f156": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14389,7 +15291,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "b1e72769412f3b1b87faf6dcd609e1a4f125ec034a990f8ec17b5389daaec099": {
@@ -14398,6 +15301,15 @@
      "ver": "214733669",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "b68a7de291cd868e2a7ece0a930b242352b0462a8936c399710a8e7a565c897a": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "214779431",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -14410,6 +15322,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -14419,6 +15332,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -14431,6 +15345,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -14479,6 +15394,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "2c793c75d34232790075cd5c14597d43da3f1948b596bd06fb65d6eb96014513": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1068929364",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -14487,13 +15411,15 @@
    "signers": {
     "3284b53cbc699d6adf924945cc5a26dc5a0066b1d6767ffcd7bca44d0ea9fab8": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
     "cc75526d6c0f80ac3b3a84eb44838440dbbe6b124443a7c7d7bd19182ac022c9": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14502,7 +15428,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e5fbd6cb196825c8e689123c2df99cb1a7930c2cceacfffa21b6f684ca2a29c8": {
@@ -14513,6 +15440,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "94a3d48be5bd22481879416ff7e9885912cffc381a698e2bc7f134d995cf30b0": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "330909400",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -14521,7 +15457,8 @@
    "signers": {
     "b62cf0900cf90badcac00c3c9f7a4fb822c805ec9ca2fc31a6b338af5eef5a88": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14530,7 +15467,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "bab9206bbd925ae5b25b123a6f0f13c300e118d6bb50aafd123561c2ac1e7d7a": {
@@ -14539,6 +15477,15 @@
      "ver": "26154612",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "8eb245b845428c99229ba5be9b0ac3d7c9f8003daffcabc988a5e76c0cb6bb9c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "27940308",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -14551,6 +15498,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -14559,6 +15507,7 @@
     "e4c43ce273303895c4ebd281cc8f64af74c088b7de703cd327afd984f49d9478": {
      "brands": [
       "poco",
+      "redmi",
       "samsung"
      ],
      "n": 1
@@ -14573,6 +15522,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -14621,6 +15571,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap/priv-app",
      "n": 1
+    },
+    "8675b62956b1f2d419d1f8e106a13c917ca5efe679d9342ed9d8f8a1187111ec": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1194228",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -14629,7 +15588,8 @@
    "signers": {
     "a0332928e61e86f1e683c29dc6e55f5181127b9f5ed8a7c4e84f9b8718f006e3": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14638,7 +15598,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e0756851fab8f31ccec0b954844da373d6b3cc4952a03a617fbef36108b65b60": {
@@ -14659,7 +15620,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "aa8f7886a7c6ab2d9008ef5589d7a86e2d77acf36d52dc21f821cab6bf2c1ee2": {
@@ -14668,6 +15630,15 @@
      "ver": "11886818",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "0edeb214c487c15e161012ebc0f11fa4192481c4052c7ddd746c941c4fa0d37a": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "11921774",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -14706,7 +15677,8 @@
    "signers": {
     "e357f022ab8edb771e374e586808e268c914eb34dc6c7a068c0e0a05c8128953": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14715,7 +15687,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "d111b63d697007c36df3bab7d2c14dfc6bae6ebe110c0a557b16727e5f7d09ea": {
@@ -14741,13 +15714,15 @@
     "7caab6e6ba700e0ddcf75cca52b8c3b19a3c7d23308f7eb177a64eb2476197bd": {
      "brands": [
       "poco",
+      "redmi",
       "samsung"
      ],
      "n": 1
     },
     "169c54643151c150ebae8f5e7f33b20a384182751861df4f2fe8b7f40a1ef44a": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14757,6 +15732,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung"
    ],
    "apk": {
@@ -14784,6 +15760,15 @@
      "ver": "3033823",
      "android": "11",
      "fp": "samsung/a50sxx/a50s:11/RP1A.200720.012/A507FNXXS7DWD1:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "8284ec96d7ffb09d745b8a77830b3005e05a755cdeb7097c73b161951a2d68dc": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "7891891",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -14840,6 +15825,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "vivo"
      ],
      "n": 1
@@ -14848,6 +15834,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "vivo"
      ],
      "n": 1
@@ -14859,6 +15846,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -14924,13 +15912,15 @@
    "signers": {
     "6a2f65ec694a6a632acdcb5080912a565f903d4b8d83f0eb8e44fbdf2660d8e1": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
     "a2a1ad7ba7f41dfca4514e2afeb90691719af6d0fdbed4b09bbf0ed897701ceb": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14939,7 +15929,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "064f2d78168f43b2b6bb351d77561fded0229ee6d7c065ee59754888b7e6c31a": {
@@ -14950,6 +15941,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "4def19cfd3763931f082178537c740d68808a3b9e27b80680d4a22be76e9c9c5": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "95051240",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -14958,7 +15958,8 @@
    "signers": {
     "4df8a79dcf61b91dd576f977439891e0acc704a9c9f334b2e46a1f75ad203247": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -14967,7 +15968,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "07bd98dc188908988ea57061ed5a7c376cc4d652ced7f52919a2c10bc5d75ae3": {
@@ -14976,6 +15978,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "47585a8fb24592109426bf11bdce334fc42fc004970b2618fab0d5695b571506": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -15023,7 +16034,8 @@
    "signers": {
     "071f09456bf1a8e8ad2e808ffe6a0ebc13582a7e6f9aba13e47280ad9a85d833": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15032,7 +16044,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "10059251762a59d458e193236ae81771e70169fa17aca670d1c8c3afbf7721d3": {
@@ -15041,6 +16054,15 @@
      "ver": "123431",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "efa4dd44c28ae79d2d24af8ef4b9bc1134978eff2af2b9904d423c2a41648c19": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "123431",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -15158,7 +16180,8 @@
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15168,7 +16191,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "5af1de6f1e2218028606e6f5cb56a2acbb4a8d3e89d42a09c1c9d8a6797e6bd2": {
@@ -15186,6 +16210,15 @@
      "ver": "300000000",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "66f61a76c64f0a970e56f4ea8520fdf6181945dbd16d42ee5ebb0d7f84ef82ca": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "300000000",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -15218,7 +16251,8 @@
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15228,7 +16262,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "1b409439e0a9a8c1e734c594072af24b732ef52863429e96c361bfea9eae8680": {
@@ -15248,6 +16283,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "26510d8c219368a7f5da691d7ef133e6f71e9813dc0a4ea74e1e32b4037b0743": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "300000000",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -15258,6 +16302,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -15273,6 +16318,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15321,7 +16367,8 @@
     "cd5e68fde6b74b0b9749b22dd74a623334d0de9339bade5fa0fa239bbab7be56": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15331,7 +16378,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "ed27635445a16ff7ca32633aaf9aaced1790de68e9b4527cbdcc47ab6f3b69ac": {
@@ -15351,6 +16399,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "a93bbede5d37cb429d000e57fe6e24f5bd841aef1f90c79cf4c319b0f66d5144": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -15359,7 +16416,8 @@
    "signers": {
     "d6e317de316fb6f005d7befc70077097d0e175f2a95135ee13c371cfd0f50b71": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15368,7 +16426,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "88a15c60182991b35ac9b3eab0b266143419032963b9db70a7bec7fa2f5b985d": {
@@ -15449,6 +16508,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -15468,6 +16528,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15525,6 +16586,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "c2f222be80d464af1925521ee511b9356efe1fdbd66d8b3456dc585ab3b6e07d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "350912020",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -15535,6 +16605,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -15547,6 +16618,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15594,7 +16666,8 @@
    "signers": {
     "a17e89405d633a676008d9b1bd10ccdc0f6ef8520f1581be7fbe1e07162955c8": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15603,7 +16676,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c6ccfd0fc963d7cac7cf97c308c801edb9df4d4d141a0f786bc484dac09ea3cd": {
@@ -15612,6 +16686,15 @@
      "ver": "372899999",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "66725fd0e7461203f18ce9681c905f137e2b90d46529f599b8746a0841ce0bf0": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "371899999",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -15624,6 +16707,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -15640,6 +16724,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15713,6 +16798,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15761,6 +16847,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "f5093ca159683d2805f0d7b489a976c6a2df2257caa5f387bdc2f8d911f20a3e": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "66239184",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15773,6 +16868,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15830,6 +16926,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "1e3180a3df61661a9b0c8637e63320d59ad19c48dce479840810735b31483ef0": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "264633067",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -15840,6 +16945,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -15855,6 +16961,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -15921,7 +17028,8 @@
    "signers": {
     "84ce21fa4f621e838cbc8c4d2cd6010fec19afdcb4978926a3f1fd37a3ae1676": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15930,7 +17038,8 @@
     "product/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e0839e9d6d92ad034a4ac26c64fbf72a005fa91588c6a03cfbafcc6c1f9af144": {
@@ -15949,7 +17058,8 @@
    "signers": {
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15958,7 +17068,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "912876239d69d3e4b2265aa7da12b0e098bd911f9c05fdc526424d1890cca0de": {
@@ -15969,6 +17080,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "3763bccceb1d8821a895e0b2fef4de52d5e646fd852ddd7bc0ed7a3a284c39c7": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "351010020",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -15977,7 +17097,8 @@
    "signers": {
     "e9c8360aaf7408f3f1436e10830bf254dfd0270ff1e2debac3a60f769e21a229": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -15986,7 +17107,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7ce8132d063b4f4d0ff96af34be2a6c9e6591a28aa3fe774040a726535325cac": {
@@ -15997,6 +17119,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "6dea2bcb9c9e3651d0a8a0301d5409a81fb877a648ff68baa0b214abeb7573a9": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "372519010",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -16005,7 +17136,8 @@
    "signers": {
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16014,7 +17146,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9763f77fdf585a00f822018a99a65bd901428af45b97c1b52cf2016448c8c604": {
@@ -16023,6 +17156,15 @@
      "ver": "351510020",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "155051654d6d6e5934ac27298ab532c861ec01a9686a26e9e69216bfd352d1c8": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "351010000",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -16035,7 +17177,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "bde63997a45186d7fd3a1f02d0bfec912fb3a0aca4a264f520d701e161410ae6": {
@@ -16121,6 +17264,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -16137,6 +17281,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -16184,7 +17329,8 @@
    "signers": {
     "87de6991b9c4bc7937bb9938477b3e54ab32d00e7da1cefabac19273a09befaa": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16193,7 +17339,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "261c5a914aaadccb02b6720a93f50aa6f067cee3a800d6753438e942c02fd403": {
@@ -16204,6 +17351,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "944b06be39dd129149ea4e958f52f4ac223c1a18f8c80b44d379e04d011f50e8": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -16212,7 +17368,8 @@
    "signers": {
     "50e7bbad88ac5ab91783612fd681536300f26fa5a5bc209ea0ad81518bec9a65": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16221,7 +17378,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "a881f25709413a2e80b427f62bd761b4dd8d9128f02acc052777b6740375b9ad": {
@@ -16232,6 +17390,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "e2142998b862c6590a80ac025b17845742fc1f736a9c6ce574aa65002eeab6bc": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -16240,7 +17407,8 @@
    "signers": {
     "ee7cdddad1e412c4aeb614a2dc74ecce03215c4e48770ef208e7145c78252e4b": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16249,7 +17417,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "5bc6b2167750840d3a9185e7abd5bfb51c79bb1c46492173c9ba93f28c2472a4": {
@@ -16260,6 +17429,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "25a8b056ffab331c3463d2ca635c074ac8927bcc42ddd3197d5859c9618b609b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -16268,13 +17446,15 @@
    "signers": {
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16284,7 +17464,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "fbab2ff2b946ebaae2a4ef3270c418dc9c0d311549495c4295cc6f3e1bffe219": {
@@ -16302,6 +17483,15 @@
      "ver": "176125094",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "79b375021b4eed9daa6a2206e3b643cb31bd3ca6d25330720a87de056444666d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "176125098",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -16348,6 +17538,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "vivo"
      ],
      "n": 1
@@ -16359,6 +17550,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -16386,6 +17578,15 @@
      "ver": "60254042",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "207d4590dc44bebdf030ad196b81f4e6da04398b35b639fafd5a37eff9bc18e1": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "60254042",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -16612,7 +17813,8 @@
     "5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16622,7 +17824,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "84b193771d82f769f4e0d0b8e4e6bcf2a3c11076ec2eae71e939e149f6793ed0": {
@@ -16640,6 +17843,15 @@
      "ver": "36",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "77453ff915a60becbc4a58fa8bb2ea9f5a94101d73c8f604b3e0cbd5c20a0197": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -16671,7 +17883,8 @@
    "signers": {
     "8c84d2c0c59683fb0b9bda31a1590ea14f8e915fbb3331048d2d6968a8f6f182": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16680,7 +17893,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c46c38880818c0ea524e068532259f9127b61d7954f392b315deec9fdbad45b8": {
@@ -16689,6 +17903,15 @@
      "ver": "372899999",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "0364f3907ee35eca2536d07dcfa3df54dc73afacf9354fa900b89b5d262cc164": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "371899999",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -16701,6 +17924,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -16716,6 +17940,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -16763,7 +17988,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16772,7 +17998,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cd52e536848bff496a9700476a85ea5884d7ac6e82e5747ad5bd654e8e895e77": {
@@ -16833,7 +18060,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16847,6 +18075,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -16915,7 +18144,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16924,7 +18154,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "72805407e37416ae097a7e5b1d1821e24bb9da8caae7674b98b8b67fdb045be8": {
@@ -16943,7 +18174,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16952,7 +18184,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "2814f22c1b50bd23a5b8e476208bbdbda502286fb3f91f5dd689f5fdae5f27ec": {
@@ -16971,7 +18204,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -16980,7 +18214,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "fc18c737f3510a20d7c0b4070fea96b610c909b2cd099312e6936615549a038c": {
@@ -17042,7 +18277,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17051,7 +18287,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "647af64b04f40f164ee4ddcf469e020e665c52c1c5f5c288e0db5a07d703055b": {
@@ -17091,7 +18328,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17100,7 +18338,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e4717ce849f2dd4c37923c293aa810b0bc4e30f1cd49cc54acf821b6f781bafd": {
@@ -17140,7 +18379,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17149,7 +18389,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cebdbd9d2db6c75d663f83c4aa853d0051f5caf056e49b53f454e46e97062f27": {
@@ -17210,7 +18451,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17223,6 +18465,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17279,7 +18522,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17291,6 +18535,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17338,7 +18583,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17347,7 +18593,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "743ec871983eef5b7d3ccf2b050fa4913b0bf8189eb86536da55c186a317d560": {
@@ -17366,7 +18613,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17378,6 +18626,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -17415,7 +18664,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17428,6 +18678,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17484,7 +18735,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17497,6 +18749,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17555,6 +18808,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -17567,6 +18821,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17615,6 +18870,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "system/priv-app",
      "n": 1
+    },
+    "cf6b3c1b639ef064a5346652f246a3f4a4d825823348b2934ca9b06a8f12e14b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -17625,6 +18889,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -17637,6 +18902,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17677,6 +18943,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -17690,6 +18957,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17738,6 +19006,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "ab4236eadd37fe8458cca9d3cbb8d14e6e2272eb547acf2db85161e616b9c425": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "372527090",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -17768,7 +19045,8 @@
     "d3b3210bf9da7993e19d9c2ba6ce2ce7ae8a5b0a4cf7441d9370572ae7257f46": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17778,7 +19056,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c823c5317ac5795e2b5fdc8f56defe795de02ef0638a4174da7656dad434da10": {
@@ -17798,6 +19077,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "6355124edac696beb27d691554780ba6e7b56298a5f277a63725933de729765e": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -17808,6 +19096,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -17821,6 +19110,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -17928,7 +19218,8 @@
     "d3b3210bf9da7993e19d9c2ba6ce2ce7ae8a5b0a4cf7441d9370572ae7257f46": {
      "brands": [
       "oppo",
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -17938,7 +19229,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "551860652561eed76374521e32b52e4d502559dd0d2fb75372fddf2f26cc309c": {
@@ -17958,6 +19250,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "3073c5cb0e043a14af989614ef549bac8f852d00b4358199615c9b07be7e7697": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -17966,7 +19267,8 @@
    "signers": {
     "5cfc7e009ab3fb580bf7ad797fa298a72c470196d406a0a0d4d53751c635fa48": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -17982,7 +19284,8 @@
    ],
    "brands": [
     "oppo",
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cc4fd886324e3e322daffba24ecad5e40991a6601946684f79c51e0904887724": {
@@ -18002,6 +19305,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "45bc2ece69ce84b41cc6ff30c4fb2253b9fc7af95d8b9ad7ba8c67b36202fe22": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "339999900",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -18010,7 +19322,8 @@
    "signers": {
     "58738f5aa5e1bd3f72439d415ff25b449e23af053d33ed3ebcd40c3e9f47a7ce": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18019,7 +19332,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "0708afc8e63221670db87a221f5093fa38f36f644a6b5ab4f8ac20fba82267d0": {
@@ -18030,6 +19344,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "e0a192ee89202edc717df96d67717757955def3aec7c872009c35946f1714036": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -18038,7 +19361,8 @@
    "signers": {
     "d36b4575c1aac533d97c3983e9c94a313625e7ccc4094662caefdf930f75f5ff": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18047,7 +19371,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "50480ee1abe09e9bd33b5988b3a4b463ec3cf9aeb8a6e543c78edf1dfa7f7f43": {
@@ -18056,6 +19381,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "33aadd89746406c199a8daa3114516c71afc40704e4fc6cbd84626032675d8ed": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -18068,6 +19402,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18084,6 +19419,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -18141,6 +19477,15 @@
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
      "part": "my_heytap/priv-app",
      "n": 1
+    },
+    "e12ab3647ada19ea567822269075849d2008ac4e0a066cd05df4d0e9dd5ba33d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "32781",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -18150,6 +19495,7 @@
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18157,7 +19503,8 @@
     },
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18169,6 +19516,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -18299,6 +19647,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18308,6 +19657,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18320,6 +19670,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -18368,6 +19719,15 @@
      "fp": "samsung/greatltexx/greatlte:9/PPR1.180610.011/N950FXXUGDZEA:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "3293eabb9d93b0ec96562410173f5a6fd704bf48b64733dafca5b098f53792fa": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "210701400",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -18376,13 +19736,15 @@
    "signers": {
     "3d7a1223019aa39d9ea0e3436ab7c0896bfb4fb679f4de5fe7c23f326c8f994a": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
     "5aad2bee6db95d17e05a08d7d1e64c10a1511879154483916b6ae6c7fd9cb0c6": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18391,7 +19753,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9e9f6ac1ad829666d628f337183c43577b1d3877cb87f168f8041acdc8be8f78": {
@@ -18400,6 +19763,15 @@
      "ver": "439891991",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "622654a1e16234b8cdfd96b0ef95fbfa78a46f04d04e8487a4774728b931814c": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "439920407",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -18422,6 +19794,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -18487,7 +19860,8 @@
    "signers": {
     "eedadf3ec275aac62928ed8ae6300b282bc9f2e153517b90d3fe259a44e744b5": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18496,7 +19870,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "0e1196f29d2e67082624670c27880776fd4cb464deec80d3d2ab30b6c8eebc1f": {
@@ -18507,6 +19882,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
+    },
+    "a09eef86cc405ba65bd9c6904bce8a3aee0171b982105862c2e73376f25c7d7d": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
     }
    },
    "reports": 1
@@ -18515,7 +19899,8 @@
    "signers": {
     "ce0ff265e2d7e4c685823fb03b4decb2e572695ee35e38983f830e6d49e412d3": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18524,7 +19909,8 @@
     "apex"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cf3621e5c9d81b986314596804fb69958b3bb0069ab86503977e151e9ca8db10": {
@@ -18533,6 +19919,15 @@
      "ver": "1",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "apex",
+     "n": 1
+    },
+    "6c92298ecdf97687c6618b013fd70d6f3dec7b4b2c37ea272ca48ed38396f3a6": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "apex",
      "n": 1
     }
@@ -18545,6 +19940,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18554,6 +19950,7 @@
      "brands": [
       "oppo",
       "poco",
+      "redmi",
       "samsung",
       "vivo"
      ],
@@ -18566,6 +19963,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "samsung",
     "vivo"
    ],
@@ -18621,6 +20019,15 @@
      "ver": "1561322576",
      "android": "11",
      "fp": "OPPO/CPH1937/OP4B80L1:11/RKQ1.200903.002/1662212765538:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "12b504687ca650043c122292e21bee48e85be152b15585df7e190c1a2c620e3a": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1561322576",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -18720,7 +20127,8 @@
    "signers": {
     "195976448fed0bc9c7ed75025e4bea01ee4970564426dc2fc61271fc56f52d31": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18729,7 +20137,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "b5bed00b839831f2f0cd3ef31571fa16c8bcc9f85e4367c5b445aedbef7033d0": {
@@ -18740,6 +20149,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "9b178d1ea76497389be58a2fb2580f6be55025716d8e732c1d94d83f17ad1113": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "372527060",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -18748,7 +20166,8 @@
    "signers": {
     "352cb66b8fdcf3bdd0dec1e1a9634add58967ff3342572022de7a88666a51a70": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -18757,7 +20176,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "57993107405455e0a7ac1c4e6dbf12f5acab1ce10f7b5f71e7a203b607f202d0": {
@@ -19263,7 +20683,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -19272,7 +20693,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7c6e43dce4800b09655f3f37230ec0aed3974eace4b3a63bb1fba44dc3d589c0": {
@@ -19283,6 +20705,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d504c30be19eaf6fe49aacfaad3215648b08cc03a5202597450e850fcba4da14": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "39",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -19291,7 +20722,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -19300,7 +20732,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "1ad38cd7ea5fd23782d2de6b4ab611917a8a53fcabca78f42b66bb4f4694ca6d": {
@@ -19973,7 +21406,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -19982,7 +21416,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7eafd1975e8d241b8acc6dcdd546300cab46e86b0ab10b03b1621567a6ed7017": {
@@ -19993,6 +21428,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "5a54ac84ff98d24b73aa5a3fdb7a21d69885d87d4152e701ff5f999c0ca37017": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "17",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20001,16 +21445,19 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
    },
    "parts": [
-    "system/app"
+    "system/app",
+    "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "4a4c4bdb18fb705cc564d83652f508e8969d14ff9f0512eb0aff9ea499ec7a37": {
@@ -20021,6 +21468,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "3cb586dc54ca7374365839b0998cc8768a9d51df9e4098a63abce28cb2c897e8": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "20240316",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -20029,7 +21485,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20038,7 +21495,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "159c14ce39735f82119388b9c94209feb2eac69c422e92fe6b942711ff89d440": {
@@ -20057,7 +21515,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20066,7 +21525,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e51c30b9114873307bd084faa5cd83d28e1a6c2a6bd5eb9500ed13b47d5315a5": {
@@ -20077,6 +21537,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "d155aae80644546c15403494159ce3470f2167b4c2c17807cc76d381ae1c41bd": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "3010031",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20085,7 +21554,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20094,7 +21564,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "192cf0b81dcd7532da7ca78a363fb1f9d2661052e98df65588b84d8e4840eb56": {
@@ -20103,6 +21574,15 @@
      "ver": "202503030",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "e337c4c28d252c8a356cfad66fc3e263fb25186624dae4ac4bbeeb9deeb7e947": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "202503020",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -20234,7 +21714,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20243,7 +21724,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7447d886f655d18bc89b0a0cd2c06cfccba47f7a9284be0454bf4b0c6df00bab": {
@@ -20262,7 +21744,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20271,7 +21754,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "6b407473a4162016f9d9d49e6f53a9c063a41562450c37d8030a7c88fa6bea59": {
@@ -20282,6 +21766,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "6eb212387d94829e6a10cbeb1d1004297e25a553f6fc41a0907382e43be095fa": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "15000507",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20290,7 +21783,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20299,7 +21793,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "49e42f27fce1bb88547d8b35cef4a7e8498a81f0bc32e5556fdfd14d779dc2bb": {
@@ -20318,7 +21813,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20327,7 +21823,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "9d5390f2b34d1e8012adabce43bc871e4e7db4c6b899fae5e61de23dea2c7979": {
@@ -20346,7 +21843,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20355,7 +21853,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "20d6b825ec3fecf6a45db4d87ba9011fa5cf1001b9a2fe9d224fd5c6804589d1": {
@@ -20374,7 +21873,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20383,7 +21883,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "7f1503cb0e09b005c6375330ca76371639cd76cc1d5dff6cda2874c0a03af197": {
@@ -20404,7 +21905,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "212b1868bcffe30410b523a63aa66a6138d5224c5818c3c5fad0e583606cad68": {
@@ -20423,7 +21925,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20432,7 +21935,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "de8e03d4f158d0e514565dfe0be0541570b0bd6272e33070a002e603562f4c48": {
@@ -20451,7 +21955,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20460,7 +21965,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8a9017f256475b6bdd0109ac7e805f5d5b9ab0eef3060112e1924519812c79fc": {
@@ -20471,6 +21977,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system/app",
      "n": 1
+    },
+    "b49331c4ccf6d67896623370053f4a1fbf000b6b7e8a5098da2accd1627437a7": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "20241207",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system/app",
+     "n": 1
     }
    },
    "reports": 1
@@ -20479,7 +21994,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20488,7 +22004,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "2c6d214744a83ee8e422055f59f7453b7f92ab8ac8594ed956dc4ef7b67f906d": {
@@ -20507,7 +22024,8 @@
    "signers": {
     "3ef011d4e0622084d2d18fc6d7fc45e45fb8fcf84865bc622582490ffd02e864": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20516,7 +22034,8 @@
     "system/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "240c43166e6b5e5c1806b1a5ae0e8309b85d90e26becc872aae43bda25791eee": {
@@ -20525,6 +22044,15 @@
      "ver": "1000019",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system/priv-app",
+     "n": 1
+    },
+    "5d087d69bf17c4bf54dd0122b4ca95cd75683d632f7fb1d22fcf20ed168ba9d1": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1000017",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system/priv-app",
      "n": 1
     }
@@ -20537,7 +22065,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "068a1cb52431ade62ded602728fbd3947481526f92294e6184fd06d6f8a03931": {
@@ -20556,7 +22085,8 @@
    "signers": {
     "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -20565,7 +22095,8 @@
     "product"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "53cf79d109d8cfec921faaaa44822f4fe8491f63afee5b33e23d46c426f1ae4e": {
@@ -35532,7 +37063,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "eef102638c8f0bdd7fefbb058e24279195159ee00fdd4b510b4525e72e0f6acc": {
@@ -35588,7 +37120,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35597,7 +37130,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "a14969103a8a1691d4ec2b0431e352839ef320e45f34610c5c7810b62d8a0065": {
@@ -35616,7 +37150,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35625,7 +37160,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "5b3ca10495df4d04a88c1c2eeeb86100233beaf05e8799ea04223406f0bd511f": {
@@ -35646,7 +37182,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cc9c61dea8f68bc8c7b758026742ab2631bd143c0ed937ac5c826ae7f103d36e": {
@@ -35665,7 +37202,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35674,7 +37212,8 @@
     "system_ext/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "95ed66fa468b9191e6163848ec1a2da490ece1c17e889c206631fb63aa92d9d3": {
@@ -35683,6 +37222,15 @@
      "ver": "34",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/app",
+     "n": 1
+    },
+    "c1d85b501a8a6604889a8ac37e592a766374d63c1536b5bd474812acc5ccf264": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "34",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/app",
      "n": 1
     }
@@ -35695,7 +37243,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "528a1a3ccf5c17a44792c1b7b9605a3d6921e2a8bfe71a663c0c9dd01612bff0": {
@@ -35714,7 +37263,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35723,7 +37273,8 @@
     "product/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "f6abd5ff0f4aaf7011f56ee7ae0f1957e6d516e8de500275deabaca8e05203ca": {
@@ -35734,6 +37285,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
      "n": 1
+    },
+    "c9a4b5cc3611abc49d598ced1ea14be3b1392421cc6392fb2b8dd60df9080fc6": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "1",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
     }
    },
    "reports": 1
@@ -35742,7 +37302,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35751,7 +37312,8 @@
     "product/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "09151fb3ffdf77624ca1c70dcd81dae7e5c7a2750ff2ff9da06e9cb048de2bf9": {
@@ -35760,6 +37322,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/priv-app",
+     "n": 1
+    },
+    "d02fce2edf07772692f5a777643f3d28d1c53a8f47c744e1b141f962b486a118": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product/priv-app",
      "n": 1
     }
@@ -35772,7 +37343,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "541cbd529e4a36560083b8fb27146932ea33ceee9141d41146c0a0c7e839e86b": {
@@ -35791,7 +37363,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35800,7 +37373,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "4f3627d9f2646407962a5cf762bac453fdc86b3d247bdcfeaea316462e6b5765": {
@@ -35819,7 +37393,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -35828,7 +37403,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "e2220ccc696991107d980e955da50c6bd993bafa0b9655b4e6ff5dff919c306c": {
@@ -35837,6 +37413,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "e48b59d61356c4ab15183139c15558fc9be26bf140384ab9712b89fe92bb2d83": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
     }
@@ -35849,7 +37434,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "0f719a8bdbb2d8141d9023d366fe7707c9ae6351cd4f5f5600b683c7018c3d09": {
@@ -35870,7 +37456,8 @@
     "vendor/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "8942ff370fc1435709aba56bf4a1e2e8933c42c5a4ef33e158d6617a5db67636": {
@@ -35979,7 +37566,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     },
@@ -35998,6 +37586,7 @@
    "brands": [
     "oppo",
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
@@ -36080,7 +37669,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -36089,7 +37679,8 @@
     "system_ext"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "c23a499b056571c2b419df14487a72a3573c03844093babf30e4b0adbb610885": {
@@ -36100,6 +37691,15 @@
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
      "part": "system_ext",
      "n": 1
+    },
+    "854f87be6cac1f79d16e4671c57e6a2e404f5f58bc5e3b101a74fad111c6301b": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
+     "part": "system_ext",
+     "n": 1
     }
    },
    "reports": 1
@@ -36108,7 +37708,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -36117,7 +37718,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "979c744fc1a990f43b56dfd27a03cb9b3459a66059e7984ab14d0f737b0c37ae": {
@@ -36126,6 +37728,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "product/app",
+     "n": 1
+    },
+    "2da36343ed5d5827014a40d2009b21ff6b8509c1a146de6d60954533e839c7ab": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "product/app",
      "n": 1
     }
@@ -36138,7 +37749,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "cae5190aa5c6f5e3f4416ef786685c6b7b21b580c1c8ce47804678ca557d4af0": {
@@ -36159,7 +37771,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "be9cede8e5fdbab2fa418dfd6023933c29355d46e9bea4f4f5b80833c32e4723": {
@@ -36180,7 +37793,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "65ecc574f8a2d1f9d8e1b2c55f276bf92647474287f12cdbb748f7088ec1f667": {
@@ -36199,7 +37813,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -36208,7 +37823,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "6506c9589d93d4cc5a1b5a47e3cfbc3944291ad8680f0c8f4b97ec56963b9fc6": {
@@ -36217,6 +37833,15 @@
      "ver": "35",
      "android": "15",
      "fp": "POCO/serenity_p_id/serenity:15/AP3A.240905.015.A2/A15.0.5.0.VGWIDXM:user/release-keys",
+     "part": "system_ext/priv-app",
+     "n": 1
+    },
+    "81b89235c65699bfaadad6fc9f1d1c5ffe571f2d1e503bc63e8a58da2d684383": {
+     "brand": "redmi",
+     "model": "25028RN03A",
+     "ver": "35",
+     "android": "15",
+     "fp": "Redmi/serenity_id/serenity:15/AP3A.240905.015.A2/A15.0.2.0.VGWIDXM:user/release-keys",
      "part": "system_ext/priv-app",
      "n": 1
     }
@@ -36229,7 +37854,8 @@
     "vendor"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "033b5a2cc8c75b1d12c3feab636c6d35c453a4bbe4ae36e2461d06a10096c4f9": {
@@ -36248,7 +37874,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -36257,7 +37884,8 @@
     "system_ext/priv-app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "ed76076f18a447c09ad2df16ffff6d875653cdce364e6ba7ba980d31c3c272ee": {
@@ -36276,7 +37904,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -36285,7 +37914,8 @@
     "product/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "d67d34f353817574ba4d6d8ed08ae78b0b465951a4989bfee35bbd22908abf7d": {
@@ -38605,7 +40235,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -38614,7 +40245,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "08ec7d025b5d1fcd8b4f5dd545206301a98ee91f2ea80da84a92fc80a3e94efc": {
@@ -38633,7 +40265,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -38642,7 +40275,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "01bee44cc9ced4ab9020fda4d0dea68394a9d73e9ac6618caae8c5e1b0caefb1": {
@@ -38661,7 +40295,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -38670,7 +40305,8 @@
     "update"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "0e71616c08a9aade906b1e75e25111ccfc674aa041ff3269113518333eaa742e": {
@@ -38689,7 +40325,8 @@
    "signers": {
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -38698,7 +40335,8 @@
     "system/app"
    ],
    "brands": [
-    "poco"
+    "poco",
+    "redmi"
    ],
    "apk": {
     "2f628e5044a925806141e48cc97d028bf3621fcb6b997b146d38881ade5abbd1": {
@@ -38828,7 +40466,8 @@
     },
     "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
      "brands": [
-      "poco"
+      "poco",
+      "redmi"
      ],
      "n": 1
     }
@@ -38839,6 +40478,7 @@
    ],
    "brands": [
     "poco",
+    "redmi",
     "vivo"
    ],
    "apk": {
