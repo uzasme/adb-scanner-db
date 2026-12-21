@@ -1,6 +1,67 @@
 {
 "version": 1,
-"updated": "2026-12-20",
-"laporan": 0,
-"entries": {}
+"updated": "2026-12-21",
+"laporan": 5,
+"entries": {
+"anas.translate.tv|574047a7f50bca3ffa58a7a3e6a8449979322ec865432542cf3a61b9152c267d": {
+"n": 1,
+"inst": 1,
+"b": {
+"redmi": 1
+},
+"a": {
+"a5838c4c9ccd21367bca699b93c1c33f7ee2c08dedbdc945bdf2a05176bd3e9d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.alhiwar|1d24a78a97c03da9bcd2a1d64039eb2cd816bfc73248374dc9b1d7300f5c2bcc": {
+"n": 1,
+"inst": 1,
+"b": {
+"redmi": 1
+},
+"a": {
+"79e3a88d012c4777902371dad1f8c575f7c6371a6f5a3cc436d3cb3ed88e6882": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.miui.mediaeditor|c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+"n": 1,
+"inst": 1,
+"b": {
+"redmi": 1
+},
+"a": {
+"d430bdc7db4f10d8e3c46da3f6898ce8a612e47c7f3b713f1189e4cbc6e350f3": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.peacecore.apps|a5c7307cb7fb999eebf0c16037912b607d265d7b623e72ead845a6c0b47b192b": {
+"n": 1,
+"inst": 1,
+"b": {
+"redmi": 1
+},
+"a": {
+"c2da4abd1fb0736dcf779bc53c9b7a71fa8804b28642fa0e37d13a99eac2d5dc": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"mobeasyapp.math.calculator|86bb03848fa15a5700bf44c22d78dbddfe74705ebb205d6970bf8aea72c9d281": {
+"n": 1,
+"inst": 1,
+"b": {
+"redmi": 1
+},
+"a": {
+"caadb7682d8650475052c260427e558fc17871a282404f161b7cca87f76701a4": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+}
+}
 }
