@@ -1,8 +1,32 @@
 {
 "version": 1,
 "updated": "2026-12-21",
-"laporan": 5,
+"laporan": 7,
 "entries": {
+"com.fighting_games.shoot.war.strike.shooting|fa1629da07051f44fcb45d6e4b3237162b63050e8441495de3be263c41fe9374": {
+"n": 1,
+"inst": 1,
+"b": {
+"vivo": 1
+},
+"a": {
+"775808064ed0405c2d2c969406322b53e76525ce93812e79c5eb656f2042c659": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.blockblast.lite|27b59aabe20cf2818027c45d214a21495d98c097bb2337e8b030944a74e36c30": {
+"n": 1,
+"inst": 1,
+"b": {
+"vivo": 1
+},
+"a": {
+"8b748afb0efead62cc6d00cf01eba459d426731243e89788c6587cfc429071c8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "anas.translate.tv|574047a7f50bca3ffa58a7a3e6a8449979322ec865432542cf3a61b9152c267d": {
 "n": 1,
 "inst": 1,

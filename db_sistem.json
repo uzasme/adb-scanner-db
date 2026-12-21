@@ -691,7 +691,14 @@
    "reports": 1
   },
   "android.overlay.vivoresrro": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -712,7 +719,14 @@
    "reports": 1
   },
   "android.overlay.vrro": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -1330,6 +1344,15 @@
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "4e3e470b17345092e60171542e81c8154189b77cbe1b583b322922b31c5706aa": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "10524",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -1685,6 +1708,15 @@
      "brand": "vivo",
      "model": "vivo 1819",
      "ver": "200600064",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "1eab53a7edb8ab38c4d0d0de15a60789897e7d8594ab5294bc1d7e020178f8e3": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "200600065",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
@@ -2476,7 +2508,14 @@
    "reports": 1
   },
   "com.android.camera": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system/app",
     "system/priv-app"
@@ -3088,6 +3127,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -3434,7 +3479,8 @@
    "signers": {
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
-      "realme"
+      "realme",
+      "vivo"
      ],
      "n": 1
     }
@@ -3539,6 +3585,15 @@
      "ver": "812710704",
      "android": "15",
      "fp": "realme/RMX5313/RE60BA:15/AP3A.240905.015.A2/V.R4T2.1753451086:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "9ceaaa9ba9fc20e17cdd6abe62ea0ae7acdbedf2ca134be80e9bc19fe9875706": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "815411204",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -5830,6 +5885,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -5940,6 +6001,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -6044,6 +6111,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -6135,6 +6208,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -6241,6 +6320,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -6326,6 +6411,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -6420,7 +6511,14 @@
    "reports": 1
   },
   "com.android.internal.systemui.navbar.gestural_extra_wide_back": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -6491,7 +6589,14 @@
    "reports": 1
   },
   "com.android.internal.systemui.navbar.gestural_narrow_back": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -6562,7 +6667,14 @@
    "reports": 1
   },
   "com.android.internal.systemui.navbar.gestural_wide_back": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -6644,6 +6756,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -7983,7 +8101,14 @@
    "reports": 1
   },
   "com.android.networkstack.inprocess.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor/app"
    ],
@@ -8004,7 +8129,14 @@
    "reports": 1
   },
   "com.android.networkstack.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor",
     "vendor/app"
@@ -8135,7 +8267,14 @@
    "reports": 1
   },
   "com.android.networkstack.tethering.inprocess.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor",
     "vendor/app"
@@ -8168,7 +8307,14 @@
    "reports": 1
   },
   "com.android.networkstack.tethering.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor",
     "vendor/app"
@@ -11603,6 +11749,12 @@
       "samsung"
      ],
      "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -12983,6 +13135,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -13372,7 +13530,14 @@
    "reports": 1
   },
   "com.android.theme.color.black": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13434,7 +13599,14 @@
    "reports": 1
   },
   "com.android.theme.color.cinnamon": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13496,7 +13668,14 @@
    "reports": 1
   },
   "com.android.theme.color.green": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13558,7 +13737,14 @@
    "reports": 1
   },
   "com.android.theme.color.ocean": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13620,7 +13806,14 @@
    "reports": 1
   },
   "com.android.theme.color.orchid": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13682,7 +13875,14 @@
    "reports": 1
   },
   "com.android.theme.color.purple": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13744,7 +13944,14 @@
    "reports": 1
   },
   "com.android.theme.color.space": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -13817,6 +14024,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -13911,7 +14124,14 @@
    "reports": 1
   },
   "com.android.theme.icon.pebble": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "vendor"
@@ -13953,7 +14173,14 @@
    "reports": 1
   },
   "com.android.theme.icon.roundedrect": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14046,7 +14273,14 @@
    "reports": 1
   },
   "com.android.theme.icon.squircle": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14108,7 +14342,14 @@
    "reports": 1
   },
   "com.android.theme.icon.taperedrect": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "vendor"
@@ -14150,7 +14391,14 @@
    "reports": 1
   },
   "com.android.theme.icon.teardrop": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14212,7 +14460,14 @@
    "reports": 1
   },
   "com.android.theme.icon.vessel": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "vendor"
@@ -14254,7 +14509,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.circular.android": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14316,7 +14578,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.circular.launcher": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14378,7 +14647,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.circular.settings": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14440,7 +14716,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.circular.systemui": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14502,7 +14785,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.circular.themepicker": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14564,7 +14854,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.filled.android": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14626,7 +14923,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.filled.launcher": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14688,7 +14992,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.filled.settings": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14750,7 +15061,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.filled.systemui": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14812,7 +15130,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.filled.themepicker": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14874,7 +15199,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.rounded.android": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14936,7 +15268,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.rounded.launcher": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -14998,7 +15337,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.rounded.settings": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -15060,7 +15406,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.rounded.systemui": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "product",
     "system",
@@ -15122,7 +15475,14 @@
    "reports": 1
   },
   "com.android.theme.icon_pack.rounded.themepicker": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "vendor"
@@ -15674,6 +16034,12 @@
      "n": 1
     },
     "c65db4928239c148a27f58d2892740fa135e0fafbbe32514b1f5c2ee6e5e667b": {
+     "brands": [
+      "realme"
+     ],
+     "n": 1
+    },
+    "fc98dae63ad39626c8c67fbe83f2f06f74932a9cd146b92cecfc6a047a904386": {
      "brands": [
       "realme"
      ],
@@ -16272,7 +16638,14 @@
    "reports": 1
   },
   "com.android.wifi.resources.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -16750,7 +17123,14 @@
    "reports": 1
   },
   "com.bbk.theme.resources": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system/app"
    ],
@@ -21107,6 +21487,15 @@
      "fp": "realme/RMX5313/RE60BA:15/AP3A.240905.015.A2/V.R4T2.1753451086:user/release-keys",
      "part": "update",
      "n": 1
+    },
+    "a2f5ca5fdfdcf120a8e140e1c23e298b770a1cb1f8b570a636a07733c41fdecd": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "1068929364",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
     }
    },
    "reports": 1
@@ -23081,14 +23470,16 @@
    "signers": {
     "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
      "brands": [
-      "samsung"
+      "samsung",
+      "vivo"
      ],
      "n": 1
     },
     "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
      "brands": [
       "realme",
-      "samsung"
+      "samsung",
+      "vivo"
      ],
      "n": 1
     }
@@ -23182,7 +23573,14 @@
    "reports": 1
   },
   "com.google.android.gms": {
-   "signers": {},
+   "signers": {
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "update"
@@ -23601,7 +23999,20 @@
    "reports": 1
   },
   "com.google.android.googlequicksearchbox": {
-   "signers": {},
+   "signers": {
+    "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    },
+    "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system",
     "update"
@@ -23682,6 +24093,15 @@
      "ver": "301844502",
      "android": "15",
      "fp": "realme/RMX5313/RE60BA:15/AP3A.240905.015.A2/V.R4T2.1753451086:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "358fd225fa33795b609fdb857809988d90740978baa1e402a512e7c93b96bed2": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "301851796",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -24313,7 +24733,14 @@
    "reports": 1
   },
   "com.google.android.networkstack.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "my_product",
     "vendor",
@@ -24356,7 +24783,14 @@
    "reports": 1
   },
   "com.google.android.networkstack.overlay.vivo": {
-   "signers": {},
+   "signers": {
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -24508,7 +24942,14 @@
    "reports": 1
   },
   "com.google.android.networkstack.tethering.overlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor",
     "vendor/app"
@@ -24791,6 +25232,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -25025,6 +25472,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -25416,6 +25869,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -25510,6 +25969,12 @@
     "fc98dae63ad39626c8c67fbe83f2f06f74932a9cd146b92cecfc6a047a904386": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -25653,6 +26118,12 @@
       "realme"
      ],
      "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
     }
    },
    "parts": [
@@ -25728,6 +26199,12 @@
     "5dbbcef92be227780793c2444649c4abb0f6839ef11753138f1965c316197a25": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "0774ab0e41f3816fd005ae6b60c3cecdf20730875ea071f5873e1dc28d324a46": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -25833,6 +26310,12 @@
     "fc98dae63ad39626c8c67fbe83f2f06f74932a9cd146b92cecfc6a047a904386": {
      "brands": [
       "realme"
+     ],
+     "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
      ],
      "n": 1
     }
@@ -26466,6 +26949,15 @@
      "ver": "181664444",
      "android": "15",
      "fp": "realme/RMX5313/RE60BA:15/AP3A.240905.015.A2/V.R4T2.1753451086:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "ef1c38a2a40a0327f9ae4f90cc4d2d7a66da93d37f5c3e642fa6122cb5f3bda7": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "182664664",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
      "n": 1
     }
@@ -27251,7 +27743,8 @@
     "6faf3c4140407473400934d117815a21af1cfefc5c0bee61c858bc3d72ba6fe5": {
      "brands": [
       "realme",
-      "samsung"
+      "samsung",
+      "vivo"
      ],
      "n": 1
     }
@@ -27571,6 +28064,15 @@
      "android": "10",
      "fp": "realme/RMX3063T2/RMX3063:10/QP1A.190711.020/1675502235:user/release-keys",
      "part": "system",
+     "n": 1
+    },
+    "a01993d9f51baa82dc6f811d436f63d821ad6a8951f0b648a97de1f386e26cba": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "1561322576",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
      "n": 1
     }
    },
@@ -29039,7 +29541,14 @@
    "reports": 1
   },
   "com.mediatek.frameworkresoverlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -29457,7 +29966,14 @@
    "reports": 1
   },
   "com.mediatek.systemuiresoverlay": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "vendor"
    ],
@@ -50157,7 +50673,20 @@
    "reports": 1
   },
   "com.vivo.browser": {
-   "signers": {},
+   "signers": {
+    "915191fccf5058fa4b21c9c8ea8897040d313d18838850e986fc00055117d1db": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    },
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "update"
    ],
@@ -50169,6 +50698,15 @@
      "brand": "vivo",
      "model": "vivo 1819",
      "ver": "46521",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "d83d8efbfd13026caaf4846633206bbba745c904b2afda7c27fbc068cfa6b327": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "46540",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
@@ -50626,7 +51164,14 @@
    "reports": 1
   },
   "com.vivo.gallery": {
-   "signers": {},
+   "signers": {
+    "bcc35d4d3606f154f0402ab7634e8490c0b244c2675c3c6238986987024f0c02": {
+     "brands": [
+      "vivo"
+     ],
+     "n": 1
+    }
+   },
    "parts": [
     "system/app"
    ],
@@ -51848,6 +52393,15 @@
      "brand": "vivo",
      "model": "vivo 1819",
      "ver": "59110",
+     "android": "11",
+     "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
+     "part": "update",
+     "n": 1
+    },
+    "caf847d6af21e86e8a35c5c08cb253af74fe5b7c43dd2a02e36958ab9ac55284": {
+     "brand": "vivo",
+     "model": "vivo 1819",
+     "ver": "60010",
      "android": "11",
      "fp": "vivo/1819/1819:11/RP1A.200720.012/compiler0623173200:user/release-keys",
      "part": "update",
