@@ -1,7 +1,7 @@
 {
 "version": 1,
 "updated": "2026-12-22",
-"laporan": 63,
+"laporan": 78,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -220,6 +220,78 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
+"com.yujyth.steadys.fails|fdb9d98320b65eb057d9075f50b29672116092ac9b5286f43030b0c242a8c7ca": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"ef064ab4797805d67eb1b82e7166f4d7b1f0e019ac49a47966af289809bb4ca9": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.chojiwoong.flashligth|e4382e01b8b23f2a7f2c9673ca7c8534548f5c11d385b9d3802f9e359c693ea3": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"825c48883f1c504c878c6d69464c89fd0c67851be499b7fd6e3387fe4107acb0": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"easy.sudoku.puzzle.solver.free|2851572bc1ce725e5c25e5adbc33064539dab7b7ba5d73c80dcee3a03f036354": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"459ea6d2be4feffc2cbbf29f2590fc81c3c8ae9f3861921daa5ce3719d20c8b2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.sudoku.puzzles.free.killer.classic.fun|46a31f8b3e820fa9b13905a45fc415212e92a208df6cac849dffb0d6fe87d425": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"6beeba010d9ba14dbba4e981b2aa9fa725b9fa2962bf0ef9d24d9ae74d7526a2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.splendapps.sudoku|aa3f22dc38d66f2c9d36b6d8e988a0d4fb6f0cf1bf592122639173aa8d6fe6c0": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"7df1a4b3e348e6762b1a6c839a763f7a8f3eb3c79cb1d99b3507cd450d220c22": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"sudoku.puzzle.math.games|5f66a7c32cb91f29de712f7dde5042658fef5a003bc266aa6d7f94896e7d1955": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3c20633fc7b08bf8ba564680527733c80d404a053a61a0b8f396a34c0d6d47a9": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "com.skyrocketmedia.battery_health|9c2bc1a47a5f7bf750bc52bc3a01d8f0d1e21fe37407c8668cdbb4930bbf9782": {
 "n": 1,
 "inst": 1,
@@ -252,6 +324,114 @@
 },
 "a": {
 "85a32de1845dee8dd8c55b72a0164c9183957c029c31d5772b25df06f9b565b8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"woody.blockpuzzle.sudoku.tetris|230ce80cdb26e774d38f253138ea31c8d619dbe9539594d97a465b46de392816": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a4f31eb1feebbe42986f9ab772b7d5b48476e52f60f7f366cd9fd5d7252f5cd0": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.chess.offline.game|fbb16be927f1f30fe5fc318c72eeb4902c6334c42f226f38f673257263073e1b": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f9cc11fb0ca3c8164b18bf88fe35e24a57ea48b1d9b5e0850b2b8c7e22c39bbe": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"blockpuzzle.wood.legend.jewel|18176929c2e09cf23ef7f0c377e47036d3a38a258ddad727313886b8e1fb0203": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"69f14b05f685dc672fb5157a8cfb07517af389ec2a4aa0fa440e93600f9bd57a": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.abp.chess|fbdd84e188ba79ee636406cb853ccf66510e615488dd6e21901695a0789e85de": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"8c31a38f0a8bf6c054984ec74e4771a50e70f634fd89bca075b1fabf1d0a228c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"org.lichess.mobileV2|5b624bbf9d72d318ea4f9ee3e2daeba77219e597116cb59312307aad1844945e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"522a8855ddb4852c78c9d378c05456a6f193a289983084cf39d8659f186207e5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"blockpuzzle.puzzlegames.classic.neon|72f710c04b63d512919883f196574f21245be8da88bed228cbfc3dabdb5969af": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c3b24429bd80a66f23919b684f5ba6d524a380bfb55671d9a76679ca5aa19b9b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.jacobstinson.chess|da698e12105e58933024454860050336b40581ad0593709fc7f1791433b60d07": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3633c142ebba56000d7b5c8c6b9f7664a820efaa3d94589f7a66eb4a332abaa0": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mobilityware.blockpuzzle|6b3e07a91054cdb57a81274899b117526fc73faeb195c68c3fb729ce58fb0608": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a31d46db7189f5e4a80d502f8068b0699541a4af4fa7c261a6e296cc215dd64d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"new1010.tetris.blockpuzzle.classic.puzzlegames|299c7a19e34200a88c27e406be80174424064dc248ff20b0d71dfed936b214e5": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"b76bd89e2c2bd26aafc2d6e19aaec8c17ea59500e7fa862375ef584fd834db7d": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

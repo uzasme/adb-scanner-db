@@ -1,12 +1,36 @@
 {
  "blokir": [],
  "entries": {
+  "app.traced|4b2e2fb21453b73b3b8e5673276259554c963ad1be32d03e2a115cc8a9b40c9b": {
+   "alasan": "VT 0/73, Play Store 4.5347314★ 100,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "0a96987f46742d4ad3220cea862737cece70214b8da3612857490074ede97012",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Trustd",
+   "vt": true
+  },
   "au.com.marketingmelodies.storeplay|eeb86be1852a2cc2b1e36db60520b51b78f1ddb3a20b4308298a3d9c00588a60": {
    "alasan": "VT 0/76, Play Store 5,000+, dipasang via App lain: com.heytap.market, hash bersih",
    "apk": "1cbe72e723e8c465b30d5313b2a911e028c5b77195ae9f5ed12efb507034883f",
    "at": "2026-12-22",
    "hash": true,
    "name": "Storeplay",
+   "vt": true
+  },
+  "blockpuzzle.puzzlegames.classic.neon|72f710c04b63d512919883f196574f21245be8da88bed228cbfc3dabdb5969af": {
+   "alasan": "VT 0/75, Play Store 4.57★ 100,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "c3b24429bd80a66f23919b684f5ba6d524a380bfb55671d9a76679ca5aa19b9b",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Block Puzzle",
+   "vt": true
+  },
+  "blockpuzzle.wood.legend.jewel|18176929c2e09cf23ef7f0c377e47036d3a38a258ddad727313886b8e1fb0203": {
+   "alasan": "VT 0/74, Play Store 4.437722★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "69f14b05f685dc672fb5157a8cfb07517af389ec2a4aa0fa440e93600f9bd57a",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Wood Puzzle 3D",
    "vt": true
   },
   "cleaner.antivirus.cleaner.virus.clean.vpn|89c41f3cbbee051fff7c6c896f90a7a649c8dd3ac0a7d98f234dc0c02606234a": {
@@ -23,6 +47,14 @@
    "at": "2026-12-22",
    "hash": true,
    "name": "MyGo",
+   "vt": true
+  },
+  "com.abp.chess|fbdd84e188ba79ee636406cb853ccf66510e615488dd6e21901695a0789e85de": {
+   "alasan": "VT 0/74, Play Store 1,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "8c31a38f0a8bf6c054984ec74e4771a50e70f634fd89bca075b1fabf1d0a228c",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Chess",
    "vt": true
   },
   "com.baliuapps.superapp|d349555fc80cfe72c0c0471d091cfed47c183c0d626d5b667fdd651e00fdafc8": {
@@ -57,12 +89,36 @@
    "name": "Ref Tools",
    "vt": true
   },
+  "com.glob.antitheftalarm|a166a207af3efab500a7bca66b95624b04c213ce08aac4cae33b8fec7c607d39": {
+   "alasan": "VT 0/75, Play Store 1,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "85a32de1845dee8dd8c55b72a0164c9183957c029c31d5772b25df06f9b565b8",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "TheftShield",
+   "vt": true
+  },
+  "com.jacobstinson.chess|da698e12105e58933024454860050336b40581ad0593709fc7f1791433b60d07": {
+   "alasan": "VT 0/74, Play Store 4.4761906★ 10,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "3633c142ebba56000d7b5c8c6b9f7664a820efaa3d94589f7a66eb4a332abaa0",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Chess",
+   "vt": true
+  },
   "com.litvibes|5386dea5c02163a01fb95fbbc05550630652cf5c50a7321058abb8f7a3d15786": {
    "alasan": "VT 0/75, Play Store 4.84★ 50,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
    "apk": "0f7d3037115ace985db86c4ea65053b26d852f9c3b39dda4a6f334631724d4c1",
    "at": "2026-12-22",
    "hash": true,
    "name": "Rigi TV",
+   "vt": true
+  },
+  "com.mobilityware.blockpuzzle|6b3e07a91054cdb57a81274899b117526fc73faeb195c68c3fb729ce58fb0608": {
+   "alasan": "VT 0/74, Play Store 4.286★ 500,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "a31d46db7189f5e4a80d502f8068b0699541a4af4fa7c261a6e296cc215dd64d",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "TetraBlock",
    "vt": true
   },
   "com.mppdigital.app|ee1985c95f18fdac08b8b196817928fbf0b4ea53abd7e6f6e32d573b153fe2fa": {
@@ -79,6 +135,14 @@
    "at": "2026-12-22",
    "hash": true,
    "name": "All tools",
+   "vt": true
+  },
+  "com.skyrocketmedia.battery_health|9c2bc1a47a5f7bf750bc52bc3a01d8f0d1e21fe37407c8668cdbb4930bbf9782": {
+   "alasan": "VT 0/73, Play Store 3.6★ 50,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "b1c3d82daf549d7a11c930ca434d31983d1dcfbd1bbd8a189cb42ba31fb10108",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Battery Health",
    "vt": true
   },
   "com.stanfordtek.pinjamduit|574e54b2dd3beed5ba06198ba78bc0b975a31b8d35adb18bb3c6bccf3b544d15": {
@@ -129,6 +193,14 @@
    "name": "eFootball™",
    "vt": true
   },
+  "org.lichess.mobileV2|5b624bbf9d72d318ea4f9ee3e2daeba77219e597116cb59312307aad1844945e": {
+   "alasan": "VT 0/73, Play Store 4.1842103★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "522a8855ddb4852c78c9d378c05456a6f193a289983084cf39d8659f186207e5",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Lichess",
+   "vt": true
+  },
   "tap.coin.make.money.online.take.surveys|2578d1316035ef6d6f9bcc44d237031bcdab5d168a02905dd1f0989c3d08c6b6": {
    "alasan": "VT 0/74, Play Store 4.0526314★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
    "apk": "b8a0f3caa9f49f29d86554531cf9219181a5ce8769924f3a480341e1c58c4c83",
@@ -143,6 +215,14 @@
    "at": "2026-12-22",
    "hash": true,
    "name": "PingTools",
+   "vt": true
+  },
+  "woody.blockpuzzle.sudoku.tetris|230ce80cdb26e774d38f253138ea31c8d619dbe9539594d97a465b46de392816": {
+   "alasan": "VT 0/74, Play Store 4.4950495★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "a4f31eb1feebbe42986f9ab772b7d5b48476e52f60f7f366cd9fd5d7252f5cd0",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "BlockPuzzle",
    "vt": true
   },
   "wool.match.color.sort.jam.puzzle|e435f97c72780204f8e74bfce86327c91cdbf823dbd65684f45f46c60aaaa83c": {
