@@ -1,7 +1,7 @@
 {
 "version": 1,
 "updated": "2026-12-22",
-"laporan": 60,
+"laporan": 63,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -216,6 +216,42 @@
 },
 "a": {
 "dabbb1c4a2bf7e1a6d80449568625dd3856d08ed72029b811449bb5a08877615": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.skyrocketmedia.battery_health|9c2bc1a47a5f7bf750bc52bc3a01d8f0d1e21fe37407c8668cdbb4930bbf9782": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"b1c3d82daf549d7a11c930ca434d31983d1dcfbd1bbd8a189cb42ba31fb10108": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"app.traced|4b2e2fb21453b73b3b8e5673276259554c963ad1be32d03e2a115cc8a9b40c9b": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"0a96987f46742d4ad3220cea862737cece70214b8da3612857490074ede97012": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.glob.antitheftalarm|a166a207af3efab500a7bca66b95624b04c213ce08aac4cae33b8fec7c607d39": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"85a32de1845dee8dd8c55b72a0164c9183957c029c31d5772b25df06f9b565b8": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
