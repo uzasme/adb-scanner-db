@@ -1,8 +1,21 @@
 {
 "version": 1,
 "updated": "2026-12-22",
-"laporan": 20,
+"laporan": 60,
 "entries": {
+"com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 2,
+"inst": 1,
+"b": {
+"oppo": 2
+},
+"a": {
+"cd11157c7a8b1d5d41e09644ed4be69f68f1042131020afcefefc0df7cbda7d6": 1,
+"0608b4555cbbd82597ae2baddb7a604507731206b1888acab6a27db16504591e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "com.ticno.olymptrade|fb9d3e2e1042c358907769ddbc16e8a37e6eacd712b161c560beb4642fde7d08": {
 "n": 1,
 "inst": 1,
@@ -23,18 +36,6 @@
 },
 "a": {
 "b34e7def327209aeaa5bcbc4949345725948cb37801025a22015b17c1f99fbce": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
-"com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
-"n": 1,
-"inst": 1,
-"b": {
-"oppo": 1
-},
-"a": {
-"cd11157c7a8b1d5d41e09644ed4be69f68f1042131020afcefefc0df7cbda7d6": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -219,6 +220,18 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
+"video.player.videoplayer|0920a10484a7528eb20e8662b91c01f7263cbf725a06dc507c99e3267eb38d74": {
+"n": 1,
+"inst": 1,
+"b": {
+"vivo": 1
+},
+"a": {
+"3de4f9000b6d53e11344afdd701a404aad8a7190afeda81e00714a00f46f960e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "gsn.game.pusoy1|08591ff0557b8c780719a203f1bd68a1c695b4dacde2dbe645997be9216f8f54": {
 "n": 1,
 "inst": 1,
@@ -239,6 +252,474 @@
 },
 "a": {
 "a57f5881bcfa584fb56d1b8c9ddae55d683bd00d280531e4144b478d7ec20b51": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.nearme.gamecenter|071e6bdd98f4301d85c552c28f68da84eb6fbe4f3f80ecac5f197c1b26a4ee87": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"68d9e0a85fcc324a0224d7f66543cb8a975257908f142994f4c5f35fc03fb82d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"jp.konami.pesam|d29e0251ecf7e15e06ad1874ee1c08213dfef3d4bce03032b181667f7389c4d2": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"36f73482b77d862086a13352a12d3ae1c0a6ce8c4451563956feba4ef40f8e31": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.match.happytilematch|fdcc86c175419bf9f44e078df4df51067fcf0087b61bcda5b1e4872f052513d9": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"79926db8e60f8cb2cac7da75de708b7e699b8cfde21bf52fa783ac60c0b38154": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"mbank.ntbmerchant|d2cfd1d70c81a8a12d6b3ee7be032a6413827d44e67f4a111fc6948129781a3b": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"6a69c72a9f96587c49bc00dd9578831d6d57f3ccfb39b457994c1f090b49dcc9": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"wool.match.color.sort.jam.puzzle|e435f97c72780204f8e74bfce86327c91cdbf823dbd65684f45f46c60aaaa83c": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"1c5bdd23265128923c97ac5c2a156c74250451483f754504f514cb47959a0a63": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.baliuapps.superapp|d349555fc80cfe72c0c0471d091cfed47c183c0d626d5b667fdd651e00fdafc8": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"87884efdf310f8cfb27ad5d5fb0766e5a1cddf94a5eab3c81245421dca869912": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"cn.herofight.starpop|854754967a18eb8559f01b9a6eb18131d311396fe9935036110869e3f3d70fd2": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"4743380cf11733be3a7c8c8b7e845518ce81977a73190b9f96d9d7fb86b234f6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.herofightinggames.shark.madness|f375dc6f770ef0520c30d1075fef183924d04ed5f424a12a2fd9ac7910a1b060": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"815961d658d95a1580f54d31f03e407a2bee0372ff95a7e74ec7dadc90efeb34": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wikifx.wikibitglobal|2743c302a0fe1648a54d6a7c6be6aed555947c7af72c0a3b8b64cccff646ba56": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ee5568baa404217edf2ea7874a2fb224c46e7073122ced03ae668d9ec7e812c9": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.litvibes|5386dea5c02163a01fb95fbbc05550630652cf5c50a7321058abb8f7a3d15786": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"0f7d3037115ace985db86c4ea65053b26d852f9c3b39dda4a6f334631724d4c1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.bankntbsyariah.mobilebanking|c7d17d0ddbfbbeee17d3ddc04f9a9b6cb1f2adbf10ae20e04d70e82da8cebdf6": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"2b2b0d130317d5ac88403da52278ade1f0de22dd4cc2ff01e0f4350497594ebd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.happygogame.DrawGamesCollection|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"b7ec1af6b22cac2b6e43dd4416996923a50bcec03db71e2428a27e92e8078ea3": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.beat.cat.dancing.hop.tiles.music.game|d384f5122b47261efd3134a266d488b00572bf525ee4e197cbbbc31fd9e7964f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"3f3467aa989ac42e1dd52a71e95724f0867a69de7a01cd9b5ba9b45db78ccec6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"co.id.lgi.mygo|d0e4857426f9c484dc85a10ea67a3cce22c2d15c2865af4d2e2cbdf2f053be2d": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"fc11f7fdb925d782c542b5951f6125a3cf3831476ecf0f3ab3317960a95bc0f8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.stanfordtek.pinjamduit|574e54b2dd3beed5ba06198ba78bc0b975a31b8d35adb18bb3c6bccf3b544d15": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"27a6caca722082c4228de50c0fff3d3444b45eebba8b149314580caf7d178371": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.calculator.hidevideo.hidephoto|e9c3421b7c3abec19fe065d553014358c39e8b5d0f8508ec58b28a3df1262510": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"d498fd5e7e1807239fa8da04b76e6e184bc286e83344dcbf3cb2e462d2853376": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.daily.playlet.drama.adtv|da0a52230774237a81ecef1e6bb0cdc52b267c7f7b2a7ca3357d6342a1f367f4": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"14bb3a58afd4de5391fe3d71ef0a975c6c0019433230b9c68eac1ea3cd6fd759": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"admobileapps.new30apkfi|c3f924aa51b72a4d12afa3daf1fce51d36fad0ee53547202b5e4da6b4a2c042e": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ddab07eca7773a432ac97c24dea032ec796fd4b3438b5396b351cba180513034": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.bubume.drama|eebd4e7a2c0c9ece53e5b09d489484d7288d840376773c848fb47fe250c99210": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"1d8d041d2319560b6153f9bf139e79c4230f5dfbce61fccebeda1b1492fdee5a": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.stockity.trading|4ebb159d2a127587874a752aa694f31bf4ab35401c4a324eea4f9adc9c5c73ea": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"37b70c7eb71748120bc5960068bdc16adf3964138bc4a91da5343477766cb230": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.tn.light.speed.hero.vice.town.rpg.crime.city.fighting.open.world.games|921ebaceb99c5e0da754232d6fd126c5df0e59c4e25327a130da600d7af57aba": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"5da17db0f9ead4a7f2e6c9aa82d42cf11e344a43743b10ea1f7473a3c8e54475": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.dinesh.browser|1cda7df64efeebc3c069d26b7339c359cfee57481674b13446062e82272bb311": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"d8426a2261cbc695e9d06dd7e6c942078231e3e15afed38155db5ad3598b5801": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.game.fsworld.nearme.gamecenter|708a6de6118456e4c0cf83016bc7426a7a2f5d12ee2de6348e6c60f2953500eb": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"92345d932d6dd0f335168a03ad4a74b65ceaad74e01ef7dcf10b523401c46f2b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.kjh812.iv_calculator|227b9d9e9aaf0451c4798cbc2464c6199f59b2c0d7904b93c21d1862958969d9": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ab2d8fba6e3284742486a7bc7792fc3e88190cda0aa002767bbe800c694f86a5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"au.com.marketingmelodies.storeplay|eeb86be1852a2cc2b1e36db60520b51b78f1ddb3a20b4308298a3d9c00588a60": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"1cbe72e723e8c465b30d5313b2a911e028c5b77195ae9f5ed12efb507034883f": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.lemon.lvoverseas|-": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ff59422484ad1ceefa94cb61dae9a5c62f64d996026157238995113c12a9ec17": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.candle.satisfying_makeover|80fadb3241d3084163079a7e988cb4ec4155fae099ca38cea9f53d0f26d0e42e": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"bd78be4582c6242c5c7e42d4121816ca272d62c3078106d0a6a3fc57053c11bd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"mml.studio.piano.musicgame|80fadb3241d3084163079a7e988cb4ec4155fae099ca38cea9f53d0f26d0e42e": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"0378ab77467b480e741d7a4d0464c18be752d30b1023ecee632e8ca517a5d400": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mppdigital.app|ee1985c95f18fdac08b8b196817928fbf0b4ea53abd7e6f6e32d573b153fe2fa": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"d0d30c2717ece784ef398d7b9d62f20349316d7b2d53517e0775eabf7a38633d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.candle.extreme_car_rush|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ef95f08a252e222c6a6b9f03cd92fb73e741ffa184538046fb3b8513260fe5c2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.xgame.trafficmoto|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"54d932deaed826b905895b9009830f3ee8b7bd099da97ef6fe264ebfe5a19e0e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.toypop.ru|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"d667f7f7deab3f5619161fb2be44863e0e7ae149f00e9abe634ec08577e21665": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.yup.bank.digital.kartu.kredit.debit.pascabayar.pinjaman.investasi|a64298a42e461f1c9f2dff41911ff1ba14a846a8d94fee8fd5f5921470ad8772": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"84651d0f9ae87658f9acdbe5fc58589bbbdecb53571795ef46a9d4d6262c3270": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.fdghb.garlic.birds|7e2c03a1ff1b8883ea449ba3221dd9dcf267ef9cb21445773c12c064d6a4a28f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"6a52e6c4391eea79ed7f8ea4099d36867b52f6f02738dec09a59b165a4539745": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"tap.coin.make.money.online.take.surveys|2578d1316035ef6d6f9bcc44d237031bcdab5d168a02905dd1f0989c3d08c6b6": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"b8a0f3caa9f49f29d86554531cf9219181a5ce8769924f3a480341e1c58c4c83": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"ua.com.streamsoft.pingtools|c3181985ce6f5532babf93c94b2675b05b5cb2e80de231ab1356e2ab027038d2": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a906f5dfdd3cd147a9d3fa8b3800800636b01e211b0e9e427a694fbc91b1d8fc": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"de.syss.MifareClassicTool|5e0381acf0b2a77ca0bf88d56e39f62e718631bff2644f36f00d8acda65a5ce2": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"d97fbd7e6fe0c5d004e64b46559ef5d2019c7fb66a07fbb98996bad9a180d121": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.pradhyu.alltoolseveryutility|098fd89ed05c08c42dae2fbdb7bb4ee58835ff8c42d0c38daa048e443bbacbce": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"4e699ddea1852aa16be6e25333845ade78c8685786679c47343858a49dab92b4": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.danfoss.koolapp|8022ed3da7b713a08d37c92bdfed024f4d96ff392ddbcd7d1ad3fd91e55e1152": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"7f7f4ef21fce49fca908d47d4c6788ed442738b93f544171af44d20cfe92f7cc": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

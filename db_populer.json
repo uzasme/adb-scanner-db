@@ -30,6 +30,16 @@
    "sembunyi": true,
    "ditanya": true
   },
+  "com.lemon.lvoverseas": {
+   "name": "CapCut - Video Editor",
+   "genre": "VIDEO_PLAYERS",
+   "rating": 3.547755002975464,
+   "installs": 1000000000,
+   "installs_str": "1B+",
+   "checked": "2026-12-22",
+   "sembunyi": true,
+   "ditanya": true
+  },
   "com.pdfreader.pdfviewer.fastpdfreader.pdf": {
    "name": "PDF Reader & PDF Viewer",
    "genre": "TOOLS",

@@ -1,12 +1,156 @@
 {
  "blokir": [],
  "entries": {
+  "au.com.marketingmelodies.storeplay|eeb86be1852a2cc2b1e36db60520b51b78f1ddb3a20b4308298a3d9c00588a60": {
+   "alasan": "VT 0/76, Play Store 5,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "1cbe72e723e8c465b30d5313b2a911e028c5b77195ae9f5ed12efb507034883f",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Storeplay",
+   "vt": true
+  },
   "cleaner.antivirus.cleaner.virus.clean.vpn|89c41f3cbbee051fff7c6c896f90a7a649c8dd3ac0a7d98f234dc0c02606234a": {
    "alasan": "VT 0/73, Play Store 4.86379★ 5,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "dabbb1c4a2bf7e1a6d80449568625dd3856d08ed72029b811449bb5a08877615",
    "at": "2026-12-22",
    "hash": true,
    "name": "Cleaner & Antivirus & fast VPN",
+   "vt": true
+  },
+  "co.id.lgi.mygo|d0e4857426f9c484dc85a10ea67a3cce22c2d15c2865af4d2e2cbdf2f053be2d": {
+   "alasan": "VT 0/73, Play Store 50,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "fc11f7fdb925d782c542b5951f6125a3cf3831476ecf0f3ab3317960a95bc0f8",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "MyGo",
+   "vt": true
+  },
+  "com.baliuapps.superapp|d349555fc80cfe72c0c0471d091cfed47c183c0d626d5b667fdd651e00fdafc8": {
+   "alasan": "VT 0/73, Play Store 4.478781★ 5,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "87884efdf310f8cfb27ad5d5fb0766e5a1cddf94a5eab3c81245421dca869912",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "8Super",
+   "vt": true
+  },
+  "com.beat.cat.dancing.hop.tiles.music.game|d384f5122b47261efd3134a266d488b00572bf525ee4e197cbbbc31fd9e7964f": {
+   "alasan": "VT 0/73, Play Store 4.5238094★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "3f3467aa989ac42e1dd52a71e95724f0867a69de7a01cd9b5ba9b45db78ccec6",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Beat Cats",
+   "vt": true
+  },
+  "com.calculator.hidevideo.hidephoto|e9c3421b7c3abec19fe065d553014358c39e8b5d0f8508ec58b28a3df1262510": {
+   "alasan": "VT 0/76, Play Store 4.5588236★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "d498fd5e7e1807239fa8da04b76e6e184bc286e83344dcbf3cb2e462d2853376",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Calculator",
+   "vt": true
+  },
+  "com.danfoss.koolapp|8022ed3da7b713a08d37c92bdfed024f4d96ff392ddbcd7d1ad3fd91e55e1152": {
+   "alasan": "VT 0/73, Play Store 4.69★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "7f7f4ef21fce49fca908d47d4c6788ed442738b93f544171af44d20cfe92f7cc",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Ref Tools",
+   "vt": true
+  },
+  "com.litvibes|5386dea5c02163a01fb95fbbc05550630652cf5c50a7321058abb8f7a3d15786": {
+   "alasan": "VT 0/75, Play Store 4.84★ 50,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "0f7d3037115ace985db86c4ea65053b26d852f9c3b39dda4a6f334631724d4c1",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Rigi TV",
+   "vt": true
+  },
+  "com.mppdigital.app|ee1985c95f18fdac08b8b196817928fbf0b4ea53abd7e6f6e32d573b153fe2fa": {
+   "alasan": "VT 0/75, Play Store 500,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "d0d30c2717ece784ef398d7b9d62f20349316d7b2d53517e0775eabf7a38633d",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "MPP Digital",
+   "vt": true
+  },
+  "com.pradhyu.alltoolseveryutility|098fd89ed05c08c42dae2fbdb7bb4ee58835ff8c42d0c38daa048e443bbacbce": {
+   "alasan": "VT 0/73, Play Store 4.5588236★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "4e699ddea1852aa16be6e25333845ade78c8685786679c47343858a49dab92b4",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "All tools",
+   "vt": true
+  },
+  "com.stanfordtek.pinjamduit|574e54b2dd3beed5ba06198ba78bc0b975a31b8d35adb18bb3c6bccf3b544d15": {
+   "alasan": "VT 0/73, Play Store 4.75★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "27a6caca722082c4228de50c0fff3d3444b45eebba8b149314580caf7d178371",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "PinjamDuit",
+   "vt": true
+  },
+  "com.stockity.trading|4ebb159d2a127587874a752aa694f31bf4ab35401c4a324eea4f9adc9c5c73ea": {
+   "alasan": "VT 0/75, Play Store 4.4★ 5,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "37b70c7eb71748120bc5960068bdc16adf3964138bc4a91da5343477766cb230",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Stockity",
+   "vt": true
+  },
+  "com.yup.bank.digital.kartu.kredit.debit.pascabayar.pinjaman.investasi|a64298a42e461f1c9f2dff41911ff1ba14a846a8d94fee8fd5f5921470ad8772": {
+   "alasan": "VT 0/73, Play Store 4.690909★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "84651d0f9ae87658f9acdbe5fc58589bbbdecb53571795ef46a9d4d6262c3270",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Yup",
+   "vt": true
+  },
+  "de.syss.MifareClassicTool|5e0381acf0b2a77ca0bf88d56e39f62e718631bff2644f36f00d8acda65a5ce2": {
+   "alasan": "VT 0/75, Play Store 4.5★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "d97fbd7e6fe0c5d004e64b46559ef5d2019c7fb66a07fbb98996bad9a180d121",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "MIFARE Classic Tool",
+   "vt": true
+  },
+  "gsn.game.pusoy1|08591ff0557b8c780719a203f1bd68a1c695b4dacde2dbe645997be9216f8f54": {
+   "alasan": "VT 0/73, Play Store 4.162791★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "e341f6de4529bf164acaba5f2fb75232aeef4f65d0231c3cee7d85e7b0f213f5",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Pusoy ZingPlay",
+   "vt": true
+  },
+  "jp.konami.pesam|d29e0251ecf7e15e06ad1874ee1c08213dfef3d4bce03032b181667f7389c4d2": {
+   "alasan": "VT 0/73, Play Store 4.135664★ 100,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "36f73482b77d862086a13352a12d3ae1c0a6ce8c4451563956feba4ef40f8e31",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "eFootball™",
+   "vt": true
+  },
+  "tap.coin.make.money.online.take.surveys|2578d1316035ef6d6f9bcc44d237031bcdab5d168a02905dd1f0989c3d08c6b6": {
+   "alasan": "VT 0/74, Play Store 4.0526314★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "b8a0f3caa9f49f29d86554531cf9219181a5ce8769924f3a480341e1c58c4c83",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Tap Coin",
+   "vt": true
+  },
+  "ua.com.streamsoft.pingtools|c3181985ce6f5532babf93c94b2675b05b5cb2e80de231ab1356e2ab027038d2": {
+   "alasan": "VT 0/74, Play Store 4.609442★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "a906f5dfdd3cd147a9d3fa8b3800800636b01e211b0e9e427a694fbc91b1d8fc",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "PingTools",
+   "vt": true
+  },
+  "wool.match.color.sort.jam.puzzle|e435f97c72780204f8e74bfce86327c91cdbf823dbd65684f45f46c60aaaa83c": {
+   "alasan": "VT 0/73, Play Store 4.840013★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "1c5bdd23265128923c97ac5c2a156c74250451483f754504f514cb47959a0a63",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Wool Crush",
    "vt": true
   }
  }
