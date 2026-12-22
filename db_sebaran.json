@@ -1,8 +1,116 @@
 {
 "version": 1,
-"updated": "2026-12-21",
-"laporan": 8,
+"updated": "2026-12-22",
+"laporan": 18,
 "entries": {
+"com.ticno.olymptrade|fb9d3e2e1042c358907769ddbc16e8a37e6eacd712b161c560beb4642fde7d08": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"a08b9949d4277b6a7ffc1a0ac5da71809032eadc1fc3df56114db0643fdd653d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.realguitarsimulator.learnguitar.playguitar.simplyguitar.tabsandchords.musicband|d68a425b6d1f0ba1e44bdd5c7fb9ff8f407808602e9db2b2b535738ca33de5e9": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"b34e7def327209aeaa5bcbc4949345725948cb37801025a22015b17c1f99fbce": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"cd11157c7a8b1d5d41e09644ed4be69f68f1042131020afcefefc0df7cbda7d6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.puzzlegames.puzzlebrickslegend|-": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"d499952d18028d5d97c9f93b4cd8a0f6d69319a1594b10a1c323a5a709247c5d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.xgame.crazypizzadash|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"65f904e0541ece05a8756349159e22c87b20606d36658c57c167a43a0cb2cf58": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mfty.perrmaa.mi|5b8f91a0d86262d6938c8d8eeb8ba381dd90b670a3f7c49ddac98bf5da82004d": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"8bc64ca95309d23eca48231977b81cc730a998ec5978d13b809c44d610f12736": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"org.sabda.alkitab|8df58931fe367e459f6744851303ae7684ce908d7511c2fef7cf85dd06ecf786": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"374c393dca19faec2fc9c1fae0e3597459368055997c487feca36f07676aa341": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.fpl.sweet.dessert|df90e3ee7b898b9cb4a9819af290b670c9bbb74d3fdbde6d7f84fd582953d1bb": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"87b5c2aa94460f03e53b568e64212d22d587382323eb6b378b8dbc54525ab64e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.unilever.dtt.id|0d8ab67471d70d37478a6d93bd1dbcb830d49b79e8c768cc6b71da4943e2b7a2": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"c68801029ae52ccc1309525fac6226cba7775122c0cc86099058af66e0881e67": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "com.pwaservice.modsforminecraftpe|8c03e59da21f08c6878004a03a84e696be2533a7bbbcec7e4ff6278c6d38fa8b": {
 "n": 1,
 "inst": 1,
@@ -95,6 +203,18 @@
 },
 "a": {
 "caadb7682d8650475052c260427e558fc17871a282404f161b7cca87f76701a4": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"cleaner.antivirus.cleaner.virus.clean.vpn|89c41f3cbbee051fff7c6c896f90a7a649c8dd3ac0a7d98f234dc0c02606234a": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"dabbb1c4a2bf7e1a6d80449568625dd3856d08ed72029b811449bb5a08877615": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

@@ -1,7 +1,16 @@
 {
- "version": "2026-12-19",
- "updated": "2026-12-19",
+ "version": "2026-12-22",
+ "updated": "2026-12-22",
  "entries": {
+  "antivirus.virus.cleaner.clean.vpn.booster": {
+   "name": "Cleaner Antivirus VPN Cleaner",
+   "genre": "TOOLS",
+   "rating": 4.8069610595703125,
+   "installs": 0,
+   "installs_str": "Cleaner + Antivirus + VPN company",
+   "checked": "2026-12-22",
+   "sembunyi": false
+  },
   "com.document.reader.pdfreader.pdf": {
    "name": "PDF Reader & PDF Viewer",
    "genre": "PRODUCTIVITY",
