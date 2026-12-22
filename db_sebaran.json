@@ -1,7 +1,7 @@
 {
 "version": 1,
 "updated": "2026-12-22",
-"laporan": 18,
+"laporan": 20,
 "entries": {
 "com.ticno.olymptrade|fb9d3e2e1042c358907769ddbc16e8a37e6eacd712b161c560beb4642fde7d08": {
 "n": 1,
@@ -215,6 +215,30 @@
 },
 "a": {
 "dabbb1c4a2bf7e1a6d80449568625dd3856d08ed72029b811449bb5a08877615": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"gsn.game.pusoy1|08591ff0557b8c780719a203f1bd68a1c695b4dacde2dbe645997be9216f8f54": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"e341f6de4529bf164acaba5f2fb75232aeef4f65d0231c3cee7d85e7b0f213f5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.dominoQQ.desktop.id|2170e5a0c30c96b80feee65c348bbb211cc6d4fc8713b2c313f5bfd773ac8882": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a57f5881bcfa584fb56d1b8c9ddae55d683bd00d280531e4144b478d7ec20b51": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

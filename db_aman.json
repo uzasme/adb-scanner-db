@@ -1,4 +1,13 @@
 {
  "blokir": [],
- "entries": {}
+ "entries": {
+  "cleaner.antivirus.cleaner.virus.clean.vpn|89c41f3cbbee051fff7c6c896f90a7a649c8dd3ac0a7d98f234dc0c02606234a": {
+   "alasan": "VT 0/73, Play Store 4.86379★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "dabbb1c4a2bf7e1a6d80449568625dd3856d08ed72029b811449bb5a08877615",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Cleaner & Antivirus & fast VPN",
+   "vt": true
+  }
+ }
 }
