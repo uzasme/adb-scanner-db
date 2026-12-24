@@ -1,7 +1,7 @@
 {
 "version": 1,
-"updated": "2026-12-22",
-"laporan": 78,
+"updated": "2026-12-24",
+"laporan": 102,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -936,6 +936,294 @@
 },
 "a": {
 "7f7f4ef21fce49fca908d47d4c6788ed442738b93f544171af44d20cfe92f7cc": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.littlebit.phone|4c64709d85fd95a4220fbc44e2d7d4b4d62bdf9650f24ef5512e83b5d8a392f9": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"e5a051d39a38c3b4c6f4f01ccfb7d8be47e93e2a868d3a52fc795ff1248fd849": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.messages.chat|abc1f4984d1a3bca9029ea9155963858e4a86d10d611c3217e7226a35f3492f0": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3a9a667e51588c6d2f587877d2e7816dcb01bf6c7a1f21c0048a48d58ff7cf13": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"freecall.phone.free.call.wifi.calling|f4b529a93c7074b449eac3972798f3bbde202bb08704de7f4b6c2d0d7448f593": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c6114f5058bc943897868d4c2614ed7bba0740f83d2c5ffc1f5c54992e3065d1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.brave.browser_beta|9c2db70513515fdbfbbc585b3edf3d7123d4dc67c94ffd306361c1d79bbf18ac": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"632c63c66ebaa8ce2448530e63dbfe6354662d56eb7ff4709f2652dda9cbdd43": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"find.out.hidden.objects.seek.puzzle.games.free|b8b0af9ee6dcc6a2ca5383d75f7ef10f4fa5ebc277b9ade564f209e84a175d39": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3e3249642d5517288e28103bc9a7b3763c54db2d8775499604c2754e74825b43": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.abi.foodpop|c1c426fd0ed225f82a8d27d00fe677828e38c344642fe26881a886f43c7e942b": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c7afaaac0c840f563416a528b9df6e28e365b9d2fdde3c2e7a9485a38f85d713": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"math.puzzle.games.crossmath.number.puzzles.free|7b6a339bcc71298939c87de5e8e58ddbda953959376bdd84bba4c3250b906dff": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"93ebfbc7ba273b41e86b495bf4e9a13f03b17e0af9a5f46151bd05da17618b87": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"dk.tactile.mergetavern|a2a26e0bd9d69a25063f7ffe9adc3bb72cce665d5882d0ca713276aeecef5231": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"697b86fc88145c346dfee7a27849983d88c470ef410d37e5154e412d40360136": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"find.difference.spot.differences.hidden.puzzle.games.free|e4c5dd19cee8dca8717cd0345c33801ef722e40ba584cd2ae01475997b21b459": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"cab9a02daf7165912de349640fe48ae12d2c6db9b8466135fa72480df7cd95f7": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.easybrain.jigsaw.puzzles|252bfedf7f4c3b5fdefb1941ea343b94c0e0b76d7b1ef79993fbc464cd6a3ebe": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"505d7d86f30773c0f2e3aa132c4c2d029b30cc9127479637bf9ca2d14885ce27": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.unicostudio.braintest|58d412d7637cce38206625355946ee5f001860a657a9341a2121a85dee909c8e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f9c5e4f92f0238900d39195e69b6fe876ac78229a5ddd4dc6f907f1df4e46fe2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"lm.msgrestore.app|224fc1a52bda880e403fb8183f2b9fbf149fb32e61374a84206b49eaed8c93a6": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"ae1c2b773cd4bc736255a96a80b168b6c40d32bf45b1e7353e865ddd6650c031": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.dialpade.caller|519ff52c1cd9a2455b535f20435ac6afea9ba2bb228115e3471b11b314ae9268": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"b5f4cf56129f744b1343dfb66da22dd8e21e670f6c50ee6b9702aa2658a13e33": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"org.thunderdog.challegram|eb801a303294ba02a84d030ebb1216c438ac985ad4b89208e32d7a7190dcdd33": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"2dbca96e8f0a73f223fa795f7edd5fd655134802f371a19f491b9d927f27968b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.andreneubert.airace|787264041810699597343eb79f1b074c15896a8277ccdf17fb8caf93dd5e4bb2": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"25532d84b121cbf2198143481dd212953d4f09db15e5f43a379107d7515cebae": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ea.game.nfs14_row|065cd95164c8c9bb8186787cb3432bc8a4d254cbdfa50516367a544224bc681a": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"2824d49978803717507a27368b673c4f1fcbe03c9e6acc9a92069283cd3c88a6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.vectorunit.purple.googleplay|66b46a40a5647e9e514daaad03eb9467601c7329414f6a146db485a86ea4d124": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"1fbd5ed77e59e588149bf98b83527aa39713a83e06ff254c23ad86fe1828f830": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ai.photo.artstyle.creator|7c6801e0c959c933b820d34e022e13b3346db23cfb5eaa06d44bc89ed8642f11": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"0d2d38b732b6530fd04aea876c0bf585962b7ff05403d497a22704c8a09955dd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.netease.dfjssea|795a8547cd645e46df1521af6b3fdd45a4a73d1c8a6843a576591b6e9cd0d336": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"2b96f83699e52db916d6106e311bcc437dad2d69fbeb22ca01f97cd4e32c95f1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.vnggames.totalfootball|3af87f239aa9f009e6aa1f8f65a5e637b839dd05af0331a0fe25468128629ef9": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"49ee9cf241fc26bb43a028931b064adc0e26586e0af3099dcf93daeddb525d89": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.miniclip.footballstrike|5bee86eda78132ef1f5610e153ca3f20ba71fb8ea2c3de147a5ee65bc0d22405": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f69434c75882b6e85604e0b46f657d536416ac72236cd9f6b639feb05c928fa2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.miniclip.minifootball|0022a9055ee6b47721d82dabd5fbba19de329a4094c3e6d15506a2864b12b8b1": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"acc3196a93df50012f20d85d9813b6ef03c6b12965c6134f1951bff3903ebe29": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.gamebasics.osm|c578ef3015f5f26f0b160c9918013d95d2b12491ce53b3558d3551a0d2996a65": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"8059ab5bc443c4a3ebe95adca197566b20c6255347848ffea85d809a3c546213": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.netflix.NGP.FootballManagerMobile|363863596ea99241eb71b1a985553aa604de3ea3c5f0c546742390e682164e6b": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"04985f708b8c68b8cc8df082a6d030ef7965dd119717c6b40305aa7953abfbe5": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

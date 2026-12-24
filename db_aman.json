@@ -20,7 +20,7 @@
   "blockpuzzle.puzzlegames.classic.neon|72f710c04b63d512919883f196574f21245be8da88bed228cbfc3dabdb5969af": {
    "alasan": "VT 0/75, Play Store 4.57★ 100,000+, dipasang via Google Play Store, hash bersih",
    "apk": "c3b24429bd80a66f23919b684f5ba6d524a380bfb55671d9a76679ca5aa19b9b",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "Block Puzzle",
    "vt": true
@@ -28,7 +28,7 @@
   "blockpuzzle.wood.legend.jewel|18176929c2e09cf23ef7f0c377e47036d3a38a258ddad727313886b8e1fb0203": {
    "alasan": "VT 0/74, Play Store 4.437722★ 5,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "69f14b05f685dc672fb5157a8cfb07517af389ec2a4aa0fa440e93600f9bd57a",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "Wood Puzzle 3D",
    "vt": true
@@ -47,6 +47,14 @@
    "at": "2026-12-22",
    "hash": true,
    "name": "MyGo",
+   "vt": true
+  },
+  "com.abi.foodpop|c1c426fd0ed225f82a8d27d00fe677828e38c344642fe26881a886f43c7e942b": {
+   "alasan": "VT 0/74, Play Store 3.58★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "c7afaaac0c840f563416a528b9df6e28e365b9d2fdde3c2e7a9485a38f85d713",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Foodie Pop!",
    "vt": true
   },
   "com.abp.chess|fbdd84e188ba79ee636406cb853ccf66510e615488dd6e21901695a0789e85de": {
@@ -81,12 +89,36 @@
    "name": "Calculator",
    "vt": true
   },
+  "com.chess.offline.game|fbb16be927f1f30fe5fc318c72eeb4902c6334c42f226f38f673257263073e1b": {
+   "alasan": "VT 0/74, Play Store 4.2★ 1,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "f9cc11fb0ca3c8164b18bf88fe35e24a57ea48b1d9b5e0850b2b8c7e22c39bbe",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Chess",
+   "vt": true
+  },
   "com.danfoss.koolapp|8022ed3da7b713a08d37c92bdfed024f4d96ff392ddbcd7d1ad3fd91e55e1152": {
    "alasan": "VT 0/73, Play Store 4.69★ 1,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "7f7f4ef21fce49fca908d47d4c6788ed442738b93f544171af44d20cfe92f7cc",
    "at": "2026-12-22",
    "hash": true,
    "name": "Ref Tools",
+   "vt": true
+  },
+  "com.ea.game.nfs14_row|065cd95164c8c9bb8186787cb3432bc8a4d254cbdfa50516367a544224bc681a": {
+   "alasan": "VT 0/73, Play Store 4.3825645★ 100,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "2824d49978803717507a27368b673c4f1fcbe03c9e6acc9a92069283cd3c88a6",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "NFS No Limits",
+   "vt": true
+  },
+  "com.easybrain.jigsaw.puzzles|252bfedf7f4c3b5fdefb1941ea343b94c0e0b76d7b1ef79993fbc464cd6a3ebe": {
+   "alasan": "VT 0/73, Play Store 4.771741★ 100,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "505d7d86f30773c0f2e3aa132c4c2d029b30cc9127479637bf9ca2d14885ce27",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Jigsaw Puzzles",
    "vt": true
   },
   "com.glob.antitheftalarm|a166a207af3efab500a7bca66b95624b04c213ce08aac4cae33b8fec7c607d39": {
@@ -98,11 +130,19 @@
    "vt": true
   },
   "com.jacobstinson.chess|da698e12105e58933024454860050336b40581ad0593709fc7f1791433b60d07": {
-   "alasan": "VT 0/74, Play Store 4.4761906★ 10,000+, dipasang via Google Play Store, hash bersih",
+   "alasan": "VT 0/74, Play Store 4.65★ 10,000+, dipasang via Google Play Store, hash bersih",
    "apk": "3633c142ebba56000d7b5c8c6b9f7664a820efaa3d94589f7a66eb4a332abaa0",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "Chess",
+   "vt": true
+  },
+  "com.littlebit.phone|4c64709d85fd95a4220fbc44e2d7d4b4d62bdf9650f24ef5512e83b5d8a392f9": {
+   "alasan": "VT 0/73, Play Store 3.86★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "e5a051d39a38c3b4c6f4f01ccfb7d8be47e93e2a868d3a52fc795ff1248fd849",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Talk",
    "vt": true
   },
   "com.litvibes|5386dea5c02163a01fb95fbbc05550630652cf5c50a7321058abb8f7a3d15786": {
@@ -116,7 +156,7 @@
   "com.mobilityware.blockpuzzle|6b3e07a91054cdb57a81274899b117526fc73faeb195c68c3fb729ce58fb0608": {
    "alasan": "VT 0/74, Play Store 4.286★ 500,000+, dipasang via Google Play Store, hash bersih",
    "apk": "a31d46db7189f5e4a80d502f8068b0699541a4af4fa7c261a6e296cc215dd64d",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "TetraBlock",
    "vt": true
@@ -161,6 +201,30 @@
    "name": "Stockity",
    "vt": true
   },
+  "com.sudoku.puzzles.free.killer.classic.fun|46a31f8b3e820fa9b13905a45fc415212e92a208df6cac849dffb0d6fe87d425": {
+   "alasan": "VT 0/74, Play Store 4.745283★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "6beeba010d9ba14dbba4e981b2aa9fa725b9fa2962bf0ef9d24d9ae74d7526a2",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "SUDOKU",
+   "vt": true
+  },
+  "com.unicostudio.braintest|58d412d7637cce38206625355946ee5f001860a657a9341a2121a85dee909c8e": {
+   "alasan": "VT 0/73, Play Store 4.7307053★ 100,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "f9c5e4f92f0238900d39195e69b6fe876ac78229a5ddd4dc6f907f1df4e46fe2",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Brain Test",
+   "vt": true
+  },
+  "com.vnggames.totalfootball|3af87f239aa9f009e6aa1f8f65a5e637b839dd05af0331a0fe25468128629ef9": {
+   "alasan": "VT 0/74, Play Store 4.4★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "49ee9cf241fc26bb43a028931b064adc0e26586e0af3099dcf93daeddb525d89",
+   "at": "2026-12-24",
+   "hash": true,
+   "name": "Total Football VNG",
+   "vt": true
+  },
   "com.yup.bank.digital.kartu.kredit.debit.pascabayar.pinjaman.investasi|a64298a42e461f1c9f2dff41911ff1ba14a846a8d94fee8fd5f5921470ad8772": {
    "alasan": "VT 0/73, Play Store 4.690909★ 10,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
    "apk": "84651d0f9ae87658f9acdbe5fc58589bbbdecb53571795ef46a9d4d6262c3270",
@@ -175,6 +239,30 @@
    "at": "2026-12-22",
    "hash": true,
    "name": "MIFARE Classic Tool",
+   "vt": true
+  },
+  "easy.sudoku.puzzle.solver.free|2851572bc1ce725e5c25e5adbc33064539dab7b7ba5d73c80dcee3a03f036354": {
+   "alasan": "VT 0/73, Play Store 4.751389★ 100,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "459ea6d2be4feffc2cbbf29f2590fc81c3c8ae9f3861921daa5ce3719d20c8b2",
+   "at": "2026-12-22",
+   "hash": true,
+   "name": "Sudoku",
+   "vt": true
+  },
+  "find.difference.spot.differences.hidden.puzzle.games.free|e4c5dd19cee8dca8717cd0345c33801ef722e40ba584cd2ae01475997b21b459": {
+   "alasan": "VT 0/73, Play Store 4.896421★ 10,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "cab9a02daf7165912de349640fe48ae12d2c6db9b8466135fa72480df7cd95f7",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Find Differences",
+   "vt": true
+  },
+  "find.out.hidden.objects.seek.puzzle.games.free|b8b0af9ee6dcc6a2ca5383d75f7ef10f4fa5ebc277b9ade564f209e84a175d39": {
+   "alasan": "VT 0/75, Play Store 4.891875★ 10,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "3e3249642d5517288e28103bc9a7b3763c54db2d8775499604c2754e74825b43",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Find It Out",
    "vt": true
   },
   "gsn.game.pusoy1|08591ff0557b8c780719a203f1bd68a1c695b4dacde2dbe645997be9216f8f54": {
@@ -193,12 +281,36 @@
    "name": "eFootball™",
    "vt": true
   },
+  "math.puzzle.games.crossmath.number.puzzles.free|7b6a339bcc71298939c87de5e8e58ddbda953959376bdd84bba4c3250b906dff": {
+   "alasan": "VT 0/73, Play Store 4.8145323★ 50,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "93ebfbc7ba273b41e86b495bf4e9a13f03b17e0af9a5f46151bd05da17618b87",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Cross Math",
+   "vt": true
+  },
   "org.lichess.mobileV2|5b624bbf9d72d318ea4f9ee3e2daeba77219e597116cb59312307aad1844945e": {
-   "alasan": "VT 0/73, Play Store 4.1842103★ 5,000,000+, dipasang via Google Play Store, hash bersih",
+   "alasan": "VT 0/73, Play Store 4.191304★ 5,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "522a8855ddb4852c78c9d378c05456a6f193a289983084cf39d8659f186207e5",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "Lichess",
+   "vt": true
+  },
+  "org.thunderdog.challegram|eb801a303294ba02a84d030ebb1216c438ac985ad4b89208e32d7a7190dcdd33": {
+   "alasan": "VT 0/73, Play Store 3.877492★ 100,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "2dbca96e8f0a73f223fa795f7edd5fd655134802f371a19f491b9d927f27968b",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Telegram X",
+   "vt": true
+  },
+  "sudoku.puzzle.math.games|5f66a7c32cb91f29de712f7dde5042658fef5a003bc266aa6d7f94896e7d1955": {
+   "alasan": "VT 0/72, Play Store 4.7125907★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "3c20633fc7b08bf8ba564680527733c80d404a053a61a0b8f396a34c0d6d47a9",
+   "at": "2026-12-23",
+   "hash": true,
+   "name": "Sudoku",
    "vt": true
   },
   "tap.coin.make.money.online.take.surveys|2578d1316035ef6d6f9bcc44d237031bcdab5d168a02905dd1f0989c3d08c6b6": {
@@ -220,7 +332,7 @@
   "woody.blockpuzzle.sudoku.tetris|230ce80cdb26e774d38f253138ea31c8d619dbe9539594d97a465b46de392816": {
    "alasan": "VT 0/74, Play Store 4.4950495★ 1,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "a4f31eb1feebbe42986f9ab772b7d5b48476e52f60f7f366cd9fd5d7252f5cd0",
-   "at": "2026-12-22",
+   "at": "2026-12-23",
    "hash": true,
    "name": "BlockPuzzle",
    "vt": true
