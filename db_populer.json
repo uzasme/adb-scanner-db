@@ -1,6 +1,6 @@
 {
- "version": "2026-12-22",
- "updated": "2026-12-22",
+ "version": "2026-12-25",
+ "updated": "2026-12-25",
  "entries": {
   "antivirus.virus.cleaner.clean.vpn.booster": {
    "name": "Cleaner Antivirus VPN Cleaner",
@@ -49,6 +49,24 @@
    "checked": "2026-12-19",
    "sembunyi": false
   },
+  "com.vividshort.drama.vivid": {
+   "name": "Dot Drama: Binge Short Stories",
+   "genre": "ENTERTAINMENT",
+   "rating": 4.41689395904541,
+   "installs": 10000000,
+   "installs_str": "10M+",
+   "checked": "2026-12-25",
+   "sembunyi": false
+  },
+  "galleryapp.picturelock.gallerylock.albums": {
+   "name": "Gallery - Photo Gallery, Album",
+   "genre": "TOOLS",
+   "rating": 4.340000152587891,
+   "installs": 10000000,
+   "installs_str": "10M+",
+   "checked": "2026-12-25",
+   "sembunyi": false
+  },
   "jp.ne.ibis.ibispaintx.app": {
    "name": "ibis Paint X",
    "genre": "ART_AND_DESIGN",
@@ -58,6 +76,15 @@
    "checked": "2026-12-19",
    "sembunyi": true,
    "ditanya": true
+  },
+  "smooth.readpdf.com": {
+   "name": "Smooth PDF-Read PDF",
+   "genre": "BUSINESS",
+   "rating": 3.3469388484954834,
+   "installs": 500000,
+   "installs_str": "500K+",
+   "checked": "2026-12-25",
+   "sembunyi": false
   }
  }
 }

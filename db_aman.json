@@ -36,7 +36,7 @@
   "chat.delta|355be2c38ec67383c102fbe03e84c4bc3e6f8906f8d366914f84528208132aee": {
    "alasan": "VT 0/74, Play Store 4.36★ 1,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "be3f33b49ef76cb59e382a201ebef776b7fec3f66a79adde6c7c6cdf40544956",
-   "at": "2026-12-24",
+   "at": "2026-12-25",
    "hash": true,
    "name": "Delta Chat",
    "vt": true
@@ -289,6 +289,14 @@
    "name": "Pusoy ZingPlay",
    "vt": true
   },
+  "io.socialgamesonline.mundoslots|0f2ef5aee6a26927c985fc919fc389d19c1b222115806594b78ebc3408150fd5": {
+   "alasan": "VT 0/73, Play Store 4.25★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "04ea2bfaa038375327347621aa491306bdb067328e43e3a98333452d60790216",
+   "at": "2026-12-25",
+   "hash": true,
+   "name": "Mundo Slots",
+   "vt": true
+  },
   "jp.konami.pesam|d29e0251ecf7e15e06ad1874ee1c08213dfef3d4bce03032b181667f7389c4d2": {
    "alasan": "VT 0/73, Play Store 4.135664★ 100,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
    "apk": "36f73482b77d862086a13352a12d3ae1c0a6ce8c4451563956feba4ef40f8e31",
@@ -303,6 +311,14 @@
    "at": "2026-12-23",
    "hash": true,
    "name": "Cross Math",
+   "vt": true
+  },
+  "org.fossify.gallery|affdb124d3f4720c2f98dbca9eacba0514fba4306e20a2786c861c3c0d6ff292": {
+   "alasan": "VT 0/74, Play Store 4.4117646★ 1,000,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "e8c6b3100a94f2807e99b71d1b98edf6d3ac5ca88fbcc09f966e18aa47b8d7ad",
+   "at": "2026-12-25",
+   "hash": true,
+   "name": "Gallery",
    "vt": true
   },
   "org.lichess.mobileV2|5b624bbf9d72d318ea4f9ee3e2daeba77219e597116cb59312307aad1844945e": {
