@@ -47,7 +47,8 @@
   "premium.gotube.adblock.utube": {
    "tier": "kuat",
    "reports": 1,
-   "first_seen": "2026-12-26 11:46:30"
+   "first_seen": "2026-12-26 11:46:30",
+   "certs": []
   },
   "smooth.readpdf.com": {
    "tier": "kuat",

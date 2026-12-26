@@ -1,7 +1,7 @@
 {
 "version": 1,
 "updated": "2026-12-26",
-"laporan": 123,
+"laporan": 129,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -12,6 +12,20 @@
 "a": {
 "cd11157c7a8b1d5d41e09644ed4be69f68f1042131020afcefefc0df7cbda7d6": 1,
 "0608b4555cbbd82597ae2baddb7a604507731206b1888acab6a27db16504591e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.miui.mediaeditor|c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+"n": 2,
+"inst": 1,
+"b": {
+"redmi": 1,
+"poco": 1
+},
+"a": {
+"d430bdc7db4f10d8e3c46da3f6898ce8a612e47c7f3b713f1189e4cbc6e350f3": 1,
+"9c4aab0716596e3d90e14543bd373083b3660c0ee40b0347a96d67b5847e34b4": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -79,6 +93,19 @@
 "a": {
 "c69ec6be0c1d15ea2feec416a1f8f2199ac9739ad7a25343e5131fa7fe48cfd7": 1,
 "dd21cd0a2c4accf2c3f9f2c933048f9aa9e008d294a5cbe18e94be294b87b7bd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.niaga.phonecheck.bengkel|40619d0ddf97e87ec8bcd58aa6507b60fb1e2c213e851288d627d09c31a67a5d": {
+"n": 2,
+"inst": 1,
+"b": {
+"samsung": 1,
+"poco": 1
+},
+"a": {
+"6c58a00cd342ad34efcfd68503c6a516dad73f3360f366540076132b0c7c8a2c": 2
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -235,18 +262,6 @@
 },
 "a": {
 "79e3a88d012c4777902371dad1f8c575f7c6371a6f5a3cc436d3cb3ed88e6882": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
-"com.miui.mediaeditor|c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
-"n": 1,
-"inst": 1,
-"b": {
-"redmi": 1
-},
-"a": {
-"d430bdc7db4f10d8e3c46da3f6898ce8a612e47c7f3b713f1189e4cbc6e350f3": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -1415,14 +1430,74 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
-"com.niaga.phonecheck.bengkel|40619d0ddf97e87ec8bcd58aa6507b60fb1e2c213e851288d627d09c31a67a5d": {
+"com.nf.snake|fefa4a0d3813f4179c35715acef6eaf08e3f7206117354928b70a38c7c877553": {
 "n": 1,
 "inst": 1,
 "b": {
-"samsung": 1
+"poco": 1
 },
 "a": {
-"6c58a00cd342ad34efcfd68503c6a516dad73f3360f366540076132b0c7c8a2c": 1
+"03ce5d8cd49d58e9601219ae19a9cc5678cd308570decf1bdebb0e6cace13af4": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mi.global.pocostore|aa27d8c73e47b025dd262904668f164f5a725db9a62b3910dd5a46753a9bff9a": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"5b3df6ddb3d40a851ef3b19c4d507abf90c64b0fbd17c208610d19fbdc165194": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.miui.compass|c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"c4389a5e444e32d585854b88cc7b7237f017c92290cbe058d30987eaba104ead": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mi.global.pocobbs|9a41ce99120bf4722a92d0417b936e54f661846603abf9e4f2518467e271a2bc": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"a972a32f4f33207510a9a1294a04afa80bb7c45f74d1629ad8ae8df924676c46": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ss.android.ugc.trill|-": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"07dd746aa95f88364cdec1469373b08b000240e4b43460659fd2dcdb339ebf31": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.preff.kb.xm|a4e8e39d8936da1c1a94e29c8782fb609455bc4b9a61c00c1cfa912ab3e61a1c": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"49622bea7f1dbd89f776a6631fc2d4f9938e5ea587d34542ea551c0aab15a556": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
