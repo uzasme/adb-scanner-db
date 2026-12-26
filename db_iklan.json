@@ -1,6 +1,6 @@
 {
- "version": "2026-12-25",
- "updated": "2026-12-25",
+ "version": "2026-12-26",
+ "updated": "2026-12-26",
  "entries": {
   "antivirus.virus.cleaner.clean.vpn.booster": {
    "tier": "ringan",
@@ -35,17 +35,25 @@
   "com.vividshort.drama.vivid": {
    "tier": "kuat",
    "reports": 1,
-   "first_seen": "2026-12-25 09:47:03"
+   "first_seen": "2026-12-25 09:47:03",
+   "certs": []
   },
   "galleryapp.picturelock.gallerylock.albums": {
    "tier": "ringan",
    "reports": 1,
-   "first_seen": "2026-12-25 14:43:54"
+   "first_seen": "2026-12-25 14:43:54",
+   "certs": []
+  },
+  "premium.gotube.adblock.utube": {
+   "tier": "kuat",
+   "reports": 1,
+   "first_seen": "2026-12-26 11:46:30"
   },
   "smooth.readpdf.com": {
    "tier": "kuat",
    "reports": 1,
-   "first_seen": "2026-12-25 14:43:54"
+   "first_seen": "2026-12-25 14:43:54",
+   "certs": []
   }
  }
 }

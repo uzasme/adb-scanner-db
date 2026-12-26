@@ -1,7 +1,7 @@
 {
 "version": 1,
-"updated": "2026-12-25",
-"laporan": 116,
+"updated": "2026-12-26",
+"laporan": 123,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -25,6 +25,46 @@
 "a": {
 "68d9e0a85fcc324a0224d7f66543cb8a975257908f142994f4c5f35fc03fb82d": 1,
 "fe6b88fb7192648e0e32a254b53795a89f5bd6d0408c10a2f344c914fbc48c44": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.daily.playlet.drama.adtv|da0a52230774237a81ecef1e6bb0cdc52b267c7f7b2a7ca3357d6342a1f367f4": {
+"n": 2,
+"inst": 1,
+"b": {
+"oppo": 2
+},
+"a": {
+"14bb3a58afd4de5391fe3d71ef0a975c6c0019433230b9c68eac1ea3cd6fd759": 1,
+"04288f4d854bd5c409ba0a4515571334bf9c77b933dda562db4d02cb062bc580": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.niaga.filemanager|40619d0ddf97e87ec8bcd58aa6507b60fb1e2c213e851288d627d09c31a67a5d": {
+"n": 2,
+"inst": 1,
+"b": {
+"samsung": 1,
+"vivo": 1
+},
+"a": {
+"0d3e0fcd6a8a6dad5daab4ae4a50d99173825b7944d960200803b072b192487c": 1,
+"31169163fcaca45580b85841ce3d5c12300647950fdbf618a28dc5230fca392e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"org.kde.kdeconnect_tp|253294c684d4c231c45a2b9211dfaa01104562738b62a09dbfb71450b8a666f4": {
+"n": 2,
+"inst": 1,
+"b": {
+"samsung": 1,
+"vivo": 1
+},
+"a": {
+"6e1c2fcfa39dca5f51c231239f14f72186ead61b9ed44b28bc8fed93fb61d8c4": 2
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -679,18 +719,6 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
-"com.daily.playlet.drama.adtv|da0a52230774237a81ecef1e6bb0cdc52b267c7f7b2a7ca3357d6342a1f367f4": {
-"n": 1,
-"inst": 1,
-"b": {
-"oppo": 1
-},
-"a": {
-"14bb3a58afd4de5391fe3d71ef0a975c6c0019433230b9c68eac1ea3cd6fd759": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
 "admobileapps.new30apkfi|c3f924aa51b72a4d12afa3daf1fce51d36fad0ee53547202b5e4da6b4a2c042e": {
 "n": 1,
 "inst": 1,
@@ -1183,18 +1211,6 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
-"com.niaga.filemanager|40619d0ddf97e87ec8bcd58aa6507b60fb1e2c213e851288d627d09c31a67a5d": {
-"n": 1,
-"inst": 1,
-"b": {
-"samsung": 1
-},
-"a": {
-"f22e8f50e691abf1574160998e25b54243976258d1dcc704dd9c2c343053be9a": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
 "com.vegas.casino.slotmachines|5cb6752546936bff6231079b5dba1b27a2801c63ed96b1bd037c2297a53f288e": {
 "n": 1,
 "inst": 1,
@@ -1291,18 +1307,6 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
-"org.kde.kdeconnect_tp|253294c684d4c231c45a2b9211dfaa01104562738b62a09dbfb71450b8a666f4": {
-"n": 1,
-"inst": 1,
-"b": {
-"samsung": 1
-},
-"a": {
-"6e1c2fcfa39dca5f51c231239f14f72186ead61b9ed44b28bc8fed93fb61d8c4": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
 "smooth.readpdf.com|e1b75e06726726f1dada197ab8e5de4c8d0ef2c60cf7f15c2e58a8f0aa68e702": {
 "n": 1,
 "inst": 1,
@@ -1395,6 +1399,90 @@
 },
 "a": {
 "5d01fd464a3c8075599e3e8981b6fd835bf0645cae5516f033c249308190838d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
+"n": 1,
+"inst": 1,
+"b": {
+"vivo": 1
+},
+"a": {
+"b0c59b8bd2d69a60796e1b8b951cd399c4ac94a93c679443408e574ca0c20097": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.niaga.phonecheck.bengkel|40619d0ddf97e87ec8bcd58aa6507b60fb1e2c213e851288d627d09c31a67a5d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"6c58a00cd342ad34efcfd68503c6a516dad73f3360f366540076132b0c7c8a2c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.manoj.motivation.block.trace|f5340561a10ef1a0a8fa000257b782f9f35c021d01a7fbc2d677525aaafb03dc": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"87f9f3364d2fb316dcdf0cbfb646d0e9c4690a8f578d74c0359c6a7542c76a6c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.poke.bag.pockete.drama|59be2dcac43bba4f457cd894994986f5ecc5c579f707a78474edca47c10b3984": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"8d15855080fe071489ba0f05cce98b44471ba502f91118784b8bda8db08a642d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.heytap.quickgame|91ae9db40410d35ca09a933e2d6c8c34ef34443980d968c52f012555f76137a1": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"5bd0ff6c4485d38e6641805c362fdd866e6a838e0fcbccf0a5f79c6c53868f65": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.pixeltaprush|177ba3b746e1acd1724b45f00b6da66580bc4969f677459488734df638dbbb08": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"dba97f35c78d3dd51bb1c036d967824363906769a3c7832e40204323704463b9": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.short.luckydramas|f79aef0c8fe7e7f0114507498494a214c1d818a5dc1489b8000133e81cd0af1c": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"1f3ef6ccdcef50f958f90fa7b0965d4f210291d1fb5b019be8aa6df0d8d56858": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
