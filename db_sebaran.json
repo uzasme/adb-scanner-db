@@ -1,8 +1,23 @@
 {
 "version": 1,
 "updated": "2026-12-28",
-"laporan": 140,
+"laporan": 143,
 "entries": {
+"com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
+"n": 3,
+"inst": 1,
+"b": {
+"vivo": 1,
+"oppo": 1,
+"poco": 1
+},
+"a": {
+"b0c59b8bd2d69a60796e1b8b951cd399c4ac94a93c679443408e574ca0c20097": 2,
+"a52bebad63c13ccd0a5fad78f07a9893568d8a0eebc9f14d91650e94c1a84a11": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
 "inst": 1,
@@ -93,20 +108,6 @@
 "a": {
 "c69ec6be0c1d15ea2feec416a1f8f2199ac9739ad7a25343e5131fa7fe48cfd7": 1,
 "dd21cd0a2c4accf2c3f9f2c933048f9aa9e008d294a5cbe18e94be294b87b7bd": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
-"com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
-"n": 2,
-"inst": 1,
-"b": {
-"vivo": 1,
-"oppo": 1
-},
-"a": {
-"b0c59b8bd2d69a60796e1b8b951cd399c4ac94a93c679443408e574ca0c20097": 1,
-"a52bebad63c13ccd0a5fad78f07a9893568d8a0eebc9f14d91650e94c1a84a11": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -1560,6 +1561,42 @@
 },
 "a": {
 "1f3ef6ccdcef50f958f90fa7b0965d4f210291d1fb5b019be8aa6df0d8d56858": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"gov.kementan.psp|41955136565c796fdaf94ac8f7ba8899a04a75d6b7df55a9c2f0e7122c5cac9d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"9e0bff638b398ed49ca9240dea4dd176da5149cd70258db226b8748205bfdd41": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.pupukindonesia.rmsandroid|32b3144cdcd77389f451716b115c1fa5e6bd482398890294dbcf943d4d274676": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"ffd4225b1d4bfabfae9948712250863829a0217cacf36dcfa2c394d9bb3a26d7": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.andi.waktusholatdankiblat|7a3f34344be073dcace0839539d70be212a98268d731fb499abd3037120c38de": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"8cd05fb68159d489933c646ce6264bf4ec6312eb9c1f86f8ac69b6702d0a7154": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"

@@ -1,5 +1,7 @@
 {
- "blokir": [],
+ "blokir": [
+  "com.mi.global.pocobbs|9a41ce99120bf4722a92d0417b936e54f661846603abf9e4f2518467e271a2bc"
+ ],
  "entries": {
   "app.traced|4b2e2fb21453b73b3b8e5673276259554c963ad1be32d03e2a115cc8a9b40c9b": {
    "alasan": "VT 0/73, Play Store 4.5347314★ 100,000+, dipasang via Google Play Store, hash bersih",
@@ -217,12 +219,28 @@
    "name": "Snake Zone.io",
    "vt": true
   },
+  "com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
+   "alasan": "VT 0/75, Play Store 3.78★ 5,000,000+, dipasang via App lain: com.heytap.market, hash bersih",
+   "apk": "a52bebad63c13ccd0a5fad78f07a9893568d8a0eebc9f14d91650e94c1a84a11",
+   "at": "2026-12-28",
+   "hash": true,
+   "name": "Seeds for Minecraft PE",
+   "vt": true
+  },
   "com.pradhyu.alltoolseveryutility|098fd89ed05c08c42dae2fbdb7bb4ee58835ff8c42d0c38daa048e443bbacbce": {
    "alasan": "VT 0/73, Play Store 4.5588236★ 1,000,000+, dipasang via Google Play Store, hash bersih",
    "apk": "4e699ddea1852aa16be6e25333845ade78c8685786679c47343858a49dab92b4",
    "at": "2026-12-22",
    "hash": true,
    "name": "All tools",
+   "vt": true
+  },
+  "com.pupukindonesia.rmsandroid|32b3144cdcd77389f451716b115c1fa5e6bd482398890294dbcf943d4d274676": {
+   "alasan": "VT 0/75, Play Store 100,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "ffd4225b1d4bfabfae9948712250863829a0217cacf36dcfa2c394d9bb3a26d7",
+   "at": "2026-12-28",
+   "hash": true,
+   "name": "Rekan Kios",
    "vt": true
   },
   "com.skyrocketmedia.battery_health|9c2bc1a47a5f7bf750bc52bc3a01d8f0d1e21fe37407c8668cdbb4930bbf9782": {
@@ -351,6 +369,14 @@
    "at": "2026-12-23",
    "hash": true,
    "name": "Find It Out",
+   "vt": true
+  },
+  "gov.kementan.psp|41955136565c796fdaf94ac8f7ba8899a04a75d6b7df55a9c2f0e7122c5cac9d": {
+   "alasan": "VT 0/74, Play Store 100,000+, dipasang via Google Play Store, hash bersih",
+   "apk": "9e0bff638b398ed49ca9240dea4dd176da5149cd70258db226b8748205bfdd41",
+   "at": "2026-12-28",
+   "hash": true,
+   "name": "iPubers",
    "vt": true
   },
   "gsn.game.pusoy1|08591ff0557b8c780719a203f1bd68a1c695b4dacde2dbe645997be9216f8f54": {

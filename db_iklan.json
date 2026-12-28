@@ -1,12 +1,17 @@
 {
- "version": "2026-12-26",
- "updated": "2026-12-26",
+ "version": "2026-12-28",
+ "updated": "2026-12-28",
  "entries": {
   "antivirus.virus.cleaner.clean.vpn.booster": {
    "tier": "ringan",
    "reports": 1,
    "first_seen": "2026-12-22 09:33:03",
    "certs": []
+  },
+  "com.centg.videodownloader.hd.player": {
+   "tier": "kuat",
+   "reports": 1,
+   "first_seen": "2026-12-28 14:51:39"
   },
   "com.document.reader.pdfreader.pdf": {
    "tier": "ringan",

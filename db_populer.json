@@ -1,6 +1,6 @@
 {
- "version": "2026-12-26",
- "updated": "2026-12-26",
+ "version": "2026-12-28",
+ "updated": "2026-12-28",
  "entries": {
   "antivirus.virus.cleaner.clean.vpn.booster": {
    "name": "Cleaner Antivirus VPN Cleaner",
@@ -9,6 +9,15 @@
    "installs": 0,
    "installs_str": "Cleaner + Antivirus + VPN company",
    "checked": "2026-12-22",
+   "sembunyi": false
+  },
+  "com.centg.videodownloader.hd.player": {
+   "name": "Video Downloader HD Player App",
+   "genre": "VIDEO_PLAYERS",
+   "rating": null,
+   "installs": 100000,
+   "installs_str": "100K+",
+   "checked": "2026-12-28",
    "sembunyi": false
   },
   "com.document.reader.pdfreader.pdf": {
