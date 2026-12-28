@@ -1,7 +1,7 @@
 {
   "version": "2026.09.24",
   "description": "ADB Scanner Certificate Whitelist (merged: db_cert_whitelist + official_signers, no levelling)",
-  "updated": "2026-12-11",
+  "updated": "2026-12-28",
   "entries": {
     "com.whatsapp": {
       "developer": "WhatsApp LLC",
@@ -29,7 +29,8 @@
         "899c4765fbbc52cdf5fca79f45e8dc9750a5e3032d8d27a794d6b9f67ae82734",
         "8905c05e6283d7a7087582ae345aeef5e5b248cdc13fa7d729710d4d339bc52e",
         "4aa89db4c5436a7baeb78bb1e04c1207a5d191e525d5cf43c8503f5eab8592db",
-        "4fa6fba7cf8c380c5278601ff9b0d81bf82108d217f2dfffe7a903397ed481f3"
+        "4fa6fba7cf8c380c5278601ff9b0d81bf82108d217f2dfffe7a903397ed481f3",
+        "dd09bd8840a147b3fccd4725000db4d236d2c4bd298abc883fc09371ec588241"
       ]
     },
     "com.google.android.apps.photos": {
@@ -883,7 +884,8 @@
         }
       ],
       "sha256_apk": [
-        "c71f0bba1cd5e68e7a60765af9e95915b783bd56458c670d2159a664ba331c73"
+        "c71f0bba1cd5e68e7a60765af9e95915b783bd56458c670d2159a664ba331c73",
+        "993032c5e6ae54247095fe5a20700d861cf8e6350b07ed6afd3e98eec7535752"
       ]
     },
     "com.google.android.contacts": {
@@ -1335,7 +1337,8 @@
       ],
       "sha256_apk": [
         "fed9dbd35008d9e922df310a6b7a5daff17e583040201bd467a1bbb16cddf1eb",
-        "fa0f417d280f23ec15196573c02723a79e47a2ccced4cb64d51695aa704571cb"
+        "fa0f417d280f23ec15196573c02723a79e47a2ccced4cb64d51695aa704571cb",
+        "93ab0bbfb7131198f9337af86bc773a8a4ecf6f20352fc6bba18cfd8b6332900"
       ]
     },
     "com.finex.trading": {
@@ -1816,12 +1819,15 @@
           "sha256_signer": "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e",
           "sha256_pubkey": "0470be656b9375d253fbb94c3a87dc7040e2f2760c19c4292eb62cc68e02de4a",
           "sha1": "",
-          "dn": "",
+          "dn": "CN=Samsung Platform Key for non-Galaxy devices, OU=Mobile Communications Business, O=Samsung Electronics Co. Ltd., L=Suwon City, ST=Republic of Korea, C=KR",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "34cf0df83aac7860aee5bac1cfa1d888f679a95419a6bbfb74fc7eaf65e38b1b"
+      ]
     },
     "com.samsung.msci.aceh": {
       "developer": "PT. Samsung Electronic Indonesia",
@@ -2239,7 +2245,8 @@
         }
       ],
       "sha256_apk": [
-        "50aa3f9b70ee7af8e9243d826107605b358ef4af6e999e1a4b714e067e48b8d1"
+        "50aa3f9b70ee7af8e9243d826107605b358ef4af6e999e1a4b714e067e48b8d1",
+        "ee41d15a2d19c5332b2cb9243dbf63313fa8d072a4ee5f9d40cbb1f3ff4757dc"
       ]
     },
     "com.samsung.android.voc": {
@@ -2258,12 +2265,15 @@
           "sha256_signer": "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e",
           "sha256_pubkey": "0470be656b9375d253fbb94c3a87dc7040e2f2760c19c4292eb62cc68e02de4a",
           "sha1": "",
-          "dn": "",
+          "dn": "CN=Samsung Platform Key for non-Galaxy devices, OU=Mobile Communications Business, O=Samsung Electronics Co. Ltd., L=Suwon City, ST=Republic of Korea, C=KR",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "ec5bfe48c73eb126c7fc30ed0b00408329ef8a7528c304b3d6f6f6243be6c804"
+      ]
     },
     "com.sec.android.app.shealth": {
       "developer": "Samsung Corporation",
@@ -3557,14 +3567,17 @@
       "certs": [
         {
           "sha256_signer": "1e7604815e34d9e3a06de639853758fb8dc102a9eebfbe35fd3c19410cf27136",
-          "sha256_pubkey": "",
+          "sha256_pubkey": "d6a75281a3c79249d002de843637d30ddffeb7fecee78f2af98c31b3055c7cde",
           "sha1": "0f9fc180a212a7597b6075e13304acbe0aee4b82",
           "dn": "CN=Owline Group, OU=Developer, O=Developer, L=Surabaya, ST=Jawa Timur, C=ID",
           "sdk_range": "all",
-          "added": "2026-06-26"
+          "added": "2026-06-26",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "26c4b326d98ee97bb839683cd92fc580f1ed5f4ee185ec89826ebeee275714f8"
+      ]
     },
     "com.gsm.customer": {
       "developer": "Google Inc.",
@@ -4393,12 +4406,15 @@
           "sha256_signer": "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e",
           "sha256_pubkey": "0470be656b9375d253fbb94c3a87dc7040e2f2760c19c4292eb62cc68e02de4a",
           "sha1": "",
-          "dn": "",
+          "dn": "CN=Samsung Platform Key for non-Galaxy devices, OU=Mobile Communications Business, O=Samsung Electronics Co. Ltd., L=Suwon City, ST=Republic of Korea, C=KR",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "937763180b37c4c14ae7a51c32a4c357b9c2ae8d934d3060a9b6be69f6fbd691"
+      ]
     },
     "com.microsoft.office.officehubrow": {
       "developer": "Microsoft Corporation",
@@ -4624,13 +4640,15 @@
           "sha256_signer": "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e",
           "sha256_pubkey": "0470be656b9375d253fbb94c3a87dc7040e2f2760c19c4292eb62cc68e02de4a",
           "sha1": "",
-          "dn": "",
+          "dn": "CN=Samsung Platform Key for non-Galaxy devices, OU=Mobile Communications Business, O=Samsung Electronics Co. Ltd., L=Suwon City, ST=Republic of Korea, C=KR",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
       "sha256_apk": [
-        "31f7d83c8b7e3ff0713d059f8f2388c98db56bb70a53500bbb029bc5464dfeb0"
+        "31f7d83c8b7e3ff0713d059f8f2388c98db56bb70a53500bbb029bc5464dfeb0",
+        "e66e3bced6f85709a3f0f1557c66a04e8b194fe8a47f2225dd9109d6b9f0c6da"
       ]
     },
     "com.google.android.apps.books": {
@@ -4732,12 +4750,15 @@
           "sha256_signer": "0a012131b1bdf9e80ef97d37f3b48362be363a464c8445ecf83627ebe8493a1e",
           "sha256_pubkey": "0470be656b9375d253fbb94c3a87dc7040e2f2760c19c4292eb62cc68e02de4a",
           "sha1": "",
-          "dn": "",
+          "dn": "CN=Samsung Platform Key for non-Galaxy devices, OU=Mobile Communications Business, O=Samsung Electronics Co. Ltd., L=Suwon City, ST=Republic of Korea, C=KR",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "a1077daf35059d0e6081afcbca8903bb0519c240908455bc099b4311387ea6ff"
+      ]
     },
     "com.google.android.play.games": {
       "developer": "Google Inc.",
@@ -6701,7 +6722,9 @@
           "added": "2026-09-18"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "0a63ff00c229fafeb1966d4453ce1d318d85c2ff93d45143db86b8d8ec52d717"
+      ]
     },
     "httpsdonghubvip.azbj": {
       "developer": "Unknown",
@@ -100343,6 +100366,1255 @@
       ],
       "sha256_apk": [
         "7819efec4e0e0f4321c95bc257c3d069bf529ed4feabb9c7ea5f788f793b8959"
+      ]
+    },
+    "bw.mascom.mascomOnline": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "c38012de56849494a8f82662873d13fd2a145d9121ba95bac0eba5ef4b17c03d",
+          "sha256_pubkey": "c1ac02b901f9b189c050fafa67ae044daa482280054e7b0244c3f28ff19dbb0d",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "fa3d95e84e689f00b561da74015b9e45deb276ee568e049cbb751cca7864f82c"
+      ]
+    },
+    "com.CloudNTailor.sudoku": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "589f90fc897e9865d2a6890bf3acf7f06a068b07e12ff715b2913ef44c4d270c",
+          "sha256_pubkey": "88d65270d651033596dc15d8f7d939978f027ac8221bfb4cd5db074be6e8d7c7",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "4d75d67a3c9aafc3709de27315d39445b8f44d1540ba33ebc214c7aa011d632a"
+      ]
+    },
+    "com.LazyChinchillaGames.Scarecrow": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "90dbb19f00fd3b541c629643a7ba05536df6948f47505c98ae1dd38769402aff",
+          "sha256_pubkey": "66c4c2f394eb7894a616641075a38a02191aa9728f6d6867212ff0bfe0005143",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "b46b751edc5ff3a38e273a358d88f809b1339d557d445098403029616728e00b"
+      ]
+    },
+    "com.MelasGR.wifiwpsplus": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "b2071d0024b6a5c95ae103e276135b04e95656e321eda3f9c614e751c9296e7e",
+          "sha256_pubkey": "d1bc23ee56080146a0b3c21579b9b2f32014f28e919b75a5631d16f6b4b6abc4",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "44853610fa940e5c502d643962cfeab9148dfed09cc83710bf5e19b2d867308e"
+      ]
+    },
+    "com.UnhingedBeacon.Golfever": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "b90a880e2e99d64421a96dbf1d1d06f7494219b56901a6807a1806cda174c425",
+          "sha256_pubkey": "96efb155747a19d395c712b6ff3632e2142944900d4325935c2a227bbd1e5946",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "646b8f27bdfa966b3d5489f0d601aacb1d9aefcd4cf9f17fdb9f56fd3f57b06b"
+      ]
+    },
+    "com.abs.cpu_z_advance": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "b8028f413307f73c46b4dfc189189f636dccdacdc7214d85a873062dd5b5878e",
+          "sha256_pubkey": "e3468dbe924ffd365b288854cd1f001929f55af9cf1dbbeb2c2ea9aa199dd111",
+          "sha1": "",
+          "dn": "CN=prashant",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "aff09f121da79af75e0b0cbc4d17508e27ef85b4ad7f1b18c96919e7e58414dd"
+      ]
+    },
+    "com.anydroid.caller.name.announcer": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e98b2e9ca4d4e65e1c6c0587a3925a04e6e8c11daab83543037f90fcc0d53099",
+          "sha256_pubkey": "143cecf465fd64393c0a835c06b928ac0a396a8317d7096606096cb4c27d43a4",
+          "sha1": "",
+          "dn": "CN=AnyDroid",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "c180b13576e506c1c72762a767b83ce5c8dc9ef52a2e46b1cc486cd666ca9545"
+      ]
+    },
+    "com.app.naturalfarmapp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "ceccc164b8dfa6199922de03c86cf62a5266c38e1451e815f4f43bfb9642a00c",
+          "sha256_pubkey": "08f9f176da5261e0d2b0f17c99cb783ddf33236c092528226541dc858f28aea5",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "1f1a348dae5982df7f5f2edff8f7e94282155e492b3b12a8149e8bcb886a80e5"
+      ]
+    },
+    "com.appplanex.invoiceapp.invoicemaker.billingapp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5aed474bfb2cd72bdb6a519ea2e74fea38fefadd0b64e735f6e5cd3a4abc5d29",
+          "sha256_pubkey": "3a9a3ae2164c149ff370cf6a2b5821a23e82a42bb751e4baf6b0f5ebea17634d",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "7c072c8a5dbd485cc1146107881060847c15247ec65e96672a87695909ccff74"
+      ]
+    },
+    "com.appplanex.purchaseordermaker.pogenerator": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "1c5f2b53e53666a82ead5191989017d26b5d4125fbeeb182545dad7f30e52f36",
+          "sha256_pubkey": "371576427bc2032e88e5372d334b68491365ea38e04097ecd0f0340796f36097",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "5ebca375a6912d839c225c11961889c0a357d9cbe4ca29e4c9b889193110f10b"
+      ]
+    },
+    "com.arrowsapp.nightscreen": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "561aa796bfd845be479629e9b0099a78e28d8c6339e58195e15c46ba84832845",
+          "sha256_pubkey": "d1b2a71ae5a8f8aad6435421643251f7f61fa9f85b398ba00f85fce3e5083113",
+          "sha1": "",
+          "dn": "CN=Sergei Riabov, O=Arrows App, C=RU",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "295b3410f869b069c0b901b78eac1380c1110f9a8779043f62f708e428d6881f"
+      ]
+    },
+    "com.authenticator.password.app": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "84686e98e1a90b7381b4bb0b4902bfca32123465c7accd2b5bd6f56ff3ab5cb0",
+          "sha256_pubkey": "519aa2aa709dcf669a117eee0e4f9b985666457f370a7aced9c69bb33c6a4088",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "840379f923b06f09ce52b6f0abe8c662b0db5eb9b12fcc104c13acbc9aae7a62"
+      ]
+    },
+    "com.backtrackingtech.callernameannouncer": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "7fdcbc55abdc2e3b226810e50ef726386ec355af05de039a5cd4b6cf88af5856",
+          "sha256_pubkey": "c3870004536245d2e613b6e1dde7b46d8d28a7e1c2ddef39fbe321b796daaf53",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f46c7040982c738c95158b9ec54308f86cc6ad44e2424102bec962f272ccbeb5"
+      ]
+    },
+    "com.bagipulsa": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "2c45f3054218f126789c19465982464da7af34679e71f228be5c8599e31485d6",
+          "sha256_pubkey": "47ab614d40b27e3e35875b10a4ab35367b33cb3e1e1e644a2967476e804acbf0",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "5c71f77b18f83e762b7818bffdc73eb8fab6dcad8aebff0e12f9b6adf798a841"
+      ]
+    },
+    "com.batterypro.batteryrepairlife2020": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "09648220a202d5911fdcedc68763b4e0a5c6f5e513b3d59edf25ee06bc77a8bd",
+          "sha256_pubkey": "0d840c40081851aa4a053235f5bf59c529a24529d049cb4730b8ead3443f450e",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "769330568d4d7adcaea57cf5ff092bdd632c85c396698360a8b856e4351e9c52"
+      ]
+    },
+    "com.binghuo.magnifier.magnifyingglass": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "8069c91feec974ca94d45df0063b5eb76ff05c95da6f5b8e19234c31c421a031",
+          "sha256_pubkey": "9d089b40ec2666c36bdf427bbeea54efa35d09cf4dd9035012793cd2283347ab",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "1280fe020ba8f2c64c29eed2799332f1eb3945158c7e0a5e09b2763925588a72"
+      ]
+    },
+    "com.blackfinch.agecalculator": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "ff62a56ee0b259d3fb2051811f6c42f51005f2fb1121c34e596a00e8325a3908",
+          "sha256_pubkey": "5840306853433d9f30f6bf67fedc5a4f9b8f4ad476a4303aebfd0c4a88d8d82f",
+          "sha1": "",
+          "dn": "CN=Sebastian",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "a42b249d7ed1067f7cb03b0e9a00271d63158b4beabc7d8ecb7d95b73b622bfa"
+      ]
+    },
+    "com.cjin.pokegenie.standard": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "69222126799984ecda4b6a1c28549be761733d35a0ed8ed45aa86be51d242059",
+          "sha256_pubkey": "84aacdb396fff443ae28f56d1217eae24172bb6f386791cbb3070d35ff078ee2",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "d13b1a7210748797691a84899fd4c1d3550c66b1337e3538f1a03d479cddc220"
+      ]
+    },
+    "com.clocktone.popitbubbleblast": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "efa32e536b401a710d89aa1e235fc04904369fbb891addaa178e4b4929c421ef",
+          "sha256_pubkey": "df851300754e227162184bc441afdb98400c84ca6ec37696f62852e9049b9c28",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "5965ecad3fcf795c5faed62f10247fdbe2332ba80cb11ef31d31baa4d483794d"
+      ]
+    },
+    "com.connectionstabilizerbooster": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "d076b43f1ed74248849e1d114abf13980b65c93916f0fcbb2eb64bf6a08c35a8",
+          "sha256_pubkey": "cc2c3eee8b02db830afbb453d3e30350f5d12f784e4f38dfe9d1357a042472e2",
+          "sha1": "",
+          "dn": "O=SuperSonic Inc.",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "dd280725118c9ebce18bb6fee697c08a42f5d81621b8ef81f4783a81c603209c"
+      ]
+    },
+    "com.findmybluetooth.headset.headphones.devices": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "f5df385b880e4fa7cfa25bfbfecb558771b0a9ce8f23f0a8df38fbd36cb9efb8",
+          "sha256_pubkey": "fcc1de37f75eba7ed6283672177c328938a9f168132909054de0faf29b40fd2b",
+          "sha1": "",
+          "dn": "CN=Petar Ljubic, O=Quail",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "3ec2d33214d6792cd46b285227c36be689195a66546d35df512e11cfc209eb83"
+      ]
+    },
+    "com.funnylive.loveemijigifsticker": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5b1c6831b7063b2f9845a59421c9c4042f8f2c5b38e6921a4dab1c02323bdb87",
+          "sha256_pubkey": "1b9c76b9e4c1bc782b2325765061b3f4eb357c51c3090a35874e96876750ae75",
+          "sha1": "",
+          "dn": "CN=loveemojigifstickers",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "279d8bc13cb9f935d635b2449d8d424cb925e3bd379699d87672a8fc6f24daf5"
+      ]
+    },
+    "com.fvcorp.flyclient": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "34ebaa41227c15444f17753bf4c7ab4a1066be0d19c09a0d5bfd905070e8f5d6",
+          "sha256_pubkey": "c9222f9b9a5d17176d26d2b1c96bd59d5002487f35b4b88c3d92a4f2c8782664",
+          "sha1": "",
+          "dn": "CN=Shawn, OU=F, O=F, L=LA, ST=LA, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "a72fce1a2ca8ca877818c116b9611d38138167acbe345c00f7e2b7ae47874b34"
+      ]
+    },
+    "com.gappstudios.autowifi3gdataswitch.san.basicpdfviewer": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "2a57d9a301c31bef4e3a59b3c502e32113800015c4f0a3188ada4f5d74d4920d",
+          "sha256_pubkey": "0857d4b8b333fc3ddcd8cbd0140721329937d26526fddc1f1d79096c63bd52be",
+          "sha1": "",
+          "dn": "CN=Sandesh Hegde, O=Gapp Studios, L=Bangalore, ST=Karnataka, C=91",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "aadd0923eb1813717789b99374018762e6ce4138ce2a1325ccb9cddec02295f8"
+      ]
+    },
+    "com.hexamob.drivers": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "684409fd3203f09d6bd98f8850ca5d5d39b9da5079f3899a76d59060c42463cc",
+          "sha256_pubkey": "03497eb97eb72b7376ef5519a42543d29fa23b18a09fa8c228424feda12e8cdf",
+          "sha1": "",
+          "dn": "CN=Hexamob, OU=Developments, O=Hexamob, L=Vila-real, ST=Castellon, C=ES",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "6a85103940df69935756e8151fa0d5eacfcfb4100a36c64a8726b9dc4b7b1f37"
+      ]
+    },
+    "com.hidespps.apphider": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "185fa2b215cc0d6918e00a8ab7395492517cca1de4e43878e07a7353c55b28ca",
+          "sha256_pubkey": "c0954a734a5189d849a2b5f21af7f294a0de81d29562eb554945b0d617c58fbb",
+          "sha1": "",
+          "dn": "CN=xdragon, OU=xdragon, O=xdragon, L=guangzhou, ST=guangdong, C=cn",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "aee9b14b4ebb25dc044080e40854fdf540d83bee9609bbd107c8070a2178165e"
+      ]
+    },
+    "com.hikeapp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "46a862998afe37492163f494397e94f7129c870e6aa97ecd53acd2398128c802",
+          "sha256_pubkey": "c790def4e26a21edb38c60d2bb22c5a83811aabecdf5afd746b49ff8c89e2b56",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "6eb732d91430c2d8cba7b73d69ca1c7e207048cad58be6346981b39ca6dfd32b"
+      ]
+    },
+    "com.ilhaapps.istirjaa": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6e8836d18efb527144bb000ac9f8dd089f3ffefea381a4706b6d827a8ffe95fa",
+          "sha256_pubkey": "1bc2cdd90690181bf4b7bdb884a3d63d308af9d806544eeecfc4f2e49805c71c",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "ad9041778e2405a8f452dcb86888ade820782b847e15e6ff3f0aec0ee9c76973"
+      ]
+    },
+    "com.itamazons.whatsweb.whatapps.web.whatscan.qrcode": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6e06ab7bb834c6f83ceec3671c0d9904c2bd41758488fcf405426de81dc09fb9",
+          "sha256_pubkey": "815b994bc19a0d96e645905dba8dcb4e318ed996080abae93991f26511a46033",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "639a6fa300dad614d16d9f32378c6bab356ac512aa2393d62565e58d686f7349"
+      ]
+    },
+    "com.ixolit.ipvanish": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "f37052b5ca25b12ea8ca05fc4064085f7512424dbb302d4da242fa8f7cfccc18",
+          "sha256_pubkey": "e8d3a42ad21eca171817899cccb56fa1731dde4d27972ac34085a4ba392f54a6",
+          "sha1": "",
+          "dn": "OU=IPVanish.com",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "b4b2cba4b03dbdc6a6fd2f2527553dd7d23ceaa8aa0882a21c5e63f0e68be7e2"
+      ]
+    },
+    "com.lockeirs.filelocker": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "181f8744664162ab714f126848bcc3b72d7523afa5e78552962939dee49d70ca",
+          "sha256_pubkey": "43b97f3ec844661c66cc97a1f93406c6187ecabc7f873bcf6360e22dfa4a371b",
+          "sha1": "",
+          "dn": "CN=Lockeirs, OU=Lockeirs Pvt Ltd, O=Lockeirs Pvt Ltd, L=Hyderabad, ST=Andhra Pradesh",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "6413ebfbcbeee43d957fbcb3dc3dd8df8d92eb22ac159dd85d59b9fee29b6302"
+      ]
+    },
+    "com.ludashi.dualspace.addon.arm32": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "d1e64f43c3ac2c1ce4bd59241b5f50723a4dcbf8b32fdb9c861469daec2dd0d3",
+          "sha256_pubkey": "c29fa13f41f5fe1dae703a65030a0e493c07c831a964e5bb7d4c9fe2aa102d23",
+          "sha1": "",
+          "dn": "CN=Ludashi",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "b41ada87152e60c4c9cc93f1450c7f159af2edc594747657770de5ea6e46f782"
+      ]
+    },
+    "com.macropinch.axe": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6c02116fc2d258cb823cd1cba13c11031fe39e158b4c7b45ba703ba4c9b85dba",
+          "sha256_pubkey": "239a9f2ad1ff5c3c87117f197c465f32357d36c4285ad1b36cb1a5d24e0d2b88",
+          "sha1": "",
+          "dn": "CN=MacroPinch, OU=IT, O=MacroPinch, L=Sofia, ST=Sofia, C=BG",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "ece508594a3e35128dd645ff7267a3d7956ec63937d3e45b5498a2f2dc777b60"
+      ]
+    },
+    "com.massmanih.fourncut": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "7440fe44e8b177e1f16231be272f84673cd6934a359a7da86bc84c3e09d8d113",
+          "sha256_pubkey": "88b55f2b36148329336e6e09d43d4c15fc5b45aa6efb5c74aae4c57bed8a61f5",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "3c7aad62a5016a0dba7eece8878bc1f4747afc3c8f9a61626ea7054ad7b37b64"
+      ]
+    },
+    "com.mastersystem.mssecure": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "d101a06a0887fc628bae1fb7ce0baad63550199c5b6f4337f67a28efd23bbcc7",
+          "sha256_pubkey": "19df19ba8b5f2a0bd75c7086a6bbf9d79b40c3d30339f6e0938f475ebaa9a901",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "22af918f059518b5bad884aed2127e257b85341d73299f740bc458e18e9d4d8d"
+      ]
+    },
+    "com.mokkigames.gridmere": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "2923f670de1a4fdd984fd2c2359cc06d0bf44ecb8680eb23fa3e1d5ae95b37da",
+          "sha256_pubkey": "3a704671b48f702eda4c17867ca9b0c9966cfcfeb215c2373d48e1df48196f11",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "03313fcf68fd0df479842cd3f0d275d9e897b9b26a2624f6c9e6fe7cdce6f4fe"
+      ]
+    },
+    "com.monect.portable": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "a0a0ba2c7a2b3ad8d46ad22e0e98dc3d011b748569be516b59396ad0947932d9",
+          "sha256_pubkey": "63e4a4f4c2bed49a352dd9503d0d4b28920050c9a2695ebd5f08aba810d48ecf",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        },
+        {
+          "sha256_signer": "5ad78536e9499fe46536763d2d6eebcd1b290c5471fbe3fb73baa1a97c096905",
+          "sha256_pubkey": "411b87ff9a4b25c7045a34bc5bdc76ee258f1506553e6b9ad3cbdd1467f596c9",
+          "sha1": "",
+          "dn": "CN=leijiang, OU=www.monect.net, O=www.monect.net, L=suzhou, ST=jiangsu, C=86",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "72a170a131d475982e4ff4c4ad81ad34857c90376dbdf7feea271f41624bc558"
+      ]
+    },
+    "com.otoreport.agenplsmurah": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "7afd855663719b697dbd64fe424e540c7e1b87e1b3bd4ebc7b2dffc13a5988c1",
+          "sha256_pubkey": "038325a349a526f20db7977caa49a82a26791ef4a91f21b775c94a1f31d1f04f",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "5d30797f0536b5345d0095d82c60411c16f70e17f7ce032dc19ee1db2cb590ad"
+      ]
+    },
+    "com.otoreport.astagareload": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5749bbcf30265ae0f08e6a5cb4a0031caf0d2af11b7d9d5a0c04454621bd0d5b",
+          "sha256_pubkey": "a180b7213604f0c111cb4ea9102d43856cde827531190bd75c2f436904ecbafd",
+          "sha1": "",
+          "dn": "CN=Daniel Satya, OU=Otoreport, O=Otoreport, L=Solo, ST=Central Java, C=ID",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "2fa763caa90f9d213ca8b995e2ca4be68aa1623f18370c83d01eea450142e7cb"
+      ]
+    },
+    "com.prothomalo": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375",
+          "sha256_pubkey": "2a269fd4c05bfebf5e3c9466a6e0202fd37cac47ea4b810cbf27acebca59da8b",
+          "sha1": "",
+          "dn": "CN=Prothom",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "20f382586b691c60a6fe8753f24516b40321bb19b12c19b1a3a4101098ca299d"
+      ]
+    },
+    "com.prudencefoundation.levela": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6ccee4032bb1763dc51529d1e209d8b692ccf8b0a4de4dc7fe0618849a81d19e",
+          "sha256_pubkey": "6fec2fd0d62a3ba8fdd4119cf70fd2a4a3d1331e65798d663e021de46ab5764a",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e76cebefc891aace8c649b573d5061b0c5c2ea23b68863d32b145f980a97bfc1"
+      ]
+    },
+    "com.qrcodescannerfree.barcodereaderappfree": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5315029111664eb1d09d44a3ca9ac8db1bb88c9d145083a42474be7666cc8a17",
+          "sha256_pubkey": "7b21c0e0a726879b7214eec737f01c675bada0e33361226e8b2e6f1f9815ac7b",
+          "sha1": "",
+          "dn": "CN=Jiraphan Damrongrit, OU=DEV, O=Celebrity App Studio, L=Ladprao, ST=Bangkok, C=TH",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "c3a9b7b1a6221cbf670cccaaa46ad5bcc203c58bd7b7879bff39cfdf5ed961be"
+      ]
+    },
+    "com.quickheal.platform": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e494cd19d34e9beb05c95413b4b998bd073da9df9deffffe62a155d4c04e71f7",
+          "sha256_pubkey": "eba15b02b99336c697b05ed14394c467bba1e6b0fbdcfc6ff29768369aa47679",
+          "sha1": "",
+          "dn": "CN=Akash Anchliya, OU=Software Development, O=Quick Heal Technologies (P) Ltd., L=Pune, ST=Maharashtra, C=IN",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9fad041328202ce8e717aeca9cada2ac899c886623faa86509f42098087328e1"
+      ]
+    },
+    "com.restore.deleted.photos.deleted.photo.recovery": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "f42ca8be19c2cd8a6dc0f140c55568bb4855e296fe6e5a3ee66f270c7c6f005f",
+          "sha256_pubkey": "2f4ce6c071aa2d0208fabd186e8c0b032afc9b66c6fa5dc681a0b95e7d52cf92",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "af68296b8925874ab99cd6f0193eaae9fed3ff3b49963975537133df9a7fde85"
+      ]
+    },
+    "com.sag.antitheft": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "736b1bf3bbcb63a2450a90e2894ca30a2ce31c7cad12afa74b2f7f3ecd99d463",
+          "sha256_pubkey": "cea17fbddadfa5c13b80a5e75d2fe330d8f033c21dedd46ab9455c6d2170fd3a",
+          "sha1": "",
+          "dn": "CN=saad",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f81a51bc4f6b5d2933b6e9a59548cc3164e48ae2018212d15e03a595b186da70"
+      ]
+    },
+    "com.saranomy.skinstealer": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "115b60421a8aaba8a66b39029716472dea0f75c63bed27ebbe0d03769de56e73",
+          "sha256_pubkey": "7a3bb12c27aa907932b06c10d5044f57b7deb217c7f7606feaf24a0fb2d7afae",
+          "sha1": "",
+          "dn": "CN=Saran Siripuekpong, O=Saranomy, L=Chutuchuk, ST=Bangkok, C=TH",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f7f494da9787f87b4bf580c18e381ca57f862ef60dec8a983261d887639984e4"
+      ]
+    },
+    "com.sjm3labs.fridgepop": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5123467e2e2476aac526fe82fa7e878820ed1e4d4e89450caf7dfe882c30207e",
+          "sha256_pubkey": "eee19357fe083db9629a565b1ce74fa9d14ab3d5ad1c02eaa2b6d62ae383869c",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "8f65fce6217a33f5b65dee88ee662ce98bbf4920811ba8e3089260c5b34f17a5"
+      ]
+    },
+    "com.soloseal.awesomealarmclock": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6652d38b2d22b349732deb0e3d09de9e89d544eca5f1ed8157ae4b4af30ccbbb",
+          "sha256_pubkey": "38fe80569270ef08afed35897ef26b84def31e40ed271303a4bdf189d635ee1a",
+          "sha1": "",
+          "dn": "CN=Charlie Foo, L=Singapore",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "15dc741496459648de969a752bc35bcbaa8feef350bda78675ed397c44b61047"
+      ]
+    },
+    "com.tafayor.appwatch": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e77c1831dd4c0e356d951c847b16f32d9bf64359d8e0a6b32ced3dfd5997fe0c",
+          "sha256_pubkey": "3f99ae7c3a8b76caa9e6c904b2296b3cfee01c74eca8a251cf3170398e50b4a2",
+          "sha1": "",
+          "dn": "CN=Ouadban Youssef, O=Tafayor, L=Agadir, C=MA",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "559bad06d741ba570be8294807150dea291acf3fac03e47fb7e6066230c77e7f"
+      ]
+    },
+    "com.thecuong.cloudreader": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "08c25fec8982f50d6592b333977b9d971de3dfcfbb22d66046b4d40715c4e7cd",
+          "sha256_pubkey": "457f3df4d061cf53bcf8a5fc8bd98e9c92badb2f3fa67071658398cd2b32bb81",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "ba386faad7a4dd6f29d91a175ed375545585d165091db6a1e4cbdc25c195b7b8"
+      ]
+    },
+    "com.tinybyteapps.robyte": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6ccd4518c1bbd7297a3cc3bb7a8596b000cbdefe260c3d1e48533191d1171518",
+          "sha256_pubkey": "12133d657687d006d4b04dc756b2c502f6c856e3eb8a29f703c1ee498f371b1f",
+          "sha1": "",
+          "dn": "CN=Jakob Stuber, O=TinyByte Apps, L=Tremont, ST=IL, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "d9bf01f6b73108dfd090cc7fecd984ff1af2c2a2124ab6b8c8524e5316834243"
+      ]
+    },
+    "com.totalav.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "9f23888f0917c9b603e7162ac2c0c50bba39778160d44a81a6a0c00ad1de562f",
+          "sha256_pubkey": "73673a74342afd745fe0f753392bae6074765ed580e967247e7829f2a0880d13",
+          "sha1": "",
+          "dn": "O=SS Protect",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "a0c6192dd8c5cd52d4f82129ab36d0c453d24ef65e520bb0cf9e919b1e4000f8"
+      ]
+    },
+    "com.vmobify.photorecoveryapp.free": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "36429d56e03eb19762195c7641581529e75fe61de2d2573007d2f37bfba34b50",
+          "sha256_pubkey": "aa639a5b2c09ebf278ac5cd7355bd92736c2ef92dfafe8b74264cd0544ad3803",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e1c3cb4ce8060c5cd3a6f5955495061316ddb323cb5b9b85b8f0322a75ad708b"
+      ]
+    },
+    "com.wifi.password.all": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "0ac4e78b8a2ee13ae3ae8baf15fa4247d916def3941e82d30991f17e8d24f0af",
+          "sha256_pubkey": "43f8b576c6292a7e273ed534369299bfae444bdd1f71f04b8441b5035cd36bda",
+          "sha1": "",
+          "dn": "CN=Gamesoft games",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f59079ed439cdd3d12bd338f73750f6e8f1e2e99ca88fb6c2fe189dea527f656"
+      ]
+    },
+    "com.wifihacker.whousemywifi.wifirouter.wifisecurity": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6c92f7fd162221f0e57727b92c2cae4c25b82f681f32e047ad6fd0d207b23c58",
+          "sha256_pubkey": "e3e850fbc66751419f2b399b972f39916069e868d786b5e75dc168f35996ad01",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "671ee0ef36f20cd366313b5ca00764e69606392be5e452451e00e11fe6407fc6"
+      ]
+    },
+    "com.wifirouter.wifimanager.wifibooter.wifimonitor": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "b81e177ca4c06bf8104e46506ba38d13a73c400dfc0c2da09f4ea34f13baed16",
+          "sha256_pubkey": "6f654fb807a4f9a756f470b967d64b9f8ad53b3c08421f8e6e89a84438acaba4",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "77f117bd92c059997676899ec9dbf7662538e6dcf5d408e02e207fc37fb096d1"
+      ]
+    },
+    "com.wilysis.cellinfolite": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e629ab0dc6df219c8c868b8330d3a43d18d4bd64f6738c4600e883949e99fce8",
+          "sha256_pubkey": "16dfd996ef2b3c498115f9f32093067b16c8fa8c13247724d746b428178bb526",
+          "sha1": "",
+          "dn": "CN=Panayiotis Papadimitriou, OU=WiLysis Apps, O=WiLysis Inc, L=Los Angeles, ST=CA, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "c721ee01d914a634427a13c0df77254029d6ceb08e5c88d16da157b43eb4e2f1"
+      ]
+    },
+    "com.wireguard.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "84a13fa2c4e0064b0c11654b8a86574b7a9b9352a3834cee32455b061c3d4127",
+          "sha256_pubkey": "ef9f48eef456f04bbaec497327723a2372ffacd2435cf6bf3c12cef3233fea64",
+          "sha1": "",
+          "dn": "O=WireGuard LLC, CN=WireGuard Android Infrastructure",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9bdcadf4cb9e47c71e7024916a7c9ec8a34ae231a9faf465456937ebcc6fb5c7"
+      ]
+    },
+    "com.xiaotale.besidy": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "fab2b676c19377d5141f294b359e774e000fa0e3df086d723729bf9fe034baf3",
+          "sha256_pubkey": "44021d08c9035895ca89da172d050922522d6c70c4a351e9503756f9faaee189",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "63c110172a68eb125c323178a8ed05bd053b3ce4ba88e9c7c551a92b48969086"
+      ]
+    },
+    "com.yemeni.phones": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6ab2e9890f201eea5eeddf5d73603450e963b7486da8a3a90017a29ed2f1d244",
+          "sha256_pubkey": "5f3a2524670758d70bea4b1f2a692b9f90e2368c443804a9a0959247239ad3d5",
+          "sha1": "",
+          "dn": "CN=Bandora Soft co., O=Bandora Soft, L=yemen, C=YE",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "03bfd71981ea5c86d871ec039e200fd276d001b0e28386add5d53a6c862fc135"
+      ]
+    },
+    "com.zeroneapps.uygulamapaylas": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "398dab1d3949a556f57a22c4706ea5973dc8c7381bf896c33db9f2ac8ed56c8c",
+          "sha256_pubkey": "8bf7e6152cda5556efbb2df34d50e7b66ce1c2c81536c8ff3e834675bcb53210",
+          "sha1": "",
+          "dn": "CN=zerone",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "c5790c37363a5f50620cc2d7f9b117ed938e21a2908d7f1c77ba787b1d3006a0"
+      ]
+    },
+    "com.zps.ctp2id": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "1b040fbca54f98b796d1f3884136a0d4b6a4bfc11f3c16244035fffa482de543",
+          "sha256_pubkey": "ec073b6b5c09508d8de1a60e94d27d0912bd36587c848d9c2adca51b0d66ba99",
+          "sha1": "",
+          "dn": "OU=GSN, O=VNG, L=Hanoi, C=84",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "8ed997b7bdd5cd6642281fb45f737d6220365d0587c1361589f0229bbfe1b903"
+      ]
+    },
+    "cptstudio.sub4sub": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "be07020f50e87ece2673db330849db2b5be1cf056760aac42a96df37a096bfa7",
+          "sha256_pubkey": "74ca01ff5a4d22363135f3b542725c9b89b6e9a74e3ec4fea732676dafdf6f60",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "95db6709915f787875fbe013323544419cd826ade399e5dbf199e01d570277ee"
+      ]
+    },
+    "de.exultation.satellietfinder": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "693470e21b37507b320d0c290a2e14a8e9db9a8eff0ae6b87f41c43a63963c61",
+          "sha256_pubkey": "d05f33b939af9a62234d1b76cd35df350ceac36b2ace0fd43ecf81148c9106b7",
+          "sha1": "",
+          "dn": "CN=Peter Bohl, OU=exultation.de, L=Stuttgart, ST=Baden Württemberg, C=49",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "42176bf001184c4c73fa74f52d9c9138a3b727dbb51274365644508467d6a178"
+      ]
+    },
+    "id.co.speedcash.merchant": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "9c0c82656f187f638f734cd0f3129ec8124e64ee6a4bb150d4619cdfa188d71a",
+          "sha256_pubkey": "aefe360f45b62c42d4e32bbe1c54ffc289224371d444de0610b654740b92e094",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "76bb204b55290fe63b02fde8badfa4124ccf9e41851a31b1aa26d72546bc7315"
+      ]
+    },
+    "io.borderlessvpn.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "4073da6b585f3535a1df9d5d4b54f14d5b78ee6f5a0f001456c0ed2a9da698f6",
+          "sha256_pubkey": "2a060cd9baa8bd9ad2686306fbb8fbc5eb4a322ebe46b19036c0e64ef8ad3612",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "2675f141d52966e81d8232d667cff80e625bb744503de7b4f21e8793d0c106f6"
+      ]
+    },
+    "life.channel.accurate.local.weather.forecast": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "a50df058c3aa7515602b5c32df8b87a2fc22c8a71ff9796e8ab7720fb4f13761",
+          "sha256_pubkey": "ffaad8ffc8b5d3c6d71e5f7da71d2451b1f78b07c19bdd10d680c65dbf11093d",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9205624d459985df778f18cb8c90d81c23809ec7dd18882b22594fd3d22f6fee"
+      ]
+    },
+    "me.altotunchitoo.pandamoney": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e5699f59e53486e3eeb63e65d663549f687dc2b10daf14838f789b8a2d2e975a",
+          "sha256_pubkey": "6de23ba2773725414c738dc44ceb3214941d9d836452515b55db494834a4ba92",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "13dddfa011a4c99a720ccae553ef4931ca3818bc15d29bade03a76145824782a"
+      ]
+    },
+    "net.bukakiosapps": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "3644bab75eb5503235e98edaed8a7a77b37c7ad1579baa314e1ac58736a1367d",
+          "sha256_pubkey": "6e746e72cb34093d36375480206108ecd707da8d1010f8bc036504191855e64e",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "75269ca8be83e903fe991f664a6d148c0b7173a0dcde9516cac47ca919d4af19"
+      ]
+    },
+    "org.sanctuary.freeconnect": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "f5174ced37dfe73b51757aaa13b160a4aa3ea1e05d9483e0fa7ebcef2b5153d9",
+          "sha256_pubkey": "4d7be63561717f5d1a703273e4734ea47478eedaa945c574328416e367d55eb7",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e99b66a386295247ee77d8968a9db43649814d02525173ad2594396d5faf8d14"
+      ]
+    },
+    "popup.ads.detector": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "099a6a4916b59cd12b6162ddbfc3740ffca2a688dbeb67754438c2ab4245ce0d",
+          "sha256_pubkey": "8bb63f8e315e5ff75a92119e7b1b625ae2adc538376e09e074fcc2261e1e685c",
+          "sha1": "",
+          "dn": "O=TTDesign",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f0b017502a943e8e62e3902d5adad912baed44925e5628b7ec4997eaa8bbb810"
+      ]
+    },
+    "smart.screen.mirroring.smartviewad.viewstream.tv": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "c1eeb21b4cb359a392573652ece26ef74785c18c12d6a717dd753af384fc1c2c",
+          "sha256_pubkey": "d0e2895fe56d6aec9e09ebe39ca7a66e5af5cf4a15cd9c10bf485e7b82fe698f",
+          "sha1": "",
+          "dn": "CN=123456",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "70db3332f84068f4e0b0096b731036f87526737a1f2b5611a198ba3ed1bdfae4"
+      ]
+    },
+    "smartapps38.pdftoword.converter": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "9d692ee43059cf3c6d09bbc9d71f18cdd75ae40e2b4843d767ff46dda44ba9c8",
+          "sha256_pubkey": "96de9078c6c9167bc89534554ceb6c8c57e5fe5abb5fef0579e2f1ba8f774b2c",
+          "sha1": "",
+          "dn": "CN=Nguyen Ky, O=NguyenKyCheckPass, C=VN",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "532a827bec2f67e7bb37ca593e554161b5c410374eea50f9a39a5ecbf060e17d"
       ]
     }
   }
