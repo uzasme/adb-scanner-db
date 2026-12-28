@@ -1,7 +1,7 @@
 {
 "version": 1,
-"updated": "2026-12-26",
-"laporan": 129,
+"updated": "2026-12-28",
+"laporan": 140,
 "entries": {
 "com.mml.mecha.run|61eb6ce4005e0ed6b2f41858c16a46b38b94b764e929a53d9991787ff1fc4c3f": {
 "n": 2,
@@ -93,6 +93,20 @@
 "a": {
 "c69ec6be0c1d15ea2feec416a1f8f2199ac9739ad7a25343e5131fa7fe48cfd7": 1,
 "dd21cd0a2c4accf2c3f9f2c933048f9aa9e008d294a5cbe18e94be294b87b7bd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
+"n": 2,
+"inst": 1,
+"b": {
+"vivo": 1,
+"oppo": 1
+},
+"a": {
+"b0c59b8bd2d69a60796e1b8b951cd399c4ac94a93c679443408e574ca0c20097": 1,
+"a52bebad63c13ccd0a5fad78f07a9893568d8a0eebc9f14d91650e94c1a84a11": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
@@ -1418,18 +1432,6 @@
 "t1": "2026-12",
 "t2": "2026-12"
 },
-"com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
-"n": 1,
-"inst": 1,
-"b": {
-"vivo": 1
-},
-"a": {
-"b0c59b8bd2d69a60796e1b8b951cd399c4ac94a93c679443408e574ca0c20097": 1
-},
-"t1": "2026-12",
-"t2": "2026-12"
-},
 "com.nf.snake|fefa4a0d3813f4179c35715acef6eaf08e3f7206117354928b70a38c7c877553": {
 "n": 1,
 "inst": 1,
@@ -1558,6 +1560,138 @@
 },
 "a": {
 "1f3ef6ccdcef50f958f90fa7b0965d4f210291d1fb5b019be8aa6df0d8d56858": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.bikeeregroup.cleanduck|719e03e2454a78129577bd5c4c5eae86253f9e9fda6fab56ee9ffddd3f9ecc4e": {
+"n": 1,
+"inst": 1,
+"b": {
+"oppo": 1
+},
+"a": {
+"633b45ed948b9df2953d670f3360d6ccfdbb488b3e36c57dd8c5e3c446cb7686": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.solitaire.solitairespider|9ad1e0c2d972b67527f787d18bf3924aacad2467716e018c07160bf8770c4b6c": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"0c16c91350c5968c6801de46a209fafe528ab3f1369417dd4cf10bdde10b6733": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wood.block.sudoku.puzzle.bm|a68a478a497a43be282cd50f7a31b11f817d7a035451b4e5ebf8f2260f7d26db": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"d61df2133d5929a8d2f609f5021a84b3fc1bf64640f0a6a146165363f5cba141": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.moonactive.coinmaster.alt|edb56ab6aa7419248ad0860d6be4c8acaeb661e55faa1ef7168558769f66baba": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"40eb152abaeaa80ab7ba15ca7563fe341d1483bcc37fe6b3b18292ba0d5e44db": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.netease.newspike.mi|3cc8bb30f23e6b139177b722865d9387bb479960da0bed7c2673fb849e70ed64": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"fd21ab824dd2c26abd5744ee6c2ac129e2d9ec3a5a7438b330fa5c24384c702c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.facechanger.agingapp.futureself|943390a219feec57a848f05b378b2e68079334bb62f28c73b850a6c02ce10696": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"84709051acf266f87afa76450a4685f6c06f86b4680c81b8a1a58bfb43c88a83": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.tripledot.ginrummy|31d533c4ca885746d0b74906a2b8b3a7d1e43caab946d8a3f018fb2a553c323f": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"68f7b556bf285d6d8e35b67c44fd2396a445cd91b774754e763dd52ce0cda3df": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.playkot.ageofmagic.xiaomi|72023c74b2d8acded9e58aa4d1da0ad97c7ff03180b85ab89261781613c3cb7c": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"f6bac272b0cb5d1f7c362c3c7985f8bfb0d0a230cbe2c8874371f2cb503bdf07": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.vizorapps.merge.flexion|659a7e7fef37eb77fba11a8884237108d2a4e248b84f1384692c4f5cc688f2b3": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"6049eb784aed1451d885b56db27295342084bb9a4a5daa4a6d8d73dc20c3c8b1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.bazardoinik|d4d9199a273f01460e83ae53e0a329baf122e315ec78d375230404293d8e0b9f": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"ef391b7e88d0df16a872172a617e7652faeae0a6ecf1225a81ebe6e123157b7c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wan.wartuneh5|b33f277f97c43b91ad593f17128374408988782573be593d50c0ccddf3311200": {
+"n": 1,
+"inst": 1,
+"b": {
+"poco": 1
+},
+"a": {
+"1484c56202120f54132b60a4602f0d4902459b2cb4e527c28bc406d2c44c577d": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
