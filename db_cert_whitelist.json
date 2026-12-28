@@ -7482,12 +7482,15 @@
           "sha256_signer": "d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f",
           "sha256_pubkey": "f5db555265105697effc17921c946285188c833980f74d9d239511a14fba808a",
           "sha1": "",
-          "dn": "",
+          "dn": "EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
           "sdk_range": "",
-          "added": ""
+          "added": "",
+          "updated": "2026-12-28"
         }
       ],
-      "sha256_apk": []
+      "sha256_apk": [
+        "cd2d65dee9f00ed59e4f284d66f125b9805feb20e5ba67b045da3b6c9dc9d06f"
+      ]
     },
     "com.ludo.king": {
       "developer": "",
@@ -95484,7 +95487,8 @@
         }
       ],
       "sha256_apk": [
-        "ad95bd891aa9f48a10b15da96372f56d845fc2170834a2cbb707d0fd9627e505"
+        "ad95bd891aa9f48a10b15da96372f56d845fc2170834a2cbb707d0fd9627e505",
+        "30e30ff2c0f11babcc7999e0dfde60cc7b9708404c0c8319ea0606602280f1a8"
       ]
     },
     "com.androidwasabi.livewallpaper.dandelion": {
@@ -96581,7 +96585,8 @@
         }
       ],
       "sha256_apk": [
-        "0768361ab24acca2c4f78e20ff35549da2c69b8dd399c5c62785aa3befb110fb"
+        "0768361ab24acca2c4f78e20ff35549da2c69b8dd399c5c62785aa3befb110fb",
+        "fa70a49a0cfc656f059edb5f54f54b29a2205966f4dfb33549b6e6cc6f756758"
       ]
     },
     "com.hwsj.chat": {
@@ -101615,6 +101620,821 @@
       ],
       "sha256_apk": [
         "532a827bec2f67e7bb37ca593e554161b5c410374eea50f9a39a5ecbf060e17d"
+      ]
+    },
+    "amuseworks.thermometer": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "74388a5f5f824aede5f765212256399b138a6859d3730949e5f425c9d9146db4",
+          "sha256_pubkey": "73b96a1987d1fcf18d7f8037ffd1cc1cad7b4458703bf12042916662dcf9e217",
+          "sha1": "",
+          "dn": "CN=Viachaslau Tysianchuk",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "2d97aa2350f0e2c1bf8734aff573e6a56dc6122384774cbb08d86c565450d1b3"
+      ]
+    },
+    "aplicacion.tiempo": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "febfb80645000b5679e2fcc90bfb63407b31f0f3820ca832caf42b4e90300656",
+          "sha256_pubkey": "38d0548a8453236924a97e51bc066d77db27bd1655f4353e455b801bf2e72f2b",
+          "sha1": "",
+          "dn": "CN=tiempo.com, OU=Informatica, O=Alpred S.L., L=Almendricos, ST=Murcia, C=ES",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "98aabd7bc21cb39ee1872989450ba25279891b41735f283f7f75909b28aa13d4"
+      ]
+    },
+    "com.Info_BMKG": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "85427964e5f9136cd70b647ca392f9d9daec61a535f783c8c4cffd7e801871b9",
+          "sha256_pubkey": "a626ce8a5052d8eed7e5c902b351116c1ae2bd732924c6cff0b748333eacb0a4",
+          "sha1": "",
+          "dn": "CN=Andriana Hastanto, OU=Website & Internet, O=Badan Meteorologi Klimatologi dan Geofisika, L=Jakarta Pusat, ST=Jakarta, C=62",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "a1d2e1d2b4f80f81118bdeeb6896dbc688771b1645637ceeabcb31136e61c926"
+      ]
+    },
+    "com.Meteosolutions.Meteo3b": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "41ff2de94fb33930710f72093bbf102dc03e35f9a60e96693b7cd090bd5b2bfb",
+          "sha256_pubkey": "4921c5231125de928ea0c25b7015502b44011dfd20f375a3b81befd9f2504445",
+          "sha1": "",
+          "dn": "CN=Massimo Bettinelli, OU=3BMeteo, O=3BMeteo, L=Milano, ST=Milano, C=MI",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "395cf605b4a4cae338226a4bdbf25cdfb99443747cd25898772b2c0d4ecf8190"
+      ]
+    },
+    "com.accurate.channel.forecast.live.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "10b18cf738adda423b7372ec9670f4d77b9740d319bb1fd0faab6a43d0acaf2e",
+          "sha256_pubkey": "83112e28ba49ca122ac01a28268d9bebcf80143c3bdd9316b8f04661fb9afc95",
+          "sha1": "",
+          "dn": "CN=qiao",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "6754884289ed0bbbf1cf5c6c661d2895dcc95cb8744141c72b531a0e061d69fc"
+      ]
+    },
+    "com.accurate.live.weather.forecast.pro": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5bdede2719378b70b30907af20e542a0eaee9bb37497623bf7cb6da8589ed7ea",
+          "sha256_pubkey": "bfeaadb8886036a878e2496db989f270264aed352e74dd47504a96c8232b526d",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9a17f3f4b2d93db6915fc5f18bbbcf671d651f632f4d93aa094471d5bdac7345"
+      ]
+    },
+    "com.accurate.weather.forecast.live": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "a64587921f70ffb82c18798d6969160f340c615e4dc37b16a1fd45a251ad9a55",
+          "sha256_pubkey": "f71b74f68bb7716644b5e715aebd8f5dcb8ad5a6d5c9d6da70e0ab20a7cf249e",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "61865532234810057eccb54ebc76191d4ded32274e996b63c62624082400e10c"
+      ]
+    },
+    "com.accuweather.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "46120af63fcc75ca5844d181a87c66e284cb0e1d6b7f7fa56d3254720ba68e02",
+          "sha256_pubkey": "339486f13fc5ba33217438acaf00286667ccedac6465f1f7e3e165213084f3e7",
+          "sha1": "",
+          "dn": "CN=Harrison Lee, OU=\"Research and Development, New Media\", O=AccuWeather.com, L=State College, ST=PA, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "fdd3a34d924c3d0686a1ecb779bd165d97f917ecfd9cdcdb715301e189efbb49"
+      ]
+    },
+    "com.acmeaom.android.myradar": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "0e6d4fe8566d24e53ad5bb5a0b9d3d47c5d780a5999670a0902425405f046e7b",
+          "sha256_pubkey": "702b2e343033a923d599861950263d416ccb368843288ea9e1457369ab427b7a",
+          "sha1": "",
+          "dn": "CN=Unknown, OU=Unknown, O=ACME AtronOmatic, L=Orlando, ST=FL, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "143bda3c8e8b507656b1baeb13e6c5a609a231fdcdd2f0c0e933a6fdb2cadb1f"
+      ]
+    },
+    "com.apalon.weatherlive.free": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "11169f8a06a999fc106056bb57dfa59a14f580d6a6f7305f4b6253f8c1396612",
+          "sha256_pubkey": "179d327182de46b55bb4c3f05a6ea6be6a3568f0dc47f1788a06edd29b18d880",
+          "sha1": "",
+          "dn": "CN=Alexey Kruchenok, OU=Apalon, O=Apalon, L=Minsk, ST=Minsk, C=BY",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "3b0fa54825d558759d8074f95809751842266a589273364bbf7f9988676701f3"
+      ]
+    },
+    "com.apalon.weatherradar.free": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "366bf239ab389796a2cbea6997e8526a06ae75a1478aea351926de46c92722c8",
+          "sha256_pubkey": "e7b077cd55a9e0f36b84c7dc19e85dd7506f194609b783122bca6b85a1d9d173",
+          "sha1": "",
+          "dn": "CN=Olivia Naughton, O=IAC Search & Media Europe Ltd, L=Dublin, C=IE",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "21b864c447bd2d7ffd2c2cfe0aa2ae46291be30a443739ad795333b065140fab"
+      ]
+    },
+    "com.aws.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "8938f38f448474e9499c20b313e694b515edf8c17c58a2280b84102190ac0b6d",
+          "sha256_pubkey": "1853359e581cbabfefcb5b278ab8c498113aaddffe43d9d9a8282d1c7341d502",
+          "sha1": "",
+          "dn": "CN=David Foelber, OU=Engineering, O=AWS Convergence Technologies Inc., L=Germantown, ST=Maryland, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "24949afa0fe829b4de7ea01c570758e1daab2048a68f86abd632eba7d310b77e"
+      ]
+    },
+    "com.bvl.weatherapp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6d778559896ea8dd4213ae1c30f0d8aaf3d5f81cb70ecbb5c9653eab63bbb06b",
+          "sha256_pubkey": "44a8ba983de6f9732a04affbe320295d2aaf9be78161808d639b055edf51a293",
+          "sha1": "",
+          "dn": "C=RO, ST=Cluj, L=Cluj Napoca, O=BVL, OU=androidapp, CN=Lucian Baciu",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "53de020394a0781dd890340e0267a88c79864d14c08a10131e23baa63b90d362"
+      ]
+    },
+    "com.channel.weather.forecast": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "592e2c9954c5cb4ed8bd53d5d9eee9dc79ff0b0f3f1a141424a5592f0b556638",
+          "sha256_pubkey": "98aded3dca3eb8614d0725a8b34b4af06f9524d1854a00a6b008ad7892982a25",
+          "sha1": "",
+          "dn": "CN=shenzhen, OU=shenzhen, O=shenzhen, L=shenzhen, ST=shenzhen, C=shenzhen",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "473b57d9267b99ba92632dba4dacddc7ec2ece8dba54bf9127e827b6fc47b73e"
+      ]
+    },
+    "com.devexpert.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "c723716b0acc47a474755aa3d5a5ed50c80907d3d96cd9683a01e74c66e80099",
+          "sha256_pubkey": "07acf143781fc729dc12296675c48bd0906e9772a4ab652691a42de3a10c2520",
+          "sha1": "",
+          "dn": "CN=Mahdi Abdulhamid, OU=Development, O=Interactive Saudi Arabia Ltd., L=Riyadh, C=SA",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "04c655d430ceeb41855ce66f91316a09d9298e0c90ea9e72d24d76995c1acf8e"
+      ]
+    },
+    "com.droid27.senseflipclockweather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "297e4716a4c6bc8814cd699dc0bf0bb9834fca22719676856d004b658339181f",
+          "sha256_pubkey": "521241be3cb392c417f0a6cd16b416c56e971068913d441e65f464b1c5d9b017",
+          "sha1": "",
+          "dn": "CN=Athos Perentos, L=Limassol, C=CY",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9075ec5896f1ff0daf14d256fd7123f6b5bc388dedf8fb07bfdc6644000e8d24"
+      ]
+    },
+    "com.droid27.transparentclockweather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "297e4716a4c6bc8814cd699dc0bf0bb9834fca22719676856d004b658339181f",
+          "sha256_pubkey": "521241be3cb392c417f0a6cd16b416c56e971068913d441e65f464b1c5d9b017",
+          "sha1": "",
+          "dn": "CN=Athos Perentos, L=Limassol, C=CY",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "107aa04d285e7d4b09ab030221da4acfaa51e15e35d20bfc8916559075a1f04b"
+      ]
+    },
+    "com.droidteam.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "2e5aaba298145e587392142eac6acf1caab4e02df0f11d22b6ea0ef8cb078852",
+          "sha256_pubkey": "d8bc79ad25567189afee59dbbe9e1c5cfb9b2ad6558d9f153ea5d2758038e37f",
+          "sha1": "",
+          "dn": "CN=Android team, OU=Software Center, O=Tower of Hanoi Co., L=Hanoi, ST=Hanoi, C=84",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f5f738940bdf6bf73050b92f7d7690b5826bf7f40dc64c1b665e66b372469a38"
+      ]
+    },
+    "com.exovoid.weather.app": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "e3e87254c289ac37f185980b55fe13feec0dc2330530835fb3a01c50d7de39a4",
+          "sha256_pubkey": "8086234a2ea02b948cb9d4b61708f99a6225abeb56d1ca01ba71b917f6d7f7b6",
+          "sha1": "",
+          "dn": "CN=Marra Roberto, OU=Exovoid, O=Exovoid, L=Lausanne, ST=VD, C=CH",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f491f58ce30a68cca7698cb8fc8433d668bc9fd10761a1c88fbad7d19607c04a"
+      ]
+    },
+    "com.gamad.shipgamessimulator": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "a4610d1bb2d0239d10ad414e8c1198c963e9984090ae16a0d95f5e25b7edda05",
+          "sha256_pubkey": "0297898c830989c0289317a3316a0f81eee5951d72f9f38593f0b1c6ac4f33ba",
+          "sha1": "",
+          "dn": "O=Gamad Studio",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "d3a6c7e4c9dbad0266de9aa85d4f77be91c753ceb08128d5014637fe7cc59ff2"
+      ]
+    },
+    "com.handmark.expressweather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "fdf0b5b94b447660951e9a02c1cc9b3a4f07331c82571a317668d94e2aab9727",
+          "sha256_pubkey": "1531f1dbf5b7126e9822beb0172a7518a5b697cdaa56795f70f10e19a30f136c",
+          "sha1": "",
+          "dn": "CN=Handmark Inc., OU=Handmark, O=Handmark Inc., L=Kansas City, ST=MO, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e50811f0761ed1e394eadeb3437f21d633e0defea7c72e0a81d5b33d193618af"
+      ]
+    },
+    "com.ilmeteo.android.ilmeteo": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "7a273e03621184ae5f52b7162a6c1371aa6057ce5990d50e294c21fc20ab50b9",
+          "sha256_pubkey": "400982457f2644ab17238f19ed1181e9e4c7be40177bd21f0e1e76be7d6b3bad",
+          "sha1": "",
+          "dn": "CN=ILMETEO SRL, OU=Unknown, O=ILMETEO SRL, L=Unknown, ST=Unknown, C=IT",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "ea3ade005d10bce2069febc666e238b250dbb30cea92b9214d6846d32d1658c7"
+      ]
+    },
+    "com.info.weather.forecast": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "182f4c426ce96d21a9059d31754434d0038b628d3deb09d7b73e5fb5c8a28c53",
+          "sha256_pubkey": "4846c6e322f62359284fe5ecea8e3d205d322c74eb623e68aef48f48904958f9",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "7aee80f08e2c200b2a84afa85a2d878d4f9432cd3985d579a803280b23486a00"
+      ]
+    },
+    "com.jrustonapps.myearthquakealerts": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "95f55a840f1af34008fbe4a076d56cf939c29e59e648ccff5e2e1acbf72d27c6",
+          "sha256_pubkey": "d25a3382289817338d332e98ecbcf8d4072fe9b821b95d2cba1adb2da77d26d0",
+          "sha1": "",
+          "dn": "CN=Jake Ruston, O=jRustonApps, L=Rotherham, ST=South Yorkshire, C=44",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "5b8f89c47df60124ac4544b25421e3b9c0164943452d48f2dc8d42081c456bcd"
+      ]
+    },
+    "com.juraganconvert.app": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6de2fbe25b1e10bf735bdc806abf36ef3f7c2f999d808ed327fdb7ee2e123b1f",
+          "sha256_pubkey": "d8d9cb8532b3996a97fd6ced91023033dd2e77378d9fa7b453fcdbc76b957705",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "1fefae55be0e209277c3b9432eb8c3b23ef2f622459e062a7b6594067e8770a1"
+      ]
+    },
+    "com.macropinch.swan": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6c02116fc2d258cb823cd1cba13c11031fe39e158b4c7b45ba703ba4c9b85dba",
+          "sha256_pubkey": "239a9f2ad1ff5c3c87117f197c465f32357d36c4285ad1b36cb1a5d24e0d2b88",
+          "sha1": "",
+          "dn": "CN=MacroPinch, OU=IT, O=MacroPinch, L=Sofia, ST=Sofia, C=BG",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "279685bd833fb444fbf2d5f110b5f26873e34e3a707f0873594373f33c394d28"
+      ]
+    },
+    "com.morecast.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "cc332d05ddc6fd02076c5e0e63ffcccbd717a5824593e143309b0b2ae2f47f25",
+          "sha256_pubkey": "646fac3fcbd00a7d17c59b343a82ed492363be349ad687b0336ad913ae8d4c67",
+          "sha1": "",
+          "dn": "CN=UBIMET GmbH, OU=UBIMET GmbH, O=UBIMET GmbH, L=Vienna, ST=Vienna, C=AT",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "7606257e5e5c89ea983174d8abf76fd2d8a33d655e7081ede49135bb83c011e5"
+      ]
+    },
+    "com.pelmorex.WeatherEyeAndroid": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "219159f2d65561a2398f251cba75a17eedeca0d4dbcfd304261c9231a3b15a5c",
+          "sha256_pubkey": "cc593922a4cfb537fb3d730d6d40b2fe4752658961b748dee671459f020d5cc3",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        },
+        {
+          "sha256_signer": "462d69309a6d5b65ddfdc9e0bbe54cae1f2cbf9359e46fbbe2a95c75984c6f27",
+          "sha256_pubkey": "58354cbbc7c8cb1fd7c75f7c2f2295ab44591f99f274958a31e59c4516dc046d",
+          "sha1": "",
+          "dn": "C=CA",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e1e0948bf082ea4545c991443059152711f65b5cfeaaf60e4b92dc4f5c108001"
+      ]
+    },
+    "com.universetoday.moon.free": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "d3c4718cbe7e3006cdc5e0c9cf574ff51a40e2f8cb1d5f8480fc60b5e8d031d1",
+          "sha256_pubkey": "e5c578d1c1065f84be69ecdf82dd166cb17c077579385da06f23c69d17a3a2d6",
+          "sha1": "",
+          "dn": "CN=Alexander, OU=Universe Today, O=Allahverdiev, L=Mykolaiv, ST=Mykolayivska oblast, C=UA",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "9debaee2b87cb574181071f30cb75260ac9d91100dfc1386c3adb877b1928024"
+      ]
+    },
+    "com.weather.forecast.weatherchannel": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "5f5f33bb3470de2415dc93fb7f54d4145d72dfda8be6586f1758f80f0857c2b1",
+          "sha256_pubkey": "e9409aae4bcd9d4732a430c1f80c115cfe126be817280199e2911dd61332335d",
+          "sha1": "",
+          "dn": "CN=Android team, OU=Software Center, O=Tower of Hanoi Software Co., L=Hanoi, ST=Hanoi, C=VN",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "1ec4e4eb8e31cc42c60f6a6f96efbcf549c37bb00693f7d08286988f4316b684"
+      ]
+    },
+    "com.weather.free.forecast.dailyweather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "2af9f89af36ecadab6a6f9fa651d6c8199012935214f5792663eadbe3d2e5ea1",
+          "sha256_pubkey": "4f396362be6844ca70cfe42e4f0794d01f3925d14e56d6d7325d0439a503bc1a",
+          "sha1": "",
+          "dn": "CN=DailyWeather, OU=DailyWeather, O=DailyWeather, L=US, ST=US, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "0c6d98211e0940582e2b4e09c9c911998f3183abc1f5dd55855c6cb70d4505e1"
+      ]
+    },
+    "com.weatherteam.rainy.forecast.radar.widgets": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "db6166ba4624f7399167bc84b266ce964e56ebb1d71a9a2fb7ec8e9510e670a5",
+          "sha256_pubkey": "d23f8198bf57e1883da58c1f0b2bf66f5d36f4a570f7391c043dc6b303643493",
+          "sha1": "",
+          "dn": "CN=BSoft, OU=BSoft, O=BSoft, L=Ha Noi, ST=Ha Noi, C=84",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "b969a0255b39bbfe4e754ab20602f17d678439b6d0d424368c027eb4618b4f2d"
+      ]
+    },
+    "com.weawow": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "703b0fc8dce88d215664b097caa12a66b7e131fe4319ac576b3a36fa3b03674d",
+          "sha256_pubkey": "fde2010b63a275d8b3dda418179d9f60bafd42b73301be90b8cb5af7a2ca677a",
+          "sha1": "",
+          "dn": "CN=Kei Shinohara, OU=Development, O=weawow Inc., L=Tama-shi, ST=Tokyo, C=JP",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "da9da895ac0487310144403971d6531804867ff81744d26b327f3d5a3d0ecbec"
+      ]
+    },
+    "com.windyty.android": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "487e861a84064f74742069e3062759f273f3909ed7ff242d37e8206aa3082663",
+          "sha256_pubkey": "bbd1562281704cde7ac47fb5180d645e43bc297b514a0ba654ef650264e7737a",
+          "sha1": "",
+          "dn": "CN=Milan Dedic, OU=Unknown, O=Citationtech, L=Prague, ST=Czech Republic, C=CR",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "1afef0e0da67425c77340b526f2ab1616dd192d2bc65ff53ebde7dc4e6ffc84c"
+      ]
+    },
+    "com.wunderground.android.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "baea216abcdbf01625d10a858453c1c879e451ba5c4dda3eca77c08c6e20c8cd",
+          "sha256_pubkey": "7cd735b565642bbfe007e1e5c0aede71158bac326f2ea804e62fd5fc55703e1e",
+          "sha1": "",
+          "dn": "CN=John Celenza, OU=Development, O=Weather Underground, L=San Francisco, ST=CA, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "28a5f9ae7d69bd49b209e0148d3cbcad6b823a746497e852e3944fe96b3d4cfd"
+      ]
+    },
+    "com.xiaad.android.thermometertrial": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "f5830d5528e8570deaf7f68877fcd35d731f0a77d16847882187517c5c85a2f4",
+          "sha256_pubkey": "439b8cbd5052faf0572693f29d45a976ad2e173274eddac4470191b1836457b2",
+          "sha1": "",
+          "dn": "CN=contact@xiaad.com, OU=contact@xiaad.com, O=XIAAD.com, L=FRANCE, ST=FRANCE, C=FR",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "b3a788ceb2556e58df8f819c6bb8157929b67e0f1f12fd343618e4cbb9bbe689"
+      ]
+    },
+    "com.yahoo.mobile.client.android.weather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "d3f1fb1b2c81e096e3f5809a503afda0cfaf56b9d39dedc656ee2660acef614c",
+          "sha256_pubkey": "a8de40cb6263265d61cac18aaf307f06aa5363c7fbf7263fcf50b13e6f547476",
+          "sha1": "",
+          "dn": "CN=Yahoo! mobile CA, OU=Yahoo! mobile, O=Yahoo! Inc., L=Sunnyvale, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f5bcde28b8707d524df90d2f5b92b96d3030c066fbc43e2ca85c50164a87bf86"
+      ]
+    },
+    "de.mdiener.rain.usa": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "80ce5216071faefb17f5e82a1c79841c864db02645a8a058ae7fc25eff317ec9",
+          "sha256_pubkey": "d09430db2f8b724c514232a1953405c5a20d623258f6a0b36cd3e073e307c77c",
+          "sha1": "",
+          "dn": "CN=Michael Diener, O=Michael Diener - Software, L=Berlin, ST=Berlin, C=DE",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "612bbf7a8761794d309ce4e87d135639d946840b4e1376cc88e864ddb8beec5f"
+      ]
+    },
+    "de.wetteronline.wetterapp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "7bf4ea7a5cdc7309e1c9984ceff666e99852599be0b8b8ab5c83e0656fdf7a7e",
+          "sha256_pubkey": "bfcd76dc36043890c4dd3b9ccf69176088dcc790be4bd1a711936f1043646942",
+          "sha1": "",
+          "dn": "CN=WetterOnline, OU=Unknown, O=Meteorologische Dienstleistungen GmbH, L=Bonn, ST=North Rhine-Westphalia, C=DE",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "753ac16d028971737b31fe3e1c59dc4bc67cf6af502215b721ebdc606475b40e"
+      ]
+    },
+    "fr.meteo": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "1bc21e29e7fc4256cb8dd82f83f8f713070472d717e6a866d1597a1c62a54ff3",
+          "sha256_pubkey": "7341f46a58cd27e8a394c55f92bc295cc4d8c7cc24c035b55e7a5ce934d95d79",
+          "sha1": "",
+          "dn": "L=Lyon",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "59aa4bbf2a11333e5a6afeba07a3a8401c0e35635957b125fde107f2b6ab2cd2"
+      ]
+    },
+    "live.weather.vitality.studio.forecast.widget": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "9f808302ebdfc8accf788c128db0a0069766674f45e2622de1f2b3487aaba4d2",
+          "sha256_pubkey": "9b6ec481ecd27e710304a1a3e7419ba7708e3a548c2c40ccecbbe88322b88c97",
+          "sha1": "",
+          "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "e1089e832c46c5f2225f4df1ffaeabf4135ab3cf796c6611e2276efea8501125"
+      ]
+    },
+    "mobi.infolife.ezweather": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "24b9e0133d33569b522914b85f9e292203800ef51284715d041c47eea2e99df4",
+          "sha256_pubkey": "27e6267267f2dc27cf634913f6a0ad51cee38b732f02d2eb5cefec0c4f841a69",
+          "sha1": "",
+          "dn": "CN=EONG, OU=INFOLIFE, O=INFOLIFE, L=BJ, ST=BJ, C=CN",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "f6fe797931d452ef049e2762719fc0fba6484c012721dcfc75767ced1bc121a5"
+      ]
+    },
+    "no.nrk.yr": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "80be6cc260b047e5f389ace35f7e1892f574e8fe78d9f8db9775b5f554e7e81e",
+          "sha256_pubkey": "379eff5ae8051f4e0e7f18e7e9f45c7540369061670245060e78c58e71ac81db",
+          "sha1": "",
+          "dn": "CN=Thomas Halvorsen, OU=Nye medier, O=NRK, L=Oslo, ST=Oslo, C=0340",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        },
+        {
+          "sha256_signer": "d089503a8ca23d1a796762f07d1dd4d2d7e4e2a1b9fa29d113ce48e929970b1e",
+          "sha256_pubkey": "93be9d31a73e5051ebb67b75ba607f59b538bcf1a9e5b8b05c3e125199c323fb",
+          "sha1": "",
+          "dn": "CN=Yr.no, OU=Yr.no, O=Yr.no, L=Oslo, C=no",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "faa88eef554c363018e04317c0a01d502ab6b1ff305768faf2e43f47135a7229"
+      ]
+    },
+    "ru.yandex.weatherplugin": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "aca405ded8b25cb2e8c6da69425d2b4307d087c1276fc06ad5942731ccc51dba",
+          "sha256_pubkey": "92cf20878a29a0aac202528a98b22de558531cac2ac7e855d8cacb52dc2c9e85",
+          "sha1": "",
+          "dn": "CN=OOO Yandex, OU=Mobile Development, O=OOO Yandex, L=Moscow, ST=Moscow, C=RU",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "03afb605e4551bf1a53be4e422e09a08b85ed3673b516e9e1930e5f8ad620ff6"
+      ]
+    },
+    "weather.radar.alert": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "0386b64347973f159351b968eed6d67b729514ed7718123fa040b1ff37fe676d",
+          "sha256_pubkey": "9b07a51ce77f112a08f64e0a20995e00b6381be10bc7bff66369796c478ae5df",
+          "sha1": "",
+          "dn": "CN=Weather",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "63ad5d00b6dc49d771e5f5945a46031316e0fe8ac34ec895f5bd41ceb85357d5"
+      ]
+    },
+    "wni.WeathernewsTouch.jp": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "6ccb0ee3a9839b5a7c2b0e1eb8a744b73c730a4695863407efda6f92dd1798d9",
+          "sha256_pubkey": "a091625c8b4883ce0481087c1ec45e021d1086c0b1d872f8f7a2be7f65d5c61b",
+          "sha1": "",
+          "dn": "CN=Weathernews Inc., OU=Weathernews Inc., O=Weathernews Inc., L=Chiba, ST=Mihama-ku, C=JP",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "620479521f0d9529a4bf53e3bd553d7e1fbd6f75e01c03b9a74bc0645f844077"
+      ]
+    },
+    "yo.app.free": {
+      "developer": "",
+      "note": "",
+      "certs": [
+        {
+          "sha256_signer": "fa4e9b218bdb50683c39f80d9d7addb29fda1c69b41b66c15073beb2b0de759d",
+          "sha256_pubkey": "3e5548f4d430abc314e9db0ff70f0aa2eb70dc75b46ec92134362d54963e0429",
+          "sha1": "",
+          "dn": "CN=Pavel Repkin, OU=Unknown, O=RepkaSoft, L=Saint-Petersburg, ST=Unknown, C=ru",
+          "sdk_range": "",
+          "added": "2026-12-28"
+        }
+      ],
+      "sha256_apk": [
+        "cdbca755ad94db8a375dba20a9650429a85b231bf694f4b2106f073211c2b9cf"
       ]
     }
   }
