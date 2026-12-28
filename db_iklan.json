@@ -11,7 +11,8 @@
   "com.centg.videodownloader.hd.player": {
    "tier": "kuat",
    "reports": 1,
-   "first_seen": "2026-12-28 14:51:39"
+   "first_seen": "2026-12-28 14:51:39",
+   "certs": []
   },
   "com.document.reader.pdfreader.pdf": {
    "tier": "ringan",

@@ -1,7 +1,7 @@
 {
 "version": 1,
 "updated": "2026-12-28",
-"laporan": 143,
+"laporan": 216,
 "entries": {
 "com.playcode.seeds|30b545a87e91f6efb77cc35498ed9467a6e0811eecd82be66580575a3a2845d6": {
 "n": 3,
@@ -1597,6 +1597,882 @@
 },
 "a": {
 "8cd05fb68159d489933c646ce6264bf4ec6312eb9c1f86f8ac69b6702d0a7154": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"io.borderlessvpn.android|4073da6b585f3535a1df9d5d4b54f14d5b78ee6f5a0f001456c0ed2a9da698f6": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"2675f141d52966e81d8232d667cff80e625bb744503de7b4f21e8793d0c106f6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wireguard.android|84a13fa2c4e0064b0c11654b8a86574b7a9b9352a3834cee32455b061c3d4127": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"9bdcadf4cb9e47c71e7024916a7c9ec8a34ae231a9faf465456937ebcc6fb5c7": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.soloseal.awesomealarmclock|6652d38b2d22b349732deb0e3d09de9e89d544eca5f1ed8157ae4b4af30ccbbb": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"15dc741496459648de969a752bc35bcbaa8feef350bda78675ed397c44b61047": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.MelasGR.wifiwpsplus|b2071d0024b6a5c95ae103e276135b04e95656e321eda3f9c614e751c9296e7e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"44853610fa940e5c502d643962cfeab9148dfed09cc83710bf5e19b2d867308e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ixolit.ipvanish|f37052b5ca25b12ea8ca05fc4064085f7512424dbb302d4da242fa8f7cfccc18": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"b4b2cba4b03dbdc6a6fd2f2527553dd7d23ceaa8aa0882a21c5e63f0e68be7e2": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.macropinch.axe|6c02116fc2d258cb823cd1cba13c11031fe39e158b4c7b45ba703ba4c9b85dba": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"ece508594a3e35128dd645ff7267a3d7956ec63937d3e45b5498a2f2dc777b60": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"cptstudio.sub4sub|be07020f50e87ece2673db330849db2b5be1cf056760aac42a96df37a096bfa7": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"95db6709915f787875fbe013323544419cd826ade399e5dbf199e01d570277ee": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.zps.ctp2id|1b040fbca54f98b796d1f3884136a0d4b6a4bfc11f3c16244035fffa482de543": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"8ed997b7bdd5cd6642281fb45f737d6220365d0587c1361589f0229bbfe1b903": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.totalav.android|9f23888f0917c9b603e7162ac2c0c50bba39778160d44a81a6a0c00ad1de562f": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a0c6192dd8c5cd52d4f82129ab36d0c453d24ef65e520bb0cf9e919b1e4000f8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.cjin.pokegenie.standard|69222126799984ecda4b6a1c28549be761733d35a0ed8ed45aa86be51d242059": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"d13b1a7210748797691a84899fd4c1d3550c66b1337e3538f1a03d479cddc220": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.findmybluetooth.headset.headphones.devices|f5df385b880e4fa7cfa25bfbfecb558771b0a9ce8f23f0a8df38fbd36cb9efb8": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3ec2d33214d6792cd46b285227c36be689195a66546d35df512e11cfc209eb83": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.itamazons.whatsweb.whatapps.web.whatscan.qrcode|6e06ab7bb834c6f83ceec3671c0d9904c2bd41758488fcf405426de81dc09fb9": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"639a6fa300dad614d16d9f32378c6bab356ac512aa2393d62565e58d686f7349": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.hikeapp|46a862998afe37492163f494397e94f7129c870e6aa97ecd53acd2398128c802": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"6eb732d91430c2d8cba7b73d69ca1c7e207048cad58be6346981b39ca6dfd32b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.yemeni.phones|6ab2e9890f201eea5eeddf5d73603450e963b7486da8a3a90017a29ed2f1d244": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"03bfd71981ea5c86d871ec039e200fd276d001b0e28386add5d53a6c862fc135": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wifirouter.wifimanager.wifibooter.wifimonitor|b81e177ca4c06bf8104e46506ba38d13a73c400dfc0c2da09f4ea34f13baed16": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"77f117bd92c059997676899ec9dbf7662538e6dcf5d408e02e207fc37fb096d1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.fvcorp.flyclient|34ebaa41227c15444f17753bf4c7ab4a1066be0d19c09a0d5bfd905070e8f5d6": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a72fce1a2ca8ca877818c116b9611d38138167acbe345c00f7e2b7ae47874b34": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.funnylive.loveemijigifsticker|5b1c6831b7063b2f9845a59421c9c4042f8f2c5b38e6921a4dab1c02323bdb87": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"279d8bc13cb9f935d635b2449d8d424cb925e3bd379699d87672a8fc6f24daf5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"smartapps38.pdftoword.converter|9d692ee43059cf3c6d09bbc9d71f18cdd75ae40e2b4843d767ff46dda44ba9c8": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"532a827bec2f67e7bb37ca593e554161b5c410374eea50f9a39a5ecbf060e17d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.backtrackingtech.callernameannouncer|7fdcbc55abdc2e3b226810e50ef726386ec355af05de039a5cd4b6cf88af5856": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f46c7040982c738c95158b9ec54308f86cc6ad44e2424102bec962f272ccbeb5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.qrcodescannerfree.barcodereaderappfree|5315029111664eb1d09d44a3ca9ac8db1bb88c9d145083a42474be7666cc8a17": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c3a9b7b1a6221cbf670cccaaa46ad5bcc203c58bd7b7879bff39cfdf5ed961be": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.otoreport.astagareload|5749bbcf30265ae0f08e6a5cb4a0031caf0d2af11b7d9d5a0c04454621bd0d5b": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"2fa763caa90f9d213ca8b995e2ca4be68aa1623f18370c83d01eea450142e7cb": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.bagipulsa|2c45f3054218f126789c19465982464da7af34679e71f228be5c8599e31485d6": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"5c71f77b18f83e762b7818bffdc73eb8fab6dcad8aebff0e12f9b6adf798a841": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"de.exultation.satellietfinder|693470e21b37507b320d0c290a2e14a8e9db9a8eff0ae6b87f41c43a63963c61": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"42176bf001184c4c73fa74f52d9c9138a3b727dbb51274365644508467d6a178": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.zeroneapps.uygulamapaylas|398dab1d3949a556f57a22c4706ea5973dc8c7381bf896c33db9f2ac8ed56c8c": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c5790c37363a5f50620cc2d7f9b117ed938e21a2908d7f1c77ba787b1d3006a0": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.prothomalo|297da502a4aa81631233b95c2b8179b6a4182685a9f373e6515fe842935cf375": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"20f382586b691c60a6fe8753f24516b40321bb19b12c19b1a3a4101098ca299d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.clocktone.popitbubbleblast|efa32e536b401a710d89aa1e235fc04904369fbb891addaa178e4b4929c421ef": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"5965ecad3fcf795c5faed62f10247fdbe2332ba80cb11ef31d31baa4d483794d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.vmobify.photorecoveryapp.free|36429d56e03eb19762195c7641581529e75fe61de2d2573007d2f37bfba34b50": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"e1c3cb4ce8060c5cd3a6f5955495061316ddb323cb5b9b85b8f0322a75ad708b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.UnhingedBeacon.Golfever|b90a880e2e99d64421a96dbf1d1d06f7494219b56901a6807a1806cda174c425": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"646b8f27bdfa966b3d5489f0d601aacb1d9aefcd4cf9f17fdb9f56fd3f57b06b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.sag.antitheft|736b1bf3bbcb63a2450a90e2894ca30a2ce31c7cad12afa74b2f7f3ecd99d463": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f81a51bc4f6b5d2933b6e9a59548cc3164e48ae2018212d15e03a595b186da70": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.tinybyteapps.robyte|6ccd4518c1bbd7297a3cc3bb7a8596b000cbdefe260c3d1e48533191d1171518": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"d9bf01f6b73108dfd090cc7fecd984ff1af2c2a2124ab6b8c8524e5316834243": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"life.channel.accurate.local.weather.forecast|a50df058c3aa7515602b5c32df8b87a2fc22c8a71ff9796e8ab7720fb4f13761": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"9205624d459985df778f18cb8c90d81c23809ec7dd18882b22594fd3d22f6fee": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"me.altotunchitoo.pandamoney|e5699f59e53486e3eeb63e65d663549f687dc2b10daf14838f789b8a2d2e975a": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"13dddfa011a4c99a720ccae553ef4931ca3818bc15d29bade03a76145824782a": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.restore.deleted.photos.deleted.photo.recovery|f42ca8be19c2cd8a6dc0f140c55568bb4855e296fe6e5a3ee66f270c7c6f005f": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"af68296b8925874ab99cd6f0193eaae9fed3ff3b49963975537133df9a7fde85": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.appplanex.invoiceapp.invoicemaker.billingapp|5aed474bfb2cd72bdb6a519ea2e74fea38fefadd0b64e735f6e5cd3a4abc5d29": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"7c072c8a5dbd485cc1146107881060847c15247ec65e96672a87695909ccff74": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.lockeirs.filelocker|181f8744664162ab714f126848bcc3b72d7523afa5e78552962939dee49d70ca": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"6413ebfbcbeee43d957fbcb3dc3dd8df8d92eb22ac159dd85d59b9fee29b6302": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"bw.mascom.mascomOnline|c38012de56849494a8f82662873d13fd2a145d9121ba95bac0eba5ef4b17c03d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"fa3d95e84e689f00b561da74015b9e45deb276ee568e049cbb751cca7864f82c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wifi.password.all|0ac4e78b8a2ee13ae3ae8baf15fa4247d916def3941e82d30991f17e8d24f0af": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f59079ed439cdd3d12bd338f73750f6e8f1e2e99ca88fb6c2fe189dea527f656": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"smart.screen.mirroring.smartviewad.viewstream.tv|c1eeb21b4cb359a392573652ece26ef74785c18c12d6a717dd753af384fc1c2c": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"70db3332f84068f4e0b0096b731036f87526737a1f2b5611a198ba3ed1bdfae4": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.abs.cpu_z_advance|b8028f413307f73c46b4dfc189189f636dccdacdc7214d85a873062dd5b5878e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"aff09f121da79af75e0b0cbc4d17508e27ef85b4ad7f1b18c96919e7e58414dd": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mokkigames.gridmere|2923f670de1a4fdd984fd2c2359cc06d0bf44ecb8680eb23fa3e1d5ae95b37da": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"03313fcf68fd0df479842cd3f0d275d9e897b9b26a2624f6c9e6fe7cdce6f4fe": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.xiaotale.besidy|fab2b676c19377d5141f294b359e774e000fa0e3df086d723729bf9fe034baf3": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"63c110172a68eb125c323178a8ed05bd053b3ce4ba88e9c7c551a92b48969086": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wilysis.cellinfolite|e629ab0dc6df219c8c868b8330d3a43d18d4bd64f6738c4600e883949e99fce8": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c721ee01d914a634427a13c0df77254029d6ceb08e5c88d16da157b43eb4e2f1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.connectionstabilizerbooster|d076b43f1ed74248849e1d114abf13980b65c93916f0fcbb2eb64bf6a08c35a8": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"dd280725118c9ebce18bb6fee697c08a42f5d81621b8ef81f4783a81c603209c": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.arrowsapp.nightscreen|561aa796bfd845be479629e9b0099a78e28d8c6339e58195e15c46ba84832845": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"295b3410f869b069c0b901b78eac1380c1110f9a8779043f62f708e428d6881f": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.blackfinch.agecalculator|ff62a56ee0b259d3fb2051811f6c42f51005f2fb1121c34e596a00e8325a3908": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"a42b249d7ed1067f7cb03b0e9a00271d63158b4beabc7d8ecb7d95b73b622bfa": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.mastersystem.mssecure|d101a06a0887fc628bae1fb7ce0baad63550199c5b6f4337f67a28efd23bbcc7": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"22af918f059518b5bad884aed2127e257b85341d73299f740bc458e18e9d4d8d": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.appplanex.purchaseordermaker.pogenerator|1c5f2b53e53666a82ead5191989017d26b5d4125fbeeb182545dad7f30e52f36": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"5ebca375a6912d839c225c11961889c0a357d9cbe4ca29e4c9b889193110f10b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.anydroid.caller.name.announcer|e98b2e9ca4d4e65e1c6c0587a3925a04e6e8c11daab83543037f90fcc0d53099": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"c180b13576e506c1c72762a767b83ce5c8dc9ef52a2e46b1cc486cd666ca9545": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.sjm3labs.fridgepop|5123467e2e2476aac526fe82fa7e878820ed1e4d4e89450caf7dfe882c30207e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"8f65fce6217a33f5b65dee88ee662ce98bbf4920811ba8e3089260c5b34f17a5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ludashi.dualspace.addon.arm32|d1e64f43c3ac2c1ce4bd59241b5f50723a4dcbf8b32fdb9c861469daec2dd0d3": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"b41ada87152e60c4c9cc93f1450c7f159af2edc594747657770de5ea6e46f782": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.wifihacker.whousemywifi.wifirouter.wifisecurity|6c92f7fd162221f0e57727b92c2cae4c25b82f681f32e047ad6fd0d207b23c58": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"671ee0ef36f20cd366313b5ca00764e69606392be5e452451e00e11fe6407fc6": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"id.co.speedcash.merchant|9c0c82656f187f638f734cd0f3129ec8124e64ee6a4bb150d4619cdfa188d71a": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"76bb204b55290fe63b02fde8badfa4124ccf9e41851a31b1aa26d72546bc7315": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.tafayor.appwatch|e77c1831dd4c0e356d951c847b16f32d9bf64359d8e0a6b32ced3dfd5997fe0c": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"559bad06d741ba570be8294807150dea291acf3fac03e47fb7e6066230c77e7f": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.app.naturalfarmapp|ceccc164b8dfa6199922de03c86cf62a5266c38e1451e815f4f43bfb9642a00c": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"1f1a348dae5982df7f5f2edff8f7e94282155e492b3b12a8149e8bcb886a80e5": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.LazyChinchillaGames.Scarecrow|90dbb19f00fd3b541c629643a7ba05536df6948f47505c98ae1dd38769402aff": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"b46b751edc5ff3a38e273a358d88f809b1339d557d445098403029616728e00b": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"popup.ads.detector|099a6a4916b59cd12b6162ddbfc3740ffca2a688dbeb67754438c2ab4245ce0d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f0b017502a943e8e62e3902d5adad912baed44925e5628b7ec4997eaa8bbb810": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.monect.portable|5ad78536e9499fe46536763d2d6eebcd1b290c5471fbe3fb73baa1a97c096905": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"72a170a131d475982e4ff4c4ad81ad34857c90376dbdf7feea271f41624bc558": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.gappstudios.autowifi3gdataswitch.san.basicpdfviewer|2a57d9a301c31bef4e3a59b3c502e32113800015c4f0a3188ada4f5d74d4920d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"aadd0923eb1813717789b99374018762e6ce4138ce2a1325ccb9cddec02295f8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.thecuong.cloudreader|08c25fec8982f50d6592b333977b9d971de3dfcfbb22d66046b4d40715c4e7cd": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"ba386faad7a4dd6f29d91a175ed375545585d165091db6a1e4cbdc25c195b7b8": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"org.sanctuary.freeconnect|f5174ced37dfe73b51757aaa13b160a4aa3ea1e05d9483e0fa7ebcef2b5153d9": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"e99b66a386295247ee77d8968a9db43649814d02525173ad2594396d5faf8d14": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.hidespps.apphider|185fa2b215cc0d6918e00a8ab7395492517cca1de4e43878e07a7353c55b28ca": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"aee9b14b4ebb25dc044080e40854fdf540d83bee9609bbd107c8070a2178165e": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.hexamob.drivers|684409fd3203f09d6bd98f8850ca5d5d39b9da5079f3899a76d59060c42463cc": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"6a85103940df69935756e8151fa0d5eacfcfb4100a36c64a8726b9dc4b7b1f37": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.quickheal.platform|e494cd19d34e9beb05c95413b4b998bd073da9df9deffffe62a155d4c04e71f7": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"9fad041328202ce8e717aeca9cada2ac899c886623faa86509f42098087328e1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.massmanih.fourncut|7440fe44e8b177e1f16231be272f84673cd6934a359a7da86bc84c3e09d8d113": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"3c7aad62a5016a0dba7eece8878bc1f4747afc3c8f9a61626ea7054ad7b37b64": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.authenticator.password.app|84686e98e1a90b7381b4bb0b4902bfca32123465c7accd2b5bd6f56ff3ab5cb0": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"840379f923b06f09ce52b6f0abe8c662b0db5eb9b12fcc104c13acbc9aae7a62": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.otoreport.agenplsmurah|7afd855663719b697dbd64fe424e540c7e1b87e1b3bd4ebc7b2dffc13a5988c1": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"5d30797f0536b5345d0095d82c60411c16f70e17f7ce032dc19ee1db2cb590ad": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.CloudNTailor.sudoku|589f90fc897e9865d2a6890bf3acf7f06a068b07e12ff715b2913ef44c4d270c": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"4d75d67a3c9aafc3709de27315d39445b8f44d1540ba33ebc214c7aa011d632a": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.ilhaapps.istirjaa|6e8836d18efb527144bb000ac9f8dd089f3ffefea381a4706b6d827a8ffe95fa": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"ad9041778e2405a8f452dcb86888ade820782b847e15e6ff3f0aec0ee9c76973": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.binghuo.magnifier.magnifyingglass|8069c91feec974ca94d45df0063b5eb76ff05c95da6f5b8e19234c31c421a031": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"1280fe020ba8f2c64c29eed2799332f1eb3945158c7e0a5e09b2763925588a72": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.prudencefoundation.levela|6ccee4032bb1763dc51529d1e209d8b692ccf8b0a4de4dc7fe0618849a81d19e": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"e76cebefc891aace8c649b573d5061b0c5c2ea23b68863d32b145f980a97bfc1": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.batterypro.batteryrepairlife2020|09648220a202d5911fdcedc68763b4e0a5c6f5e513b3d59edf25ee06bc77a8bd": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"769330568d4d7adcaea57cf5ff092bdd632c85c396698360a8b856e4351e9c52": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"net.bukakiosapps|3644bab75eb5503235e98edaed8a7a77b37c7ad1579baa314e1ac58736a1367d": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"75269ca8be83e903fe991f664a6d148c0b7173a0dcde9516cac47ca919d4af19": 1
+},
+"t1": "2026-12",
+"t2": "2026-12"
+},
+"com.saranomy.skinstealer|115b60421a8aaba8a66b39029716472dea0f75c63bed27ebbe0d03769de56e73": {
+"n": 1,
+"inst": 1,
+"b": {
+"samsung": 1
+},
+"a": {
+"f7f494da9787f87b4bf580c18e381ca57f862ef60dec8a983261d887639984e4": 1
 },
 "t1": "2026-12",
 "t2": "2026-12"
